@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-28T19:48:49+00:00",
- "total": 808,
+ "generado": "2026-11-28T21:33:29+00:00",
+ "total": 886,
  "actos": [
   {
    "fuente": "diba",
@@ -261,7 +261,7 @@
    "id": "eb5e27bf532e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -306,7 +306,7 @@
    "id": "9b550e659e24",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -747,7 +747,7 @@
    "id": "a4e2a675cd84",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -1282,7 +1282,7 @@
    "id": "9af17d70f078",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -1605,7 +1605,7 @@
    "id": "ba0d99e37e9f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -1750,7 +1750,7 @@
    "id": "37cea3143e1c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -1864,7 +1864,7 @@
    "id": "6d3955fe8c58",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -3597,7 +3597,7 @@
    "id": "84b3d7cc5a84",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -4270,7 +4270,7 @@
    "id": "dac502eb522d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -4292,7 +4292,7 @@
    "id": "0c7903371277",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -4313,7 +4313,7 @@
    "id": "7d4af853e535",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -4357,7 +4357,7 @@
    "id": "ddbdc7436c4f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -4712,7 +4712,7 @@
    "id": "d0939696a812",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -5643,7 +5643,7 @@
    "id": "5f7f025b593d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -5766,7 +5766,7 @@
    "id": "6825797e46d8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -5885,7 +5885,7 @@
    "id": "3152e4439fd5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T17:09:59+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -6104,7 +6104,7 @@
    "id": "5e34d331c3ee",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -6783,7 +6783,7 @@
    "id": "78673ad02cee",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -7329,7 +7329,7 @@
    "id": "7f0271eeb858",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -7419,7 +7419,7 @@
    "id": "3664ee46c0f7",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -7441,7 +7441,7 @@
    "id": "8a5e7a706dce",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -7638,7 +7638,7 @@
    "id": "3678b43a3285",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -7659,7 +7659,7 @@
    "id": "c3f2ee6bdb6a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -7680,7 +7680,7 @@
    "id": "14e258d721ff",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -7701,7 +7701,7 @@
    "id": "1d78deb096cd",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -7722,7 +7722,7 @@
    "id": "8fec522e4f8b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -7995,7 +7995,7 @@
    "id": "5696d81978e4",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -8017,7 +8017,7 @@
    "id": "af009a9c13bb",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -8223,7 +8223,7 @@
    "id": "64eb6222ee37",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -9145,7 +9145,7 @@
    "id": "bb78fd6d8f85",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -9493,7 +9493,7 @@
    "id": "1c2f439b10d6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T17:09:59+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -9623,7 +9623,7 @@
    "id": "5a96625b818e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -10249,7 +10249,7 @@
    "id": "a4e09b276a3f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -10597,7 +10597,7 @@
    "id": "b72d225a9d0c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -10663,7 +10663,7 @@
    "id": "c06990f22683",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -11337,7 +11337,7 @@
    "id": "a12319c92856",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "pp",
@@ -11801,7 +11801,7 @@
    "id": "a9309cfcc6b9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -11898,7 +11898,7 @@
    "id": "2013660222ab",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -11920,7 +11920,7 @@
    "id": "51719fd4a865",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -12021,7 +12021,7 @@
    "id": "c8ff5980ed89",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T14:19:12+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -12085,7 +12085,7 @@
    "id": "13a0ba2ce831",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -12107,7 +12107,7 @@
    "id": "719cad0b9fde",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -12169,7 +12169,7 @@
    "id": "a368143ae795",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -12231,7 +12231,7 @@
    "id": "8271e68e5bb2",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -12316,7 +12316,7 @@
    "id": "eb0163a02aa9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -12338,7 +12338,7 @@
    "id": "3723fedbc280",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -12383,7 +12383,7 @@
    "id": "4f7c986cd449",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -12423,7 +12423,7 @@
    "id": "bcadef29e9e5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -12445,7 +12445,7 @@
    "id": "385cdde458e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -12570,7 +12570,7 @@
    "id": "e03e207464f5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -12592,7 +12592,7 @@
    "id": "3ca4e897220e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -12654,7 +12654,7 @@
    "id": "a432cffc3366",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -12695,7 +12695,7 @@
    "id": "5d2838827268",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -12736,7 +12736,7 @@
    "id": "98532e09984d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -12839,7 +12839,7 @@
    "id": "8a3b8f36e6ae",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -12940,7 +12940,7 @@
    "id": "aaac4bd1b079",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -12962,7 +12962,7 @@
    "id": "4f411c044410",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -12984,7 +12984,7 @@
    "id": "10e756278f22",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -13025,7 +13025,7 @@
    "id": "4b8eed70137c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -13085,7 +13085,7 @@
    "id": "af28544ed253",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -13128,7 +13128,7 @@
    "id": "c0d80e73a6ce",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13150,7 +13150,7 @@
    "id": "b22bb2a2ba60",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -13171,7 +13171,7 @@
    "id": "cb5b120f46ac",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -13233,7 +13233,7 @@
    "id": "af09be29ab0d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "moncloa",
@@ -13252,7 +13252,7 @@
    "id": "23c7a2e220ef",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -13316,7 +13316,7 @@
    "id": "eabcd0f2988f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -13398,7 +13398,7 @@
    "id": "97a12a480eb0",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -13462,7 +13462,7 @@
    "id": "9ccc0bc116be",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -13484,7 +13484,7 @@
    "id": "182249e105f6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13506,7 +13506,7 @@
    "id": "2aeac1b319d2",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13528,7 +13528,7 @@
    "id": "dbded93f5107",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -13590,7 +13590,7 @@
    "id": "0db5d0132d1c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -13736,7 +13736,7 @@
    "id": "8cc5621f175e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "parlament",
@@ -13774,7 +13774,7 @@
    "id": "3b7eb037a38a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T14:19:12+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13796,7 +13796,7 @@
    "id": "eab89cf55af6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13818,7 +13818,7 @@
    "id": "560747868a66",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13840,7 +13840,7 @@
    "id": "7fca87cec38a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13862,7 +13862,7 @@
    "id": "d5c2727d8c25",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -13922,7 +13922,7 @@
    "id": "12ad1bc2acc2",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -13967,7 +13967,7 @@
    "id": "d6733b2cf8f9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -13989,7 +13989,7 @@
    "id": "ea2dd3cfdf06",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14011,7 +14011,7 @@
    "id": "2b646297f83f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14052,7 +14052,7 @@
    "id": "dade00e5ce21",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14074,7 +14074,7 @@
    "id": "e338e47401fc",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14157,7 +14157,7 @@
    "id": "f15dd0396d0b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14179,7 +14179,7 @@
    "id": "bcfa5bbef987",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14201,7 +14201,7 @@
    "id": "dc26ef112a09",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14223,7 +14223,7 @@
    "id": "ef20048b8799",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14245,7 +14245,7 @@
    "id": "5fbd5039173d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14286,7 +14286,7 @@
    "id": "c28b9bcf6980",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14308,7 +14308,7 @@
    "id": "05ca64b55d64",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -14351,7 +14351,7 @@
    "id": "ade077223453",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-26T21:50:20+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14370,7 +14370,7 @@
    "id": "f737c4c0ca1f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T05:55:34+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14389,7 +14389,7 @@
    "id": "9fd6f9f79546",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T05:55:34+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14408,7 +14408,7 @@
    "id": "1824ed9db5b8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T05:55:34+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14430,7 +14430,7 @@
    "id": "a582efb10cf9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14452,7 +14452,7 @@
    "id": "d6d6b1f0955e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14474,7 +14474,7 @@
    "id": "b3beeea144bd",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14496,7 +14496,7 @@
    "id": "20d6b020278a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -14518,7 +14518,7 @@
    "id": "aa9b23e1663b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "moncloa",
@@ -14539,7 +14539,7 @@
    "id": "18cf7a3f64a8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T19:56:06+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14561,7 +14561,7 @@
    "id": "a46fa729164f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "parlament",
@@ -14580,7 +14580,7 @@
    "id": "d435144297cc",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T15:49:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -14601,7 +14601,7 @@
    "id": "600f70c6251a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14620,7 +14620,7 @@
    "id": "949fd87c3ee9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T05:55:34+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14639,7 +14639,7 @@
    "id": "bb6d88107698",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T05:55:34+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14661,7 +14661,7 @@
    "id": "36b711570d5b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14682,7 +14682,7 @@
    "id": "61c08811d7dc",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -14705,7 +14705,7 @@
    "id": "c01bb6d5d94b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14726,7 +14726,7 @@
    "id": "d0e60535da74",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T05:55:34+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "generalitat",
@@ -14749,7 +14749,7 @@
    "id": "cb9bc766ac84",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -14771,7 +14771,7 @@
    "id": "d10898ae4c94",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "parlament",
@@ -14790,7 +14790,7 @@
    "id": "ee512a7034ad",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T15:49:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14812,7 +14812,7 @@
    "id": "6e98ce633b89",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "acn",
@@ -14831,7 +14831,7 @@
    "id": "0228e5a7d119",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T05:55:34+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14853,7 +14853,7 @@
    "id": "942af5b9631a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -14875,7 +14875,7 @@
    "id": "387248980f4b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T21:53:09+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -14896,7 +14896,138 @@
    "id": "2b85c231c698",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La vicepresidenta tercera del Gobierno y ministra para la Transición Ecológica y el Reto Demográfico, Sara Aagesen Muñoz, vota en la localidad madrileña de Alcobendas. Pabellon Deportivo Distrito Centro, avda. Olímpica, 22",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:00",
+   "lugar": "Alcobendas (Madrid)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "55911a83e0ec",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Abren los colegios electorales en toda España hasta las 20:00 horas",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:00",
+   "lugar": "ELECCIONES GENERALES",
+   "notas": [
+    "POLÍTICA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "cfe42b2c2cbf",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente del Gobierno y candidato socialista a la reeleción, Pedro Sánchez, acude a votar al colegio Nuestra Señora del Buen Consejo entre las 09:00 y las 09:30. Calle de Juan Montalvo, 30",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "43b775bd0db3",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El vicepresidente primero del Gobierno y ministro de Economía, Comercio y Empresa, Carlos Cuerpo, vota en el CEIP Ramiro de Maetzu de Madrid. C/ Serrano, 127",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "a4957ebc0bfa",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El coordinador de IU, Antonio Maíllo, vota en el colegio Salesiano Santísima Trinidad. C/ María Auxiliadora, 18 E",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:00",
+   "lugar": "Sevilla",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "f11278a92081",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El municipio riojano de Vaillarroya, con nueve habitantes censados, trata de mantener su récord de ser el primer municipio de España en cerrar el colegio electoral. Ayuntamiento",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:00",
+   "lugar": "Villarroya (La Rioja)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "e6a889c3785e",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_general",
@@ -15061,6 +15192,115 @@
    "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
   },
   {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El ministro de Cultura y candidato de Comuns-Frente Amplio al Congreso, Ernest Urtasun, atiende a los medios tras votar en su colegio electoral en Barcelona. Institut Escola Projecte. Av. Tibidabo, 16",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:30",
+   "lugar": "Barcelona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "48bf6e9fb6ba",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El president de la Generalitat y del PPCV, Juanfran Pérez Llorca, ejerce su derecho al voto. Casa de la Cultura, junto a la plaza Unión Europea",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:30",
+   "lugar": "Finestrat (Alicante)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "faae9a9c890a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El candidato del PSE-EE al Congreso por Bizkaia, Patxi López, acude a votar en Portugalete (Bizkaia). Centro Cultural Santa Clara. Casilda Iturrizar, 10",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:30",
+   "lugar": "Portugalete (Bizkaia)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSE-EE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "dba270160e79",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "ELECCIONES PP- El alcalde de Madrid, José Luis Martínez-Almeida, vota en el colegio La Inmaculada Marillac. Calle García de Paredes, 37",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:45",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "6f60ee0e0242",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El vicesecretario de Política Autonómica, Local y Análisis Electoral del PP y candidato al Congreso por Málaga, Elías Bendodo, acude a votar. Escuelas Ave María. Avenida Sor Teresa Prat, 51",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "09:45",
+   "lugar": "Málaga",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2c712a362f7f",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
    "fuente": "psoe_general",
    "organismo": "PSOE",
    "persona": "",
@@ -15133,6 +15373,512 @@
    "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
   },
   {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El secretario general de Vox, Ignacio Garriga, atiende a los medios tras ejercer su derecho al voto en Barcelona. Centro Cívico Vil·la Florida. C/ Muntaner, 544",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Barcelona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES VOX"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "566b695ffed4",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El ministro de Agricultura, Pesca y Alimentación, Luis Planas, ejerce su derecho a voto en la Sala Vimcorsa. Sala Vimcorsa",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Córdoba",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "fb5d8ba9b230",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El secretario general de EH Bildu, Arnaldo Otegi, vota en la Casa de Cultura de Elgoibar",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Elgoibar (Gipuzkoa)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES EH BILDU"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "e4c9ed4f1f07",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente de la Generalitat de Cataluña, Salvador Illa, atiende a los medios después de votar en la Escuela Pilar Mestres de la Roca del Vallès. Escuela Pilar Mestres. C/ Goya, 7",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "La Roca del Vallès (Barcelona)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSC"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "0bfddea5baa9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El ministro de la Presidencia, Justicia y Relaciones con las Cortes, Félix Bolaños, vota en el IES Juan de la Cierva de Madrid. Calle de la Caoba, 1",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "513641b36858",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La cabeza de lista del PSOE balear al Congreso, Francina Armengol, ejerce su derecho a voto en las elecciones del 29N. Colegio Sant Felip Neri",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Palma",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b34a38000435",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El secretario general de Junts, Jordi Turull, vota en su colegio electoral en Parets del Vallès. Escuela Lluís Piqué",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Parets del Vallès (Barcelona)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES JUNTS"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4c597355f3db",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El secretario general del PP y número uno de su formación al Congreso por A Coruña, Miguel Tellado, vota en un colegio electoral del barrio ferrolano de Canido. Colegio Cruceiro de Canido, calle Doctor Fleming",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Santiago de Compostela",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "392231aa7c35",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La ministra de Igualdad y cabeza de lista del PSOE al Congreso de los Diputados por Valladolid, Ana Redondo, ejerce su derecho al voto en Valladolid. Centro Cívico El Campillo. Calle Hostilleros, 1",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Valladolid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "a1c35cac3687",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La cabeza de lista al Congreso del PSPV-PSOE al Congreso por Valencia y secretaria de Igualdad del PSOE, Pilar Bernabé, vota en el centro municipal de juventud de Campanar. C/ Valle de la Ballestera",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "València",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSPV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c172f4eab948",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La cabeza de lista del PSN al Congreso y ministra de Inclusión, Elma Saiz, vota en su colegio electoral. En la votación le acompañará la secretaria general del PSN-PSOE y presidenta de Navarra, María Chivite. C.P San Francisco",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:15",
+   "lugar": "Pamplona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSN"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c153ae523f83",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La candidata de Frente Amplio al Congreso y cocoordinadora de Movimiento Sumar, Verónica Barbero, deposita su voto en las elecciones generales. Sabarís. Avenida Dr. D. Benito Fariña 2",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Baiona (Pontevedra)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "855af790678d",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente de la Ciudad y del PP de Ceuta, Juan Jesús Vivas, ejerce su derecho al voto. Casa de la Juventud",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Ceuta",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "5e9393ca2d6f",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente de Canarias, Fernando Clavijo, ejerce su derecho al voto. Gimnasio de La Manzanilla",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "La Laguna (Tenerife)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES CC"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b892efe34d39",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La candidata de Podemos a la Presidencia del Gobierno, Irene Montero, ofrece declaraciones tras votar acompañada por la secretaria general de Podemos, Ione Belarra. Colegio Público La Navata. Calle Estanque, 8",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "La Navata (Madrid)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PODEMOS"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "f81b4699baff",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La candidata del PP al Congreso por León, Ester Muñoz, ejerce su derecho al voto. Escuelas Viejas Carbajal de la Legua",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "León",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "371ad261aa89",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La ministra de Sanidad, Mónica García, vota en el Colegio Santa María del Pilar de Madrid. C/ de los Reyes Magos, 3",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "8a6c52fdb18a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El candidato del PP a la Presidencia del Gobierno, Alberto Núñez Feijóo, acude a votar al colegio Ramiro de Maeztu. C/ Serrano, 127",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4f3c43f66a7b",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El secretario general del PSOE-M y ministro para la Transformación Digital, Óscar López, vota en el CEIP Ermita del Santo. Paseo Ermita del Santo, 18",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "26831d6f1fb9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la apertura de los colegios electorales y la constitución de las mesas de votación. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Av. del Partenón, 5",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c1d168110c13",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El candidato de Teruel Existe al Congreso, Tomás Guitarte, ejerce su derecho al voto. Ayuntamiento",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Navarrete (Teruel)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES TERUEL EXISTE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "e2dfe8f75138",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La secretaria de Organización del PSOE y número 3 al Congreso por Valencia, Rebeca Torró, vota en el colegio electoral del campus de la Universitat de València en Ontinyent. Avenida del Comte de Torrefiel",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Ontinyent (Valencia)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSPV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "a0dad6ae53f4",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La portavoz y cabeza de lista al Congreso por Gipuzkoa, Maribel Vaquero, vota en el frontón municipal y hace declaraciones. Frontón municipal",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Urnieta (Gipuzkoa)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PNV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "02b0ca8a0fa1",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
    "fuente": "ajbcn",
    "organismo": "Ajuntament de Barcelona",
    "persona": "",
@@ -15151,7 +15897,249 @@
    "id": "9f6c3865a128",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T14:19:12+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El cabeza de lista de ERC al Congreso por Barcelona, Gabriel Rufián, vota en su colegio electoral en Badalona (Barcelona). Escuela Mercè Rodoreda. Av. Catalunya, 30",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Badalona (Barcelona)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES ERC"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b09362347974",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El cabeza de lista al Congreso de EH Bildu por Bizkaia, Oskar Matute, ejerce su derecho al voto en un colegio de Barakaldo. Gurutzeta Eskola. Calle Labrostegi",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Barakaldo (Vizcaya)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES EH BILDU"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2f865e8b6d26",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La candidata del Frente Amplio a la presidencia del Gobierno, Ada Colau, vota en su colegio electoral en Barcelona y posteriormente atiende a los medios. Centro Cívico La Sedeta. C/ Sicília, 321",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Barcelona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c335a13fc8eb",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El alcalde de Barcelona, Jaume Collboni, atiende a los medios tras ejercer su derecho a voto en las elecciones generales. Escuela Casp-Sagrat Cor de Jesús. C/ Casp, 25",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Barcelona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSC"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "01f1cf168ea6",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El número dos al Congreso del PSOE por Valencia y ministro de Hacienda, Arcadi España, vota en el CEIP Navarro Darás de Carcaixent",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Carcaixent (Valencia)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSPV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "06e26a75b0e5",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El ministro de Asuntos Exteriores, Unión Europea y Cooperación, José Manuel Albares, vota en el Instituto San Isidro de Madrid. C. de Toledo, 39",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "137c53e773ee",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente de la Junta y del PP andaluz, Juanma Moreno, vota en el Colegio Sagrado Corazón de Málaga. Calle Liborio García, 3",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Málaga",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "f336a3aa921b",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El candidato de Frente Amplio, Emilio Delegado, vota en el CEIP Maruja Mallo. Avenida de la Osa Menor, 1",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Móstoles (Madrid)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "1539a0af8fdc",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La cabeza de lista del PSOE al Congreso por Asturias, Adriana Lastra, vota en el CP Germán Fernández Ramos. C/ Manuel Fernández Avello, 12",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Oviedo",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "6429473071bc",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La cabeza de lista del PSOE al Congreso por Ciudad Real y ministra de Vivienda, Isabel Rodríguez, vota en su colegio electoral. CEIP Giner de los Ríos. Paseo San Gregorio, 84",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Puertollano (Ciudad Real)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4f5bd904f897",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La presidenta de Cantabria, María José Sáenz de Buruaga, vota en el colegio Eloy Villanueva de Santander. C/San Pedro del Mar, 53",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Santander",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "cea5cf088261",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "parlament",
@@ -15170,7 +16158,293 @@
    "id": "dc2109653e2b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T15:49:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente del Parlamento de Cataluña, Josep Rull, atiende a los medios tras ejercer su derecho al voto en Terrassa (Barcelona). Escuela Lanaspa-Giralt. C/ Pantà, 10",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Terrassa (Barcelona)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES JUNTS"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "73dea2cfd50f",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La cabeza de lista del PSOE al Congreso por Toledo y ministra de Educación, Milagros Tolón, vota en su colegio electoral. Centro Social de Santa María de Benquerencia",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Toledo",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "cc75646d5568",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente de Castilla-La Mancha y secretario general del PSOE castellanomanchego, Emiliano García-Page, vota en su colegio electoral. Colegio Ciudad de Nara",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Toledo",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "fbbfa0da9cf9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La cabeza de lista del PP al Congreso por Valencia y alcaldesa de la capital valenciana, María José Catalá, vota en el instituto Sant Vicent Ferrer. C/ Almirante Cadarso, 22",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Valencia",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "8733242b5a41",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Votación del presidente del PNV, Aitor Esteban. Escuelas Zubialde",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Zeberio (Bizkaia)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PNV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "19c846139a57",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La presidenta del Partido Popular de Extremadura, María Guardiola, atiende a los medios de comunicación antes de ejercer su derecho al voto. Hotel Extremadura",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:30",
+   "lugar": "Cáceres",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "db4e00bcafc1",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La secretaria general del PSPV-PSOE y ministra de Ciencia, Diana Morant, vota en el local de la Falla Marqués de Campo-Perú de Gandia",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:30",
+   "lugar": "Gandia (Valencia)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSPV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ad93c35e8411",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El líder de Vox y candidato de esta formación a la presidencia del Gobierno, Santiago Abascal, ejerce su derecho al voto en el Colegio Pinar del Rey. Avenida de San Luis, 23",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES VOX"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d5a670f6f9c6",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El secretario general del PSE-EE, Eneko Andueza, vota en un colegio de Portugalete. Colegio Público Maestro Zubeldia",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:30",
+   "lugar": "Portugalete (Bizkaia)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSE-EE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d667817f4b41",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El portavoz de Adelante Andalucía, José Ignacio García, votará acompañado de su madre en la Sala Paul, Jerez de la Frontera. Sala Paul, Jerez de la Frontera",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "11:30",
+   "lugar": "Sevilla",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES ADELANTE ANDALUCÍA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4d590072e438",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El secretario general de la FSA-PSOE y presidente del Principado de Asturias, Adrián Barbón, vota en el CP Elena Sánchez Tamargo. C/ Luis Alonso",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "12:00",
+   "lugar": "Pola de Laviana (Asturias)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2ff52cc713c6",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente de la Xunta y líder del PP gallego, Alfonso Rueda, vota este domingo en el colegio electoral situado en el Centro Galego de Tecnificación Deportiva de Pontevedra. Centro Galego de Tecnificación Deportiva de Pontevedra, en la calle Padre Fernando Olmedo",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "12:00",
+   "lugar": "Pontevedra",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "170952c26f9a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El presidente de la Junta de Castilla y León y del PP-CyL, Alfonso Fernández Mañueco, ejerce su derecho al voto en Salamanca. Delegación Territorial de Economía y Hacienda. Plaza de la Constitución,1",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "12:00",
+   "lugar": "Salamanca",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c441d93b984e",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15192,7 +16466,51 @@
    "id": "53d3ca9fb256",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Votación del lehendakari, Imanol Pradales. Centro Cultural Santa Clara. C/ Casilda Iturrizar, 10",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "12:30",
+   "lugar": "Portugalete (Bizkaia)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PNV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "43e50ce09b95",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la participación registrada a las 14:00 horas en las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Avenida del Partenón, 5",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "14:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "5c270a97cb2a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15214,7 +16532,359 @@
    "id": "f3d81ddb91fa",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Conciertos del grupo local Lalians, Lucha Luna, desde Seattle y el DJ John Grant para clausurar el Fona Fall Fest 2026. Club Mutante",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "17:00",
+   "lugar": "Palma",
+   "notas": [
+    "CULTURA Y TENDENCIAS",
+    "MÚSICA FESTIVAL"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "87e129ac1de1",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Junts per Catalunya hace seguimiento de la noche electoral desde el Hotel Catalonia Eixample 1864. Hotel Catalonia Eixample 1864. C/ Roger de Llúria, 60 y 'streaming' en el canal de YouTube de Junts per Catalunya",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "17:30",
+   "lugar": "Barcelona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES JUNTS"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b35e99b7d6a0",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Comuns-Frente Amplio hace seguimiento de los resultados de la noche electoral desde su sede en Barcelona. Sede de Comuns. C/ Marina, 131",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Barcelona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "612736ff7345",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "ERC hace seguimiento de la noche electoral desde la Sala de Exposiciones del Campus UPF Ciutadella. Sala de Exposiciones del Campus UPF Ciutadella. C/ Ramon Trias Fargas, 25-27",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Barcelona",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES ERC"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "f45b01c10b93",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Seguimiento de la noche electoral de Frente Amplio y rueda de prensa de valoración de los resultados Espacio Larra. Calle de Larra, 14",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ffd3a73e1dd2",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Seguimiento de la noche electoral de Podemos con posibles intervenciones para analizar los resultados Sede de Podemos. Calle Francisco Villaespesa, 18",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PODEMOS"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "122fe84f09dc",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Representación de 'Tot fent la bella Helena\", una coproducción del Teatre Principal y el Teatre Lliure de Barcelona, con puesta en escena del mallorquín Miquel Mas Fiol. Teatro Principal",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Palma",
+   "notas": [
+    "CULTURA Y TENDENCIAS",
+    "TEATRO PRINCIPAL"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "bdf713224f03",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La ministra de Infancia y Juventud, Sira Rego, vota en Rivas Vaciamadrid (Madrid). Ciudad Educativa Municipal Hipatia, Avenida Ocho de marzo, 1",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Rivas Vaciamadrid (Madrid)",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES FRENTE AMPLIO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "44e80a69aa2d",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Los dirigentes del PP se reúnen en la sede del partido de la calle Génova para el seguimiento de la noche electoral Sede del PP. Génova 13",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PP"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "7bb6ed1c8930",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la participación registrada a las 18:00 horas en las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E.. Av. del Partenón, 5",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "18:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "67ddbcc1db2c",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Los dirigentes de Vox se dan cita en la sede del partido en la calle Bambú para el seguimiento de la noche electoral. Calle Bambú 12",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "19:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES VOX"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "aac274c8ea06",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Los dirigentes del PSOE se reúnen en la sede del PSOE en Ferraz para el seguimiento de la noche electoral. Calle Ferraz, 70",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "19:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PSOE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "853aff02fed0",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Dirigentes y candidatos del PNV se reúnen en la sede del partido en Bilbao para seguir el escrutinio de los resultados de las elecciones generales. Sabin Etxea",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "20:00",
+   "lugar": "Bilbao",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES PNV"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "341179ac15fa",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "EH Bildu sigue la noche electoral en el Mercado del Ensanche de Bilbao, donde se dan cita sus dirigentes y candidatos a las elecciones. Mercado del Ensanche",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "20:00",
+   "lugar": "Bilbao",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES EH BILDU"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "299c04b13511",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "Adelante Andalucía, con el líder de esta formación, José Ignacio García, a la cabeza, sigue el escrutinio y los resultados de las elecciones generales en la Casa Sáhara de Sevilla, un espacio sociocultural vinculado a la solidaridad con el pueblo saharaui y distintos colectivos sociales. Casa Sáhara, calle Virgen del Carmen Dolorosa, 7",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "20:00",
+   "lugar": "Sevilla",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES ADELANTE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "16c44bbc1c40",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La ministra portavoz del Gobierno, Elma Saiz, y el ministro del Interior, Fernando Grande-Marlaska, comparecen en rueda de prensa para facilitar los resultados provisionales de las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Avenida del Partenón, 5",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": "22:30",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "ELECCIONES GENERALES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "84ba36727ef9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "moncloa",
@@ -15235,7 +16905,51 @@
    "id": "234c785a0ee4",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T17:41:02+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "La dársena de Escombreras, del puerto murciano de Cartagena, la única con calado suficiente para acogerlo del Levante español, se prepara para recibir el buque Med Emre. Dársena de Escombreras",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": null,
+   "lugar": "Cartagena (Murcia)",
+   "notas": [
+    "SOCIEDAD",
+    "NAUFRAGIO IBIZA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "f3d847f0a308",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-11-29",
+   "titulo": "El XVIII Congreso Nacional del Medioambiente (CONAMA) arranca mañana lunes con la entrega del Premio a la Sostenibilidad de Pequeños y Medianos Municipios, concedido este año al proyecto MADRE, Manejo Agroecológico y Desarrollo rural en Ecosistemas de la Sierra de las Nieves",
+   "url": "https://www.infobae.com/espana/agencias/2026/11/28/temas-del-dia-de-efe-espana-del-domingo-29-de-noviembre-de-2026/",
+   "hora": null,
+   "lugar": "Madrid",
+   "notas": [
+    "SOCIEDAD",
+    "CONGRESO MEDIOAMBIENTE"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "3674cddde054",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-11-28T21:33:29+00:00",
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -15256,7 +16970,7 @@
    "id": "f64166dadef7",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T10:03:07+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15278,7 +16992,7 @@
    "id": "813d5c402f6f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "psoe_senado",
@@ -15321,7 +17035,7 @@
    "id": "879e98f4428b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T14:19:12+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -15342,7 +17056,7 @@
    "id": "2667f7a34917",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-27T14:19:12+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15363,7 +17077,7 @@
    "id": "f0b2e6f241a9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15385,7 +17099,7 @@
    "id": "f3ebdeaee38b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15407,7 +17121,7 @@
    "id": "68c068fccc51",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15428,7 +17142,7 @@
    "id": "61a0daa70aae",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15450,7 +17164,7 @@
    "id": "4359adab284f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15472,7 +17186,7 @@
    "id": "5991f62ccf40",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15494,7 +17208,7 @@
    "id": "feed8850311f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15516,7 +17230,7 @@
    "id": "ffe7e4b915fc",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15537,7 +17251,7 @@
    "id": "280809ac516f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15558,7 +17272,7 @@
    "id": "346b617a046c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15580,7 +17294,7 @@
    "id": "0e394c9f0f73",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15602,7 +17316,7 @@
    "id": "25f7f793ec0a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15624,7 +17338,7 @@
    "id": "740c79273d1d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15646,7 +17360,7 @@
    "id": "45955f80c8fb",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15667,7 +17381,7 @@
    "id": "903612181139",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15688,7 +17402,7 @@
    "id": "415c256e31a6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15709,7 +17423,7 @@
    "id": "0fa58b72fb5a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15731,7 +17445,7 @@
    "id": "5275007c1b99",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15753,7 +17467,7 @@
    "id": "91ca11152e33",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15775,7 +17489,7 @@
    "id": "2d213d6c2506",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15797,7 +17511,7 @@
    "id": "169a7be2469c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15818,7 +17532,7 @@
    "id": "3f541a2acb2d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15840,7 +17554,7 @@
    "id": "356e2070f7c9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15862,7 +17576,7 @@
    "id": "ef927a894511",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15886,7 +17600,7 @@
    "id": "c7305b00b8ef",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15908,7 +17622,7 @@
    "id": "1f941450c288",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15930,7 +17644,7 @@
    "id": "472203cb1be1",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15951,7 +17665,7 @@
    "id": "e4504c9e7cf8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15975,7 +17689,7 @@
    "id": "22bf86aaeaf9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -15999,7 +17713,7 @@
    "id": "7cf1135b328c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16021,7 +17735,7 @@
    "id": "66f9a74ca12d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16043,7 +17757,7 @@
    "id": "903ee94486e4",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16065,7 +17779,7 @@
    "id": "cdf3bfaba03d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16087,7 +17801,7 @@
    "id": "4062da263ce4",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16109,7 +17823,7 @@
    "id": "1f9e52a6dc82",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16131,7 +17845,7 @@
    "id": "5829e686b5f8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16152,7 +17866,7 @@
    "id": "fb35dcda5008",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16174,7 +17888,7 @@
    "id": "cb838532ea45",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16196,7 +17910,7 @@
    "id": "2d81996c4b72",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16217,7 +17931,7 @@
    "id": "b36f6fbdeb43",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16239,7 +17953,7 @@
    "id": "10a99b6ad8ad",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16262,7 +17976,7 @@
    "id": "5f9c8552a61d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16284,7 +17998,7 @@
    "id": "c8f1974bc45a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16306,7 +18020,7 @@
    "id": "c951d825b01c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16327,7 +18041,7 @@
    "id": "70ffa89f71d6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16349,7 +18063,7 @@
    "id": "17dfb6367b7e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16370,7 +18084,7 @@
    "id": "f611514a1e22",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16391,7 +18105,7 @@
    "id": "2bbd57228af5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16412,7 +18126,7 @@
    "id": "91b7f1d382a3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16433,7 +18147,7 @@
    "id": "d9dfeb8f2f1c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16457,7 +18171,7 @@
    "id": "511dd75d308b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16478,7 +18192,7 @@
    "id": "a20e537ed776",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16500,7 +18214,7 @@
    "id": "c778446cfdac",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16521,7 +18235,7 @@
    "id": "ea3607df529a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16542,7 +18256,7 @@
    "id": "da33307454e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16564,7 +18278,7 @@
    "id": "fb43241536f3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16585,7 +18299,7 @@
    "id": "684ddf19933b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16606,7 +18320,7 @@
    "id": "52885beeee68",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16627,7 +18341,7 @@
    "id": "b1b8c2d4f23b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16648,7 +18362,7 @@
    "id": "f5f8466042a6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16670,7 +18384,7 @@
    "id": "817f3d215458",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16691,7 +18405,7 @@
    "id": "0d4900ef6ac6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16712,7 +18426,7 @@
    "id": "4020eed413ab",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16734,7 +18448,7 @@
    "id": "facf19fa896f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16755,7 +18469,7 @@
    "id": "f441a5fc66e6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16777,7 +18491,7 @@
    "id": "de91fa87b118",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16798,7 +18512,7 @@
    "id": "c1100dbed0e5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16819,7 +18533,7 @@
    "id": "842e717327f0",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16841,7 +18555,7 @@
    "id": "eb1e06819f9d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16862,7 +18576,7 @@
    "id": "9365a42f5f96",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16883,7 +18597,7 @@
    "id": "4e9595950ab6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16904,7 +18618,7 @@
    "id": "9d6d67358b46",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16926,7 +18640,7 @@
    "id": "6a0d319242ca",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16947,7 +18661,7 @@
    "id": "bc930f285a03",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16968,7 +18682,7 @@
    "id": "092d3d511537",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   },
   {
    "fuente": "diba",
@@ -16989,7 +18703,7 @@
    "id": "f53212390841",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-11-28T19:48:49+00:00"
+   "visto_ultima_vez": "2026-11-28T21:33:29+00:00"
   }
  ]
 }

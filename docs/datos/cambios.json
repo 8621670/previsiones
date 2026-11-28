@@ -1,6 +1,786 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "cfe42b2c2cbf",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Abren los colegios electorales en toda España hasta las 20:00 horas"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "43b775bd0db3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El presidente del Gobierno y candidato socialista a la reeleción, Pedro Sánchez, acude a votar al colegio Nuestra Señora del Buen Consejo entre las 09:00 y las 09:30. Calle de Juan Montalvo, 30"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "f11278a92081",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El coordinador de IU, Antonio Maíllo, vota en el colegio Salesiano Santísima Trinidad. C/ María Auxiliadora, 18 E"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "a4957ebc0bfa",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El vicepresidente primero del Gobierno y ministro de Economía, Comercio y Empresa, Carlos Cuerpo, vota en el CEIP Ramiro de Maetzu de Madrid. C/ Serrano, 127"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "55911a83e0ec",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "La vicepresidenta tercera del Gobierno y ministra para la Transición Ecológica y el Reto Demográfico, Sara Aagesen Muñoz, vota en la localidad madrileña de Alcobendas. Pabellon Deportivo Distrito Centro, avda. Olímpica, 22"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "e6a889c3785e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El municipio riojano de Vaillarroya, con nueve habitantes censados, trata de mantener su récord de ser el primer municipio de España en cerrar el colegio electoral. Ayuntamiento"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "48bf6e9fb6ba",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El ministro de Cultura y candidato de Comuns-Frente Amplio al Congreso, Ernest Urtasun, atiende a los medios tras votar en su colegio electoral en Barcelona. Institut Escola Projecte. Av. Tibidabo, 16"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "faae9a9c890a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El president de la Generalitat y del PPCV, Juanfran Pérez Llorca, ejerce su derecho al voto. Casa de la Cultura, junto a la plaza Unión Europea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "dba270160e79",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El candidato del PSE-EE al Congreso por Bizkaia, Patxi López, acude a votar en Portugalete (Bizkaia). Centro Cultural Santa Clara. Casilda Iturrizar, 10"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "6f60ee0e0242",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:45",
+  "persona": "",
+  "titulo": "ELECCIONES PP- El alcalde de Madrid, José Luis Martínez-Almeida, vota en el colegio La Inmaculada Marillac. Calle García de Paredes, 37"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "2c712a362f7f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "09:45",
+  "persona": "",
+  "titulo": "El vicesecretario de Política Autonómica, Local y Análisis Electoral del PP y candidato al Congreso por Málaga, Elías Bendodo, acude a votar. Escuelas Ave María. Avenida Sor Teresa Prat, 51"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "137c53e773ee",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El ministro de Asuntos Exteriores, Unión Europea y Cooperación, José Manuel Albares, vota en el Instituto San Isidro de Madrid. C. de Toledo, 39"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "513641b36858",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El ministro de la Presidencia, Justicia y Relaciones con las Cortes, Félix Bolaños, vota en el IES Juan de la Cierva de Madrid. Calle de la Caoba, 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "b34a38000435",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La cabeza de lista del PSOE balear al Congreso, Francina Armengol, ejerce su derecho a voto en las elecciones del 29N. Colegio Sant Felip Neri"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "392231aa7c35",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El secretario general del PP y número uno de su formación al Congreso por A Coruña, Miguel Tellado, vota en un colegio electoral del barrio ferrolano de Canido. Colegio Cruceiro de Canido, calle Doctor Fleming"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "0bfddea5baa9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El presidente de la Generalitat de Cataluña, Salvador Illa, atiende a los medios después de votar en la Escuela Pilar Mestres de la Roca del Vallès. Escuela Pilar Mestres. C/ Goya, 7"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "566b695ffed4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El secretario general de Vox, Ignacio Garriga, atiende a los medios tras ejercer su derecho al voto en Barcelona. Centro Cívico Vil·la Florida. C/ Muntaner, 544"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "a1c35cac3687",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La ministra de Igualdad y cabeza de lista del PSOE al Congreso de los Diputados por Valladolid, Ana Redondo, ejerce su derecho al voto en Valladolid. Centro Cívico El Campillo. Calle Hostilleros, 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "fb5d8ba9b230",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El ministro de Agricultura, Pesca y Alimentación, Luis Planas, ejerce su derecho a voto en la Sala Vimcorsa. Sala Vimcorsa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "4c597355f3db",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El secretario general de Junts, Jordi Turull, vota en su colegio electoral en Parets del Vallès. Escuela Lluís Piqué"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "e4c9ed4f1f07",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El secretario general de EH Bildu, Arnaldo Otegi, vota en la Casa de Cultura de Elgoibar"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "c172f4eab948",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La cabeza de lista al Congreso del PSPV-PSOE al Congreso por Valencia y secretaria de Igualdad del PSOE, Pilar Bernabé, vota en el centro municipal de juventud de Campanar. C/ Valle de la Ballestera"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "c153ae523f83",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:15",
+  "persona": "",
+  "titulo": "La cabeza de lista del PSN al Congreso y ministra de Inclusión, Elma Saiz, vota en su colegio electoral. En la votación le acompañará la secretaria general del PSN-PSOE y presidenta de Navarra, María Chivite. C.P San Francisco"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "8a6c52fdb18a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La ministra de Sanidad, Mónica García, vota en el Colegio Santa María del Pilar de Madrid. C/ de los Reyes Magos, 3"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "4f3c43f66a7b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El candidato del PP a la Presidencia del Gobierno, Alberto Núñez Feijóo, acude a votar al colegio Ramiro de Maeztu. C/ Serrano, 127"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "f81b4699baff",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La candidata de Podemos a la Presidencia del Gobierno, Irene Montero, ofrece declaraciones tras votar acompañada por la secretaria general de Podemos, Ione Belarra. Colegio Público La Navata. Calle Estanque, 8"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "26831d6f1fb9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El secretario general del PSOE-M y ministro para la Transformación Digital, Óscar López, vota en el CEIP Ermita del Santo. Paseo Ermita del Santo, 18"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "02b0ca8a0fa1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La portavoz y cabeza de lista al Congreso por Gipuzkoa, Maribel Vaquero, vota en el frontón municipal y hace declaraciones. Frontón municipal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "855af790678d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La candidata de Frente Amplio al Congreso y cocoordinadora de Movimiento Sumar, Verónica Barbero, deposita su voto en las elecciones generales. Sabarís. Avenida Dr. D. Benito Fariña 2"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "a0dad6ae53f4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La secretaria de Organización del PSOE y número 3 al Congreso por Valencia, Rebeca Torró, vota en el colegio electoral del campus de la Universitat de València en Ontinyent. Avenida del Comte de Torrefiel"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "5e9393ca2d6f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El presidente de la Ciudad y del PP de Ceuta, Juan Jesús Vivas, ejerce su derecho al voto. Casa de la Juventud"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "b892efe34d39",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El presidente de Canarias, Fernando Clavijo, ejerce su derecho al voto. Gimnasio de La Manzanilla"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "371ad261aa89",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La candidata del PP al Congreso por León, Ester Muñoz, ejerce su derecho al voto. Escuelas Viejas Carbajal de la Legua"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "e2dfe8f75138",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El candidato de Teruel Existe al Congreso, Tomás Guitarte, ejerce su derecho al voto. Ayuntamiento"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "c1d168110c13",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la apertura de los colegios electorales y la constitución de las mesas de votación. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Av. del Partenón, 5"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "c335a13fc8eb",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La candidata del Frente Amplio a la presidencia del Gobierno, Ada Colau, vota en su colegio electoral en Barcelona y posteriormente atiende a los medios. Centro Cívico La Sedeta. C/ Sicília, 321"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "cc75646d5568",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La cabeza de lista del PSOE al Congreso por Toledo y ministra de Educación, Milagros Tolón, vota en su colegio electoral. Centro Social de Santa María de Benquerencia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "b09362347974",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El cabeza de lista de ERC al Congreso por Barcelona, Gabriel Rufián, vota en su colegio electoral en Badalona (Barcelona). Escuela Mercè Rodoreda. Av. Catalunya, 30"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "2f865e8b6d26",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El cabeza de lista al Congreso de EH Bildu por Bizkaia, Oskar Matute, ejerce su derecho al voto en un colegio de Barakaldo. Gurutzeta Eskola. Calle Labrostegi"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "1539a0af8fdc",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El candidato de Frente Amplio, Emilio Delegado, vota en el CEIP Maruja Mallo. Avenida de la Osa Menor, 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "06e26a75b0e5",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El número dos al Congreso del PSOE por Valencia y ministro de Hacienda, Arcadi España, vota en el CEIP Navarro Darás de Carcaixent"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "4f5bd904f897",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La cabeza de lista del PSOE al Congreso por Ciudad Real y ministra de Vivienda, Isabel Rodríguez, vota en su colegio electoral. CEIP Giner de los Ríos. Paseo San Gregorio, 84"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "f336a3aa921b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El presidente de la Junta y del PP andaluz, Juanma Moreno, vota en el Colegio Sagrado Corazón de Málaga. Calle Liborio García, 3"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "19c846139a57",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Votación del presidente del PNV, Aitor Esteban. Escuelas Zubialde"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "cea5cf088261",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La presidenta de Cantabria, María José Sáenz de Buruaga, vota en el colegio Eloy Villanueva de Santander. C/San Pedro del Mar, 53"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "73dea2cfd50f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El presidente del Parlamento de Cataluña, Josep Rull, atiende a los medios tras ejercer su derecho al voto en Terrassa (Barcelona). Escuela Lanaspa-Giralt. C/ Pantà, 10"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "01f1cf168ea6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El alcalde de Barcelona, Jaume Collboni, atiende a los medios tras ejercer su derecho a voto en las elecciones generales. Escuela Casp-Sagrat Cor de Jesús. C/ Casp, 25"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "6429473071bc",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La cabeza de lista del PSOE al Congreso por Asturias, Adriana Lastra, vota en el CP Germán Fernández Ramos. C/ Manuel Fernández Avello, 12"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "8733242b5a41",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La cabeza de lista del PP al Congreso por Valencia y alcaldesa de la capital valenciana, María José Catalá, vota en el instituto Sant Vicent Ferrer. C/ Almirante Cadarso, 22"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "fbbfa0da9cf9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El presidente de Castilla-La Mancha y secretario general del PSOE castellanomanchego, Emiliano García-Page, vota en su colegio electoral. Colegio Ciudad de Nara"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "d5a670f6f9c6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El líder de Vox y candidato de esta formación a la presidencia del Gobierno, Santiago Abascal, ejerce su derecho al voto en el Colegio Pinar del Rey. Avenida de San Luis, 23"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "db4e00bcafc1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La presidenta del Partido Popular de Extremadura, María Guardiola, atiende a los medios de comunicación antes de ejercer su derecho al voto. Hotel Extremadura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "ad93c35e8411",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La secretaria general del PSPV-PSOE y ministra de Ciencia, Diana Morant, vota en el local de la Falla Marqués de Campo-Perú de Gandia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "d667817f4b41",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El secretario general del PSE-EE, Eneko Andueza, vota en un colegio de Portugalete. Colegio Público Maestro Zubeldia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "4d590072e438",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El portavoz de Adelante Andalucía, José Ignacio García, votará acompañado de su madre en la Sala Paul, Jerez de la Frontera. Sala Paul, Jerez de la Frontera"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "c441d93b984e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El presidente de la Junta de Castilla y León y del PP-CyL, Alfonso Fernández Mañueco, ejerce su derecho al voto en Salamanca. Delegación Territorial de Economía y Hacienda. Plaza de la Constitución,1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "2ff52cc713c6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El secretario general de la FSA-PSOE y presidente del Principado de Asturias, Adrián Barbón, vota en el CP Elena Sánchez Tamargo. C/ Luis Alonso"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "170952c26f9a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El presidente de la Xunta y líder del PP gallego, Alfonso Rueda, vota este domingo en el colegio electoral situado en el Centro Galego de Tecnificación Deportiva de Pontevedra. Centro Galego de Tecnificación Deportiva de Pontevedra, en la calle Padre Fernando Olmedo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "43e50ce09b95",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Votación del lehendakari, Imanol Pradales. Centro Cultural Santa Clara. C/ Casilda Iturrizar, 10"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "5c270a97cb2a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la participación registrada a las 14:00 horas en las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Avenida del Partenón, 5"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "b35e99b7d6a0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Junts per Catalunya hace seguimiento de la noche electoral desde el Hotel Catalonia Eixample 1864. Hotel Catalonia Eixample 1864. C/ Roger de Llúria, 60 y 'streaming' en el canal de YouTube de Junts per Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "44e80a69aa2d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "La ministra de Infancia y Juventud, Sira Rego, vota en Rivas Vaciamadrid (Madrid). Ciudad Educativa Municipal Hipatia, Avenida Ocho de marzo, 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "ffd3a73e1dd2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Seguimiento de la noche electoral de Frente Amplio y rueda de prensa de valoración de los resultados Espacio Larra. Calle de Larra, 14"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "612736ff7345",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Comuns-Frente Amplio hace seguimiento de los resultados de la noche electoral desde su sede en Barcelona. Sede de Comuns. C/ Marina, 131"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "122fe84f09dc",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Seguimiento de la noche electoral de Podemos con posibles intervenciones para analizar los resultados Sede de Podemos. Calle Francisco Villaespesa, 18"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "f45b01c10b93",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "ERC hace seguimiento de la noche electoral desde la Sala de Exposiciones del Campus UPF Ciutadella. Sala de Exposiciones del Campus UPF Ciutadella. C/ Ramon Trias Fargas, 25-27"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "7bb6ed1c8930",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Los dirigentes del PP se reúnen en la sede del partido de la calle Génova para el seguimiento de la noche electoral Sede del PP. Génova 13"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "67ddbcc1db2c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la participación registrada a las 18:00 horas en las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E.. Av. del Partenón, 5"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "aac274c8ea06",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Los dirigentes de Vox se dan cita en la sede del partido en la calle Bambú para el seguimiento de la noche electoral. Calle Bambú 12"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "853aff02fed0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "Los dirigentes del PSOE se reúnen en la sede del PSOE en Ferraz para el seguimiento de la noche electoral. Calle Ferraz, 70"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "341179ac15fa",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Dirigentes y candidatos del PNV se reúnen en la sede del partido en Bilbao para seguir el escrutinio de los resultados de las elecciones generales. Sabin Etxea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "299c04b13511",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "EH Bildu sigue la noche electoral en el Mercado del Ensanche de Bilbao, donde se dan cita sus dirigentes y candidatos a las elecciones. Mercado del Ensanche"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "16c44bbc1c40",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Adelante Andalucía, con el líder de esta formación, José Ignacio García, a la cabeza, sigue el escrutinio y los resultados de las elecciones generales en la Casa Sáhara de Sevilla, un espacio sociocultural vinculado a la solidaridad con el pueblo saharaui y distintos colectivos sociales. Casa Sáhara, calle Virgen del Carmen Dolorosa, 7"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "84ba36727ef9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "22:30",
+  "persona": "",
+  "titulo": "La ministra portavoz del Gobierno, Elma Saiz, y el ministro del Interior, Fernando Grande-Marlaska, comparecen en rueda de prensa para facilitar los resultados provisionales de las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Avenida del Partenón, 5"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "f3d847f0a308",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": null,
+  "persona": "",
+  "titulo": "La dársena de Escombreras, del puerto murciano de Cartagena, la única con calado suficiente para acogerlo del Levante español, se prepara para recibir el buque Med Emre. Dársena de Escombreras"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "3674cddde054",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": null,
+  "persona": "",
+  "titulo": "El XVIII Congreso Nacional del Medioambiente (CONAMA) arranca mañana lunes con la entrega del Premio a la Sostenibilidad de Pequeños y Medianos Municipios, concedido este año al proyecto MADRE, Manejo Agroecológico y Desarrollo rural en Ecosistemas de la Sierra de las Nieves"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "87e129ac1de1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Conciertos del grupo local Lalians, Lucha Luna, desde Seattle y el DJ John Grant para clausurar el Fona Fall Fest 2026. Club Mutante"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-28T21:33:29+00:00",
+  "id": "bdf713224f03",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-29",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Representación de 'Tot fent la bella Helena\", una coproducción del Teatre Principal y el Teatre Lliure de Barcelona, con puesta en escena del mallorquín Miquel Mas Fiol. Teatro Principal"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-28T17:41:02+00:00",
   "id": "234c785a0ee4",
   "fuente": "moncloa",
@@ -4282,793 +5062,5 @@
   "hora": "17:45",
   "persona": "Hana Jalloul",
   "titulo": "Hana Jalloul: participa en el acto de campaña organizado junto con UGT, “La España Diversa”. Sede de UGT. (Avenida de América, 25) Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "e24963d03a19",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "13:00",
-  "persona": "Nora Abete",
-  "titulo": "La secretaria de Comercio y Consumo, Nora Abete, participa en la tertulia de Portavoces Municipales. Cadena SER. Bilbao"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "f3409aeab302",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "13:00",
-  "persona": "Anabel Mateos",
-  "titulo": "La secretaria adjunta a Organización y de Transparencia y Acción Democrática y cabeza de lista al Congreso por Almería, Anabel Mateos, es entrevistada en el Diario de Almería. (Calle Maestro Serrano, 9) Almería"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "ba10c958a203",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "17:00",
-  "persona": "Anabel Mateos",
-  "titulo": "Anabel Mateos: participa en el acto sectorial de Igualdad del PSOE de Almería. Museo de la Guitarra. Almería"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "8907b7732d04",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "Patxi López",
-  "titulo": "El portavoz del Grupo Parlamentario Socialista y diputado por Bizkaia, Patxi López, participa en una charla-coloquio sobre vivienda y empleo. Centro Musical Ángel García Basoco. Castro-Urdiales (Cantabria)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "cb8602768e0f",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "22:00",
-  "persona": "Patxi López",
-  "titulo": "Patxi López: participa en el debate de ETB2"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "9ae0493473a2",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "20:00",
-  "persona": "Kilian Sánchez San Juan",
-  "titulo": "(hora insular). El secretario de Sanidad de la CEF-PSOE y candidato al Senado por La Palma, Kilian Sánchez San Juan, interviene en un acto de campaña. Auditorio Insular Tomás Cabrera Martín. Los Llanos de Aridane. La Palma"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "ca7c3d076ce8",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "20:00",
-  "persona": "César Mógo",
-  "titulo": "El secretario de Exterior y candidato al Senado, César Mógo, interviene en un mitin de campaña de las Elecciones Generales del 29N. Viveiro. Lugo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "e3d1c4c94469",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-24",
-  "hora": "22:30",
-  "persona": "Alfonso Rodríguez Gómez de Celis",
-  "titulo": "El cabeza de lista por Sevilla y secretario de Política Institucional, Alfonso Rodríguez Gómez de Celis, participa en el debate electoral de Canal Sur TV"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "e5230f30d1c1",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-25",
-  "hora": "09:00",
-  "persona": "Pedro Sánchez",
-  "titulo": "El secretario general del PSOE, presidente del Gobierno y candidato a la reelección, Pedro Sánchez, es entrevistado en la Hora de la 1. La1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "4a919db73c56",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-25",
-  "hora": "18:20",
-  "persona": "Rebeca Torró",
-  "titulo": "La secretaria de Organización y portavoz del PSOE y candidata al Congreso por Valencia, Rebeca Torró, atiende a los medios este miércoles, antes de participar en la manifestación del 25N, Día Internacional para la Eliminación de la Violencia contra las Mujeres. El punto de encuentro estará ubicado en la calle Alcalá, 43, esquina con Gran Vía"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "8e1539b1d7da",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-25",
-  "hora": "10:00",
-  "persona": "Alfonso Rodríguez Gómez de Celis",
-  "titulo": "Alfonso Rodríguez Gómez de Celis: Interviene en el evento 'Hablando de Sevilla', organizado por la Cámara de Comercio de Sevilla. Plaza de la Contratación, 8. Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "dc0223476123",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-25",
-  "hora": "22:30",
-  "persona": "Alfonso Rodríguez Gómez de Celis",
-  "titulo": "Alfonso Rodríguez Gómez de Celis: Participa en el debate elecotral en Canal Sur"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "3feecf188dd8",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-25",
-  "hora": "12:30",
-  "persona": "Anabel Mateos",
-  "titulo": "La secretaria adjunta a Organización y de Transparencia y Acción Democrática y cabeza de lista al Congreso por Almería, Anabel Mateos, es entrevistada en Interalmería Televisión. (Estudios de Interalmería TV. El Toyo-Retamar. Almería)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "ce715a28a1c3",
-  "fuente": "psoe_congreso",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "Patxi López",
-  "titulo": "El portavoz del Grupo Parlamentario Socialista y diputado por Bizkaia, Patxi López, participa en una charla-coloquio sobre vivienda y empleo. En Castro-Urdiales (Cantabria ) - Centro Musical Ángel García Basoco"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "e7c78dc1c312",
-  "fuente": "psoe_congreso",
-  "fecha": "2026-11-24",
-  "hora": "22:00",
-  "persona": "Patxi López",
-  "titulo": "Patxi López: participa en el Debate de ETB2"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "c5256cb4ce9d",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "Juan Espadas",
-  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, interviene en un acto público de la campaña de las Elecciones Generales 29-N, junto al secretario general del PSOE de Gerena, Javier Fernández Gualda, y la candidata por Sevilla al Congreso de los Diputados, Carmen Loli Velasco (Casa del Pueblo, c/ Manolito Gil, 64). Gerena (Sevilla)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "c56b661e1a85",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "25N Dia Internacional de la eliminación de la Violencia contra la Mujer"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "07b3106f419e",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "09:30",
-  "persona": "Concha Andreu Rodríguez",
-  "titulo": "La vicepresidenta segunda de la Mesa de la Diputación Permanente del Senado y senadora por La Rioja, Concha Andreu Rodríguez, interviene en un acto sectorial de Igualdad, en el marco de la campaña de las Elecciones Generales 29- N, junto a la presidenta de Navarra y secretaria general del PSN, María Chivite. (Sede de PSOE, c/ Martínez Zaporta, 7), Logroño (La Rioja)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "1f02d6a039c1",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "Concha Andreu Rodríguez",
-  "titulo": "Concha Andreu Rodríguez: interviene en un acto público de la campaña de las Elecciones Generales del 29-N (Sala Entreviñas, c/ Frontón,9). Aldeanueva de Ebro (La Rioja)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "84a781209bec",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "20:00",
-  "persona": "Concha Andreu Rodríguez",
-  "titulo": "Concha Andreu Rodríguez: interviene un acto público de la campaña de las Elecciones Generales del 29-N, junto al portavoz y candidato a la Alcaldía de Calahorra, Esteban Martínez, el secretario general del PSOE de la La Rioja, Javier García, y la cabeza de lista por La Rioja al Congreso de los Diputados, Elisa Garrido (Hotel Ciudad de Calahorra, c/Maestro Falla, 1). Calahorra (La Rioja)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "03f9c321ae22",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "11:30",
-  "persona": "César Mogo",
-  "titulo": "El portavoz adjunto del Grupo Parlamentario Socialista, senador por Lugo, secretario Exterior de CEF-PSOE y candidato al Senado, César Mogo, interviene en un acto informativo sobre el sistema público de pensiones (Centro cívico Municipal Uxio Novineyra, Rúa Quiroga Ballesteros, s/n). Lugo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "9ded68257653",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "20:00",
-  "persona": "César Mogo",
-  "titulo": "César Mogo: interviene en un mitin de campaña de las Elecciones Generales 29- N en Viveiro (Lugo)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "d9c20fb9ade9",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "Consol Cantenys Arbolí",
-  "titulo": "La secretaria segunda de la Diputación Permanente del Senado y senadora por Girona, Consol Cantenys Arbolí, asiste al acto central de campaña de las Elecciones Generales del 29-N, en el que interviene el secretario general del PSOE, presidente del Gobierno y candidato a la reelección, Pedro Sánchez, junto al primer secretari del PSC, Salvador Illa (Hall 1 de la Fira de Barcelona de Montjuïc, Avda. María Cristina con Plaza de España, s/n). Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "7d9ab9476c37",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-25",
-  "hora": "11:30",
-  "persona": "Juan Espadas",
-  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, participa en un reparto electoral en el marco de las Elecciones Generales del 29-N en la barriada de Alcosa. Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "4b004a7e93da",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-25",
-  "hora": "19:30",
-  "persona": "Juan Espadas",
-  "titulo": "Juan Espadas: participa en la manifestación con motivo del 25N, Día Internacional Para la Eliminación de la Violencia contra las Mujeres, bajo el lema `Frente a la violencia contra las mujeres, ¡ni un paso atrás!, convocada por el Movimiento Feminista (Desde la Pl. de San Francisco hasta la Alameda de Hércules). Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "df5808513bc7",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-25",
-  "hora": "10:30",
-  "persona": "César Mogo",
-  "titulo": "El portavoz adjunto del Grupo Parlamentario Socialista, senador por Lugo, secretario de Exterior de CEF-PSOE y candidato al Senado, César Mogo, participa en un encuentro con alcaldes y portavoces municipales socialistas de la comarca de A Mariña (Hotel Nordés, Avda. da Mariña, 57). Burela (Lugo)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "7e56fd383cba",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-25",
-  "hora": "17:00",
-  "persona": "Concha Andreu Rodríguez",
-  "titulo": "La vicepresidenta segunda de la Mesa de la Diputación Permanente del Senado y senadora por La Rioja, Concha Andreu Rodríguez, asiste al acto Institucional con motivo del Día Internacional de la Eliminación de la Violencia contra las Mujeres, (Parlamento de La Rioja, c/ Marqués de San Nicolás, 11). Logroño (La Rioja)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "a9771aba6a68",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-25",
-  "hora": "11:00",
-  "persona": "María Jesús Álvarez González",
-  "titulo": "La senadora autonómica por el Principado de Asturias, María Jesús Álvarez González, asiste al acto institucional con motivo del Día Internacional de la Eliminación de la Violencia contra las Mujeres, organizado por el Gobierno del Principado de Asturias (Espacio Escénico Plaza La Habana, c/ Alejandro Mon, 9). Posada de Llanera (Asturias)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "e5481c50fe43",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "10:30",
-  "persona": "Juan Espadas",
-  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, participa en un reparto electoral en el marco de las Elecciones Generales del 29-N en la barrio de Valdezorras. Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "305cbf7a3adf",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "18:00",
-  "persona": "Juan Espadas",
-  "titulo": "Juan Espadas: asiste a un acto público de la campaña de las Elecciones Generales 29-N en el que intervienen la secretaria geneal del PSOE Sur, Mª Camen Tejada, el candidato a la Alcaldía de Sevilla, Antonio Muñoz, y la candidata por Sevilla al Congreso de los Diputados, Carmen Castilla (Centro Cívico El Esqueleto, c/Luis Ortiz Muñoz, s/n). Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "6302d2b4d404",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Jornada de Puertas Abiertas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "eda910b12344",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": null,
-  "persona": "Amparo Marco Gual",
-  "titulo": "La senadora por Castellón, Amparo Marco Gual, asiste al I Congreso Internacional de Administración General Local que se celebra, los días 26 y 27 de noviembre, en Madrid (Antigua Casa Consistorial, Pl. de la Villa, 5). Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "1d2c9b407199",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "Ramón Morales Quesada",
-  "titulo": "(hora insular). El senador por Gran Canaria, Ramón Morales Quesada, asiste al acto conmemorativo `Las Meninas´ con motivo del Día Internacional de la Eliminación de la Violencia contra la Mujer, organizado por la Delegación del Gobierno en Canarias (Delegación del Gobierno, Pl. de la Feria, 24). Las Palmas (Gran Canaria)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "73e0ee5abad4",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "(hora insular), asiste a la Gala de Premios del Grupo Social ONCE Canarias (Teatro Guiniguada, c/ Mesa de León, 2) Las Palmas (Gran Canaria)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "da0b4900b2ec",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "13:00",
-  "persona": "Consol Cantenys Arbolí",
-  "titulo": "La secretaria segunda de la Mesa de la Diputación Permanente y senadora por Girona, Consol Cantenys Arbolí, asiste al acto de conmemoración del Día Internacional de la Eliminación de la Violencia contra la Mujer, organizado por el Congreso de los Diputados (Salón de Pasos Perdidos). Congreso de los Diputados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "cc129f60563d",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "15:00",
-  "persona": "César Mogo",
-  "titulo": "El portavoz adjunto del Grupo Parlamentario Socialista, senador por Lugo, secretario de Exterior de CEF-PSOE y candidato al Senado, César Mogo, celebra un encuentro con alcaldes y portavoces municipales socialistas de la comarca de A Ulloa (Casa de la Cultura). Antas de Ulla (Lugo)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "a557535a0a16",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "20:00",
-  "persona": "César Mogo",
-  "titulo": "César Mogo: interviene en un acto de campaña de las Elecciones Generales 29-N en Monterroso (Pabellón de la Feria). Monterroso (Lugo)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "b73dfd7f9e54",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "18:00",
-  "persona": "Txema Oleaga Zalvidea",
-  "titulo": "El senador por Bizkaia, Txema Oleaga Zalvidea, participa en el acto público de cierre de campaña de las Elecciones Generales 29-N, junto al candidato por Bizkaia al Congreso de los Diputados, Patxi López, la portavoz del PSE-EE en Bilbao y candidata a la Alcaldía, Nora Abete, y el vicelehendakari y secretario General del PSE-EE Bizkaia, Mikel Torres (Cúpula del Teatro Campos, c/ Bertendona, 3). Bilbao (Bizkaia)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "7be03cd68219",
-  "fuente": "psoe_senado",
-  "fecha": "2026-11-26",
-  "hora": "18:30",
-  "persona": "Concha Andreu Rodríguez",
-  "titulo": "La vicepresidenta segunda de la Mesa de la Diputación Permanente del Senado y senadora por La Rioja, Concha Andreu Rodríguez, asiste al acto `Homenaje a Mujeres que han Hecho Historia´, en su tercera edición, organizado por el diario Público, la Biblioteca Nacional de España y la Fundación 1º de mayo, un encuentro con mujeres pioneras, valientes y comprometidas en épocas y tiempos muy difíciles, que hicieron grandes cosas por la sociedad pero a las que no se reconoce debidamente, en el que intervendrá la ministra de Igualdad, Ana Redondo (Auditorio de la Biblioteca Nacional de España, Pº de Recoletos, 20-22). Madrid"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "48153664a196",
-  "fuente": "parlament",
-  "fecha": "2026-11-25",
-  "hora": "12:50",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, els Comuns i la CUP-DT amb l'associació Dones Juristes amb motiu del Dia Internacional per a l'Eliminació de la Violència contra les Dones"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-11-25T17:09:59+00:00",
-  "id": "41c431dae9b5",
-  "fuente": "parlament",
-  "fecha": "2026-11-26",
-  "hora": "12:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, clourà el Cicle 'La col·laboració publicoprivada a la Catalunya que volem'"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-11-25T14:09:29+00:00",
-  "id": "8b894bcdb49c",
-  "fuente": "moncloa",
-  "fecha": "2026-11-25",
-  "hora": "12:00",
-  "persona": "Ana Redondo",
-  "titulo": "Interviene en el acto conmemorativo por el Día Internacional de la Eliminación de la Violencia contra la Mujer, en Teatros Luchana, en Madrid.",
-  "antes": {
-   "hora": "12:00",
-   "lugar": "Teatros Luchana, Madrid"
-  },
-  "despues": {
-   "hora": "12:00",
-   "lugar": "Teatros Luchana, Madrid"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "a6aa40537549",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Reunión del Consejo de Ministros. Rueda de prensa posterior"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "a94243e9f6f8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "El presidente del Gobierno, Pedro Sánchez, preside el acto de entrega de la Encomienda de la Orden del Mérito Civil a la exconcejala de Ponferrada Nevenka Fernández, quien denunció el acoso sexual sufrido por el que fuera alcalde de esta localidad leonesa Ismael Álvarez"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "b9e2542330c0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El expresidente del Gobierno, José María Aznar, y la diputada Cayetana Álvarez de Toledo inauguran el Máster en Acción Política y Gestión Pública de la Universidad Francisco de Vitoria, UFV, y el Instituto Atlántico de Gobierno, IADG. M-515, km 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "c856fb023056",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "Segunda jornada del XI Foro Regional de la Unión por el Mediterráneo (UpM). Palau de Pedralbes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "b4778b7dcf46",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "El ministro de Asuntos Exteriores, Unión Europea y Cooperación, José Manuel Albares, se reúne con el alcalde de La Línea de la Concepción (Cádiz), José Juan Franco Rodríguez, en la sede del Ayuntamiento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "9949a2cf8ff2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El ministro del Interior, Fernando Grande Marlaska, mantiene un encuentro con la rectora de la Universidad de Cantabria y posteriormente (11:45) participa en un acto de campaña del PSOE. Plaza del Ayuntamiento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "d8d0386aeb37",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El coordinador general de IU, Antonio Maíllo, participa en un desayuno informativo con los medios de comunicación. Restaurante Los Chopos. C/María la Judía"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "d4c6cb0f8dcd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El cabeza de lista de Vox al Congreso por Barcelona, Juan José Aizcorbe, participa en el ciclo de ruedas de prensa con los candidatos catalanes que organiza EFE con motivo de las elecciones generales. EFE (C/ Bolivia, 56)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "43ccaa752122",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La candidata al Congreso por Frente Amplio, Verónica Barbero, participa en un acto electoral en el Mercado del Calvario y atiende a los medios de comunicación por la mañana; por la tarde (19:00) ofrece un mitin central junto a otros miembros de la coalición en El Tinglado. Rúa de Urzáiz, 183"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "aef90c1bc8b1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La cabeza de lista del PNV al Congreso por Gipuzkoa, Maribel Vaquero, interviene en un acto electoral dedicado a la industria. Empresa Mancisidor"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "f0e340f7f184",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La portavoz del PP en el Congreso, Ester Muñoz, participa en un acto electoral. Goikoplaza"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "8057dcf215be",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "El presidente de ERC, Oriol Junqueras, atiende a los medios y se reúne con el secretario general de la UGT de Catalunya, Camil Ros, y otros responsables del sindicato. Rambla del Raval, 29"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "07624e0bf1bd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El candidato de Frente Amplio por Madrid, Emilio Delgado, protagoniza el evento 'Ellas preguntan', organizado por Artículo 14. Calle Libertad, 15"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "0fcbd389d2d4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "El presidente del Gobierno y candidato socialista el 29N, Pedro Sánchez, participa en un acto electoral en el Palacio de los Deportes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "fbf0a8a41969",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "La vicepresidenta tercera y ministra para la Transición Ecológica y el Reto Demográfico, Sara Aagesen, participa en un acto electoral. Palacio Europa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "055e5e4dbe0c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "El expresidente del Gobierno Mariano Rajoy participa en un acto de campaña en Córdoba. Hotel Mezquita Center. Bulevar Hernán Ruiz"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "f7513fdb1357",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Mitin en Alicante de Alberto Núñez Feijóo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "755729a41f63",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "18:45",
-  "persona": "",
-  "titulo": "El vicepresidente primero del Gobierno, Carlos Cuerpo y la ministra y candidata al Congreso, Elma Saiz, hacen declaraciones a los medios de comunicación. Plaza de las Recoletas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "e8023fabaef5",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "18:45",
-  "persona": "",
-  "titulo": "La ministra de Juventud e Infancia, Sira Rego, atiende a los periodistas antes de participar en un acto de campaña. C/Juan de Padilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "15733de54526",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El ministro de Cultura y candidato de Comuns-Frente Amplio al Congreso, Ernest Urtasun, y la portavoz de Comuns Aina Vidal participan en un acto de campaña en Reus (Tarragona). C/ Romaní, 16"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "d7d209795526",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Mitin electoral del PNV con las intervenciones del presidente del partido, Aitor Esteban, y el lehendakari, Imanol Pradales. Plaza Bideonera"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "8fcd4ae54fef",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acto de campaña de ERC en Manresa (Barcelona), con la intervención del presidente del partido, Oriol Junqueras. C/ Sabateria, 3"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "1412a8fa7ee7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El presidente del Gobierno y candidato del PSOE a la reelección, Pedro Sánchez, interviene junto al presidente de la Generalitat de Cataluña, Salvador Illa, en un acto de campaña. Fira de Barcelona-Montjuïc"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "4d0f9f41da0a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La candidata de Podemos a la Presidencia del Gobierno, Irene Montero, protagoniza el acto 'Las políticas machistas matan. Frente al fascismo, más feminismo'. Centro cultural Meseta de Orcasitas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "03b2c09d8ecb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Junts per Catalunya celebra su acto final de campaña en Girona, con su cabeza de lista al Congreso por Barcelona, Miriam Nogueras, y, por videoconferencia, el expresident Carles Puigdemont. Auditorio de Girona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "9f10b0bbea97",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "20:30",
-  "persona": "",
-  "titulo": "El secretario general del PSOE de Canarias, Ángel Víctor Torres, participa en un acto electoral. Auditorio"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "21dd9b3b747b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "23:00",
-  "persona": "",
-  "titulo": "Debate cara a cara sobre vivienda en La Sexta, entre la candidata de Frente Amplio a la Moncloa, Ada Colau, y el cabeza de lista del PP al Congreso por Barcelona, Xavier García Albiol. La Sexta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "33751a24cba1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": null,
-  "persona": "",
-  "titulo": "Ifema acoge la Semana Internacional de la Electrificación y la Descarbonización, que reúne a más de 750 empresas participantes. Ifema"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "6369ca0d6131",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": null,
-  "persona": "",
-  "titulo": "El pleno del Parlament balaer debate las leyes que habilitarán a los consejos insulares de Mallorca y Menorca para establecer límites a la entrada de vehículos en ambas islas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "086794a44943",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El Consejo de Ministro aprueba la prórroga del impuesto a la banca"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "c050c3a73bb9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Apertura del primer congreso en España dedicado específicamente al vehículo eléctrico y conectado, AUCON. Mobiliity City"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "2da4c9d2a402",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El juez que investiga la ayuda pública recibida por Air Europa ha citado este martes como testigos al presidente de Correos, Pedro Saura; al director del Departamento de Asuntos Económicos del Gobierno, Manuel de la Rocha; al presidente de la Comisión Nacional del Mercado de Valores (CNMV), Carlos San Basilio; y al cofundador de Podemos Íñigo Errejón, entre otros. Audiencia Nacional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "f6eb24a103b0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Fundación Alternativas organiza un encuentro informativo con la secretaria de Estado de Vivienda y Agenda Urbana, Leire Iglesias. C/ Don Ramón de la Cruz, 39"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "d769dcacf7f3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La ministra de Vivienda y Agenda Urbana, Isabel Rodríguez, se reúne con la CEO del proyecto Hydnum Steel, Eva Maneiro, en la sede de Llorente y Cuenca"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "6b8a1c333496",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "El conseller de Agricultura de Cataluña, Òscar Ordeig, hace balance del primer año de gestión de la peste porcina africana. Gran Via, 612"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T13:13:46+00:00",
-  "id": "2d6c078ca78a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-24",
-  "hora": "09:15",
-  "persona": "",
-  "titulo": "El exsubsecretario de la Conselleria de Justicia de la Comunitat Valenciana Ricardo García está citado a declarar como investigado por la filtración cortada de una llamada entre la Agencia Estatal de Meteorología (Aemet) y Emergencias de la Generalitat el día de la dana de octubre de 2024. Juzgado de Instrucción 6"
  }
 ]
