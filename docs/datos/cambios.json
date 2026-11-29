@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-29T19:43:00+00:00",
+  "id": "5fd8d6084af2",
+  "fuente": "moncloa",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "Yolanda Díaz",
+  "titulo": "Asiste al acto de entrega de los 'Premios Anastasio de Gracia 2026', organizado por la Fundación Manuel Fernández 'Lito', en la Sala de Cámara del Auditorio Nacional de Música, en Madrid."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-29T09:51:20+00:00",
   "id": "10867b03cab5",
   "fuente": "generalitat",
@@ -5060,15 +5070,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "La ministra de Sanidad, Mónica García, inaugura el acto de presentación de los Estándares Europeos de Atención a Niños, Niñas y Adolescentes con Cáncer. Fundación ONCE. C/Sebastián Herrera, 15"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "445b2d9fffa5",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "CaixaForum València presenta la exposición 'Extraterrestres. ¿Hay vida fuera de la Tierra?'. C/ Eduardo Primo Yúfera, 1A"
  }
 ]
