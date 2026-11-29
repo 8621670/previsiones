@@ -1,5 +1,23 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-11-29T08:12:44+00:00",
+  "id": "50ec7dfc83a5",
+  "fuente": "psoe_general",
+  "fecha": "2026-11-29",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "(hora insular)",
+  "antes": {
+   "hora": "10:00",
+   "lugar": null
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": null
+  }
+ },
+ {
   "tipo": "alta",
   "momento": "2026-11-29T05:54:17+00:00",
   "id": "b73134d80858",
@@ -5052,15 +5070,5 @@
   "hora": "11:30",
   "persona": "",
   "titulo": "La Academia de Cine acoge la gala de entrega de los V Premios FlixOlé-URJC a la Investigación del Cine Español. C/Zurbano, 3"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "e85498385a68",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Rueda de prensa y encuentro con el equipo artístico de la ópera 'La bohème', de Giacomo Puccini. Teatro de la Maestranza"
  }
 ]
