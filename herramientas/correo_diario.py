@@ -243,7 +243,7 @@ def main(argv=None) -> int:
 
     mensaje = EmailMessage()
     mensaje["Subject"] = asunto
-    mensaje["From"] = remitente
+    mensaje["From"] = f"Previsiones diarias <{remitente}>"
     mensaje["To"] = destino
     mensaje.set_content(texto)
     mensaje.add_alternative(html, subtype="html")
