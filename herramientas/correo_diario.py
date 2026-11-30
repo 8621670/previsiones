@@ -111,7 +111,25 @@ def _fila(acto: dict) -> str:
     </tr>"""
 
 
+def url_agenda() -> str:
+    """Dirección de GitHub Pages del proyecto (o URL explícita, si existe)."""
+    explicita = os.environ.get("AGENDA_URL", "").strip()
+    if explicita.startswith(("https://", "http://")):
+        return explicita
+    propietario, separador, repositorio = os.environ.get("GITHUB_REPOSITORY", "").partition("/")
+    if separador and propietario and repositorio:
+        dominio = f"{propietario.lower()}.github.io"
+        if repositorio.lower() == dominio:
+            return f"https://{dominio}/"
+        return f"https://{dominio}/{repositorio}/"
+    return ""
+
+
 def construir(actos: list[dict], cambios: list[tuple], dia: dt.date, generado: str):
+    agenda = url_agenda()
+    enlace_agenda = (f'<a href="{escape(agenda, quote=True)}" '
+                     'style="color:#9a3412;font-weight:600;">Consultar la agenda completa</a>'
+                     if agenda else 'abre la web del proyecto')
     titular = f"Agenda del {en_largo(dia)}"
     total = len(actos)
     asunto = f"{titular} — {total} acto{'s' if total != 1 else ''}"
@@ -161,7 +179,7 @@ def construir(actos: list[dict], cambios: list[tuple], dia: dt.date, generado: s
     <p style="margin:26px 0 0;font-size:12px;color:#6d6a62;border-top:1px solid #e4e2dc;
               padding-top:12px">
       Agenda institucional. Para ver todo, incluido lo que no pasa los filtros,
-      abre la web del proyecto.</p>
+      {enlace_agenda}.</p>
   </div>
 </body></html>"""
 
@@ -177,6 +195,9 @@ def construir(actos: list[dict], cambios: list[tuple], dia: dt.date, generado: s
         texto += ["", "CAMBIOS DESDE AYER"]
         for cambio, acto in cambios:
             texto.append(f"- {cambio['tipo']} — {acto.get('titulo')} ({cambio['fecha']})")
+
+    if agenda:
+        texto += ["", f"Consultar la agenda completa: {agenda}"]
 
     return asunto, html, "\n".join(texto)
 
