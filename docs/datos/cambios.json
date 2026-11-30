@@ -1,6 +1,196 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "0f97fbc225af",
+  "fuente": "parlament",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "La Mesa del Parlament, encapçalada pel president, Josep Rull, fa una visita oficial al Consell General d'Andorra amb motiu de la segona reunió de la Comissió Interparlamentària pel seguiment dels assumptes i afers transfronterers Andorra-Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "689e9413216b",
+  "fuente": "parlament",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix al concert de Joan Amèric"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "a63b87672024",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Ponència: Proposició de llei de transport de persones en vehicles de fins a nou places"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "b14067046d98",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió d'Educació i Formació Professional"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "dd1e35674a73",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Mesa del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "eaf23f9f0ef8",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "14:50",
+  "persona": "",
+  "titulo": "Comissió d'Economia i Finances"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "405d9839679d",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "c08aa1c38502",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "08:45",
+  "persona": "",
+  "titulo": "Comissió de Matèries Secretes i Reservades"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "80c33cd4979a",
+  "fuente": "parlament",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Ponència: Proposició de llei de modificació de la Llei 5/2008, del dret de les dones a erradicar la violència masclista"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "ed2c40312210",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Entrada en funcionament del segon aparcament als antics terrenys d'Adif"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "b4ad23186542",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "L'IRTA presenta dos nous fotobioreactors per impulsar la recerca en microalgues i proteïnes alternatives"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "0a40a4891bf9",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Palau de la Música Catalana presenta l’exposició ‘Espai per a un acord’"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "65f421dfc64a",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Valoració de l'actualitat política del Sindicat de Llogateres"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "32f399fa1b29",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Roda de premsa de la CUP per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "71efa51e6b2e",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Roda de premsa del secretari general de Junts, Jordi Turull"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "36ae655127fa",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Roda de premsa d'ERC per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "e3ec54062506",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Roda de premsa del PSC després de la reunió de la seva executiva"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "7dbb8e7304d0",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "L'Ajuntament de Barcelona presenta la segona onada del baròmetre municipal del 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T06:06:19+00:00",
+  "id": "e46c91462627",
+  "fuente": "acn",
+  "fecha": "2026-11-30",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Gran final del XVI Torneig de Dramatúrgia Catalana del Festival Temporada Alta"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-29T19:43:00+00:00",
   "id": "5fd8d6084af2",
   "fuente": "moncloa",
@@ -4880,195 +5070,5 @@
   "hora": "09:00",
   "persona": "",
   "titulo": "Autoridades, patronales sectoriales y los máximos representantes de las principales marcas automovilísticas con presencia en España participan en el II Foro de Automoción organizado por 'La Tribuna de Automoción'. C/ Rafael Calvo, 39A"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "704f00bde42e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El XXV Congreso de Directivos de CEDE reúne en Barcelona a unos 2.000 directivos. Palacio de Congresos de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "db8518d47869",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La vicepresidenta tercera y ministra para la Transición Ecológica y el Reto Demográfico, Sara Aagesen, visita la Semana Internacional de la Electrificación y la Descarbonización (Genera y Matelec 2026). IFEMA"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "3251199a2ec1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El ministro de Agricultura, Pesca y Alimentación, Luis Planas, se reúne con el Consejo Regulador de la Denominación de Origen Baena. A las 11:00 atiende a los medios y a las 12:30 visita el Ayuntamiento. Pl. de la Constitución, s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "4fc6d8562f2b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Consejo General del Notariado publica su estadística mensual inmobiliaria, que recoge datos de compraventas, hipotecas concedidas y precios de vivienda. A las 11:00h, presenta los datos y su nuevo Observatorio de la Vivienda. C/Silvano, 55"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "7eacaddf76e2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La Asociación de Empresas de la Comunicación y la CEOE celebran el V Foro de Publicidad. C/Serrano, 57"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "52f86adf131e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Celebración de las XII Jornadas de Concienciación y Sensibilización Social, organizadas por la Asociación Plataforma de Apoyo a las Víctimas del Terrorismo (APAVT), junto con la Asociación Víctimas del Terrorismo (AVT), en las que interviene, entre otros, el juez central de vigilancia penitenciaria de la Audiencia Nacional, José Luis Castro. Facultad de Derecho EHU"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "508922913610",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La jueza de la Audiencia Nacional que investiga la entrada de migrantes los días 30 y 31 de julio a Ceuta interroga por videoconferencia al cónsul en Tetuán y por segunda vez al que fuera jefe de Gabinete del delegado del Gobierno en la ciudad autónoma, Gonzalo Sanz, citados como testigos. Audiencia Nacional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "d291e60d4235",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Nacional celebra la sexta jornada del juicio a 17 acusados de una rama del caso 3 % con la declaración del perito de la Intervención General de la Administración del Estado (IGAE) que realizó el informe de esta pieza de la causa. C/ Génova"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "7bb1073aed20",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Desayuno informativo con el almirante Gonzalo Sanz Alisedo, segundo jefe del Estado Mayor de la Armada y presidente de la Comisión de Seguimiento del Centenario del Juan Sebastián Elcano. Cuartel General de la Armada. C/Montalbán, 2. Texto)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "8a22b69be209",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Segunda jornada del Congreso de Criminología de Madrid. Centro de Estudios Financieros. Paseo del General Martínez Campos, 5"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "5bad810e3801",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La Diputación Permanente del Congreso debate para su convalidación el decreto-ley sobre regulación del comercio de derechos de emisión de gases de efecto invernadero"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "6999b8303e01",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La Diputación Permanente del Congreso convalida o deroga el Real Decreto Ley de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "11eb61188dbb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La Asociación Española de Medicamentos Biosimilares (Biosim) presenta el informe 'Compra pública estratégica de medicamentos biosimilares' en un desayuno informativo en el que participará la directora general del Ingesa, Isabel Muñoz. C/ Alcalá, 56"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "0f89319da662",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La ministra de Educación, Formación Profesional y Deportes, Milagros Tolón, inaugura el II Congreso Internacional de Educación Inclusiva. Palacio de Congresos de Eurocaja Rural"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "7c552d909e28",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Celebración del XVIII Congreso de Escuelas Católicas en el que participarán 2.000 profesionales. Hotel Marriot Auditorium"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "35e125ba33aa",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Coordinadora Estatal de VIH y sida (Cesida) celebra una rueda de prensa para abordar las principales barreras de acceso a la profilaxis preexposición frente al VIH (PrEP) a nivel estatal. C/ Hortaleza, 48"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "a736457c6af0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Plataforma de Estatal de Escuelas Infantiles (PEEI) explica los beneficios de la bajada de ratios de primer ciclo de infantil y la universalización de esta primera etapa educativa. C/ Sagunto, 15"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "d96742856950",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Grupo Español de Cáncer de Pulmón celebra un simposio en el que presentará una nueva edición del informe con información de 43.621 pacientes de centros hospitalarios españoles. Paseo de Juan XXIII, 3"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "8e80bf95f61a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La ministra de Sanidad, Mónica García, inaugura el acto de presentación de los Estándares Europeos de Atención a Niños, Niñas y Adolescentes con Cáncer. Fundación ONCE. C/Sebastián Herrera, 15"
  }
 ]
