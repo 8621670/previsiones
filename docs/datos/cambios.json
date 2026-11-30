@@ -1,6 +1,74 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-30T10:07:02+00:00",
+  "id": "8f22ab6a463d",
+  "fuente": "parlament",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "La Mesa del Parlament, encapçalada pel president, Josep Rull, fa una visita oficial al Consell General d'Andorra amb motiu de la segona reunió de la Comissió Interparlamentària per a Seguiment dels Assumptes i Afers Transfronterers Andorra-Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T10:07:02+00:00",
+  "id": "af6619ca8578",
+  "fuente": "ajbcn",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "Laia Bonet presenta la segona onada del Baròmetre de Barcelona 2026"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-11-30T10:07:02+00:00",
+  "id": "2667f7a34917",
+  "fuente": "ajbcn",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Jordi Valls participa en l’acte central del 25N de l’Eixample",
+  "antes": {
+   "hora": "18:00",
+   "lugar": null
+  },
+  "despues": {
+   "hora": "18:00",
+   "lugar": null
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T10:07:02+00:00",
+  "id": "b5b060b766e4",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "Barcelona desplega el Tapís Memorial de la Sida des del balcó de l’Ajuntament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T10:07:02+00:00",
+  "id": "bcf2af81686f",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Marta Villanueva presideix l’acte institucional del Dia Internacional de les Persones amb Discapacitat"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-11-30T10:07:02+00:00",
+  "id": "0f97fbc225af",
+  "fuente": "parlament",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "La Mesa del Parlament, encapçalada pel president, Josep Rull, fa una visita oficial al Consell General d'Andorra amb motiu de la segona reunió de la Comissió Interparlamentària pel seguiment dels assumptes i afers transfronterers Andorra-Catalunya"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-30T08:37:23+00:00",
   "id": "1ff66445f310",
   "fuente": "generalitat",
@@ -5010,65 +5078,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "El presidente del Senado, Pedro Rollán, inaugura la jornada de puertas abiertas para que la ciudadanía visite la institución, que se prolongará jueves y viernes. Senado"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "11cb4fcd835f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Reunión de la Junta Electoral Central (JEC)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "5906a503373b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Concluye el plazo para votar por correo y es el último día para que los españoles residentes en el extranjero voten presencialmente en urna en los distintos consulados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "6e98441652d4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "08:45",
-  "persona": "",
-  "titulo": "El presidente de ERC, Oriol Junqueras, atiende a los medios desde la estación de Sants, donde participa en una acción de su partido para denunciar el servicio deficiente de Rodalies"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "ac35a92fdae7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El ministro de Cultura y candidato de Comuns-Frente Amplio al Congreso por Barcelona, Ernest Urtasun, participa en un desayuno informativo organizado por Barcelona Tribuna. Hotel Melià Sarrià (Av. Sarrià, 50)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "d7fa3dd5fbf9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "La ministra de Defensa y número dos del PSOE por Madrid, Margarita Robles, y el secretario general del PSOECyL, Carlos Martínez, comparecen ante los medios de comunicación antes de participar en un acto con jubilados y pensionistas organizado por la UGT. Palacio de los Serrano"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "ad0d1c6b18f2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La candidata número 2 del Frente Amplio por Madrid, Tesh Sidi, y el candidato en esta coalición y coordinador general de IU en Andalucía, Toni Valero, ofrecen una rueda de prensa. Facultad de Ciencias de la Educación"
  }
 ]
