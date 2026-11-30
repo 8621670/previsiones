@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-30T11:58:06+00:00",
+  "id": "2b19f7578f06",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "11:50",
+  "persona": "",
+  "titulo": "L’alcalde participa al Fòrum Futur Municipal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T11:58:06+00:00",
+  "id": "54bc9af47d80",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "David Escudé participa a les jornades “Més esport, més BCNESTAR”"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-30T10:07:02+00:00",
   "id": "8f22ab6a463d",
   "fuente": "parlament",
@@ -5058,25 +5078,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "La reina recibe en sendas audiencias a la selección nacional de balonmano en silla de ruedas y a la selección nacional del deporte paralímpico de boccia. Palacio de la Zarzuela"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "00412b5fb6b7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El rey celebra tres audiencias militares en el Palacio de El Pardo. Palacio de El Pardo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "de6ff3777698",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El presidente del Senado, Pedro Rollán, inaugura la jornada de puertas abiertas para que la ciudadanía visite la institución, que se prolongará jueves y viernes. Senado"
  }
 ]
