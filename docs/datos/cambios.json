@@ -1,6 +1,94 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "8209bdfe9398",
+  "fuente": "moncloa",
+  "fecha": "2026-12-01",
+  "hora": "09:30",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "8964782401a6",
+  "fuente": "moncloa",
+  "fecha": "2026-12-01",
+  "hora": "11:30",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Asiste al X Congreso del Observatorio contra la violencia de género y doméstica, que se celebra en el Senado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "897baba93b9d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-01",
+  "hora": "12:30",
+  "persona": "Ernest Urtasun",
+  "titulo": "Preside el Consejo Estatal de las Artes Escénicas y de la Música, que se celebra en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "1d53c2e7371a",
+  "fuente": "moncloa",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "Mónica García",
+  "titulo": "Interviene en el acto con motivo del Día Mundial del Sida, en la sede del Ministerio"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "c7a7181d14c1",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Atenció a mitjans de l’alcalde de Barcelona Jaume Collboni"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "4a7773bf70ac",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Laia Bonet participa en la presentació de ‘Ciutat Bohigas’"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "2b19f7578f06",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "13:45",
+  "persona": "",
+  "titulo": "L’alcalde participa al Fòrum Futur Municipal",
+  "antes": {
+   "hora": "11:50",
+   "lugar": "(Torre Melina – Gran Meliá (avinguda Diagonal, 671))"
+  },
+  "despues": {
+   "hora": "13:45",
+   "lugar": "(Torre Melina – Gran Meliá (avinguda Diagonal, 671))"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-11-30T20:04:30+00:00",
+  "id": "39770775af31",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Jaume Collboni participa en la presentació de ‘Ciutat Bohigas’"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-30T17:54:44+00:00",
   "id": "75b1b2d8ce93",
   "fuente": "parlament",
@@ -5006,85 +5094,5 @@
   "hora": "09:00",
   "persona": "",
   "titulo": "Esmorzar informatiu del candidat de Comuns-Front Ampli, Ernest Urtasun, organitzat per Amics del País"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "71f672e83622",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "II Congrés Internacional sobre Llengües Minoritàries"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "4c4c1e43f93b",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Celebració del VII Fòrum Carni per abordar els reptes de futur del sector"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "e4b212d67a12",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L'Ajuntament d'Olot fa balanç de la tasca feta des de l'Oficina del Padró de la ciutat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "4b62b35e2edf",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Recepció dels guanyadors dels Premis Ondas al Palauet Albéniz"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "9a3e486ea9cc",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació de la primera enquesta de mobilitat en bus al Pla d’Urgell"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "ad8525de9602",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació de la programació del REC - Festival Internacional de Cinema de Tarragona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "03b08a4427fd",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Manifestació a Barcelona per la vaga educativa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "16ee049bafab",
-  "fuente": "acn",
-  "fecha": "2026-11-26",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "El cap de llista del PPC, Xavier Garcia Albiol, participa en un dinar-col·loqui al Círculo Ecuestre"
  }
 ]
