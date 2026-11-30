@@ -1,6 +1,176 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "1ff66445f310",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "10:00",
+  "persona": "Núria Montserrat",
+  "titulo": "La consellera Montserrat presideix la Junta i la Conferència General del Consell Interuniversitari de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "8d8668d915d0",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "10:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque participa a la jornada 'L'acceleració del model energètic a Catalunya'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "acca865aa6de",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "11:30",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez es reuneix amb la Federació Espanyola de Beisbol i Softbol."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "8e41dc2a3208",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "13:30",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al lliurament dels Premis MARCA de futbol 2025-2026."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "8b4909bd6d68",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "15:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque assisteix a la cinquena reunió de la Taula d'Experts de l'Aigua."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "c6133a20cf8a",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez es reuneix amb la rectora de la Universitat de Vic - Universitat Central de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "f57eab0420ab",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler presideix el Ple de la Comissió de Codificació de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "5d8675fa2a41",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor fa una visita institucional a Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "7f990a05c015",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig presideix la reunió del Consell Català de la Innovació Agroalimentària."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "6d4eee8f0538",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque lliura les claus d'una promoció d'habitatges protegits de lloguer assequible a Vilafranca del Penedès."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "d46b8378f827",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig presideix el lliurament dels Premis Ruralapps."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "dbd82f3abce9",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "18:30",
+  "persona": "Miquel Sàmper",
+  "titulo": "El conseller Sàmper participa en l'acte 'La Nit del ConTech 2026'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "1617fd9d4c2c",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández encapçala l'acte central de l'Any Blai Bonet."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "dd6aa183e054",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Olga Pané Mena",
+  "titulo": "La consellera Pané assisteix als Premis a l'Excel·lència Professional 2026."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "881bbd9c30b8",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:30",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch assisteix a la recepció de Nadal del Comitè Espanyol de la LECE i el CCME."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "7773f13b2ebb",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "20:15",
+  "persona": "Raúl Moreno Montaña",
+  "titulo": "El conseller Moreno assisteix al sopar solidari i al lliurament del Premi Josep Gassó i Espina de Fundesplai."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-11-30T08:37:23+00:00",
+  "id": "f64166dadef7",
+  "fuente": "ajbcn",
+  "fecha": "2026-11-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Barcelona celebra el Dia Internacional de la Ciutat Educadora 2026 amb un debat sobre el pensament cític, els valors democràtics i la desinformació"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-30T06:06:19+00:00",
   "id": "0f97fbc225af",
   "fuente": "parlament",
@@ -4900,175 +5070,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "La candidata número 2 del Frente Amplio por Madrid, Tesh Sidi, y el candidato en esta coalición y coordinador general de IU en Andalucía, Toni Valero, ofrecen una rueda de prensa. Facultad de Ciencias de la Educación"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "e30112ce85bf",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La candidata del PSN-PSOE al Congreso de los Diputados, Elma Saiz, hace declaraciones a los medios de comunicación. Plaza de los Burgos"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "fabed9d2e89f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El cabeza de lista de EH Bildu al Congreso por Bizkaia, Oskar Matute, comparece ante los medios mañana en el grupo de viviendas de Erandio conocido como 'Los Ochos'. C/Tartanga"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "786cb9b4ccb4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Debate electoral organizado por el Cercle d'Economia con candidatos catalanes a las elecciones generales del 29 de noviembre, con la participación de Jordi Hereu (PSC), Ernest Urtasun (Frente Amplio), Xavier García Albiol (PP), Gabriel Rufián (ERC), Miriam Nogueras (Junts) y Juanjo Aizcorbe (Vox). C/ Provença, 29"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "a1787b721d90",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "La candidata de Podemos a la Presidencia del Gobierno, Irene Montero, celebra un acto de campaña. Plaza de Santiago López"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "32e9292c856c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "El expresidente del Gobierno Mariano Rajoy participa en un acto de campaña del PP. Centro comercial El Muelle"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "7b18376ab017",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "El presidente catalán, Salvador Illa, y la ministra de Inclusión, Seguridad Social y Migraciones, Elma Saiz, participan en un acto electoral. C/ Pallars, 191"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "d9e18407f3c4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Acto final de campaña de Comuns Frente-Amplio en Cornellà de Llobregat (Barcelona), con el ministro de Cultura y candidato al Congreso, Ernest Urtasun, el número uno por Madrid, Emilio Delgado, y la líder de Comuns en el Parlamento de Cataluña, Jéssica Albiach. Pl. Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "7fbf1cd6e1f6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El expresidente del Gobierno José María Aznar protagoniza el coloquio 'Conversaciones Constitucionales' un día antes de la conclusión de la campaña electoral. Teatro María Luisa Ponte"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "cdf9f9e99355",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El presidente del PNV, Aitor Esteban, y el lehendakari, Imanol Pradales, intervienen en un mitín electoral. Plaza de la Provincia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "c92ddd1892aa",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acto de cierre de campaña del PSOE de Puertollano, en el que participa la cabeza de lista al Congreso por Ciudad Real y ministra de Vivienda y Agenda Urbana, Isabel Rodríguez. C/ Almagro, 32"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "b447afdbb435",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El secretario general de EH Bildu, Arnaldo Otegi; los cabezas de lista al Congreso y al Senado por Bizkaia, Oskar Matute e Idurre Bideguren, intervienen en un acto electoral. Parque de Los Hermanos"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "5d0557a91ca6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acto de campaña de ERC , con su cabeza de lista al Congreso por Barcelona, Gabriel Rufián, y la secretaria general del partido, Elisenda Alamany. C/ Cervantes, 126"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "b10eb33416c3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La ministra de Educación, Milagros Tolón, interviene junto al secretario general del PSOECyL, Carlos Martínez, en un mitin. Hotel Valentín. Avenida Ronda, 23"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "9bd53a6ed072",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "Acto de final de campaña de Junts en Tarragona, con su cabeza de lista al Congreso por Barcelona, Miriam Nogueras, y, por videoconferencia, el expresident Carles Puigdemont. C/ Arquitecte Rovira, 2"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "65ee94d1f9f6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "22:00",
-  "persona": "",
-  "titulo": "Debate de los cuatro principales candidatos a la Presidencia del Gobierno, organizado por la Academia de la Televisión"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "09d48ef91f7a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La Diputación permanente del Congreso debate y vota, entre otros, el decreto ley que exime de IRPF el salario mínimo y el que contempla la subida salarial de los funcionarios. Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "0dc37aee8ff9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Autoridades, patronales sectoriales y los máximos representantes de las principales marcas automovilísticas con presencia en España participan en el II Foro de Automoción organizado por 'La Tribuna de Automoción'. C/ Rafael Calvo, 39A"
  }
 ]
