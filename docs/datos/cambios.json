@@ -1,5 +1,353 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "a63b87672024",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Ponència: Proposició de llei de transport de persones en vehicles de fins a nou places",
+  "antes": {
+   "hora": "09:00",
+   "lugar": "Sessió ordinària, Sala 2"
+  },
+  "despues": {
+   "hora": "09:00",
+   "lugar": "Sessió ordinària, Sala 2"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "c257a8ff5f27",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El presidente de GAD3, Narciso Michavila, protagoniza un desayuno informativo de Nueva Economía Forum un día después de las elecciones del 29N. Hotel Mandarin Oriental Ritz"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "cd44c6e787f0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El INE publica las cifras de nacionales de otros países con acuerdos de reciprocidad de voto que podrán participar en las elecciones municipales del 23 de mayo de 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "c62525734c2e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La portavoz de la CUP Su Moreno ofrece una ruda de prensa para valorar la actualidad política. Sede de la CUP (C/ Casp, 180)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "be32c68dac4f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "Representantes de los parlamentos de Cataluña y Andorra celebran la segunda reunión de la Comisión para el Seguimiento de los Asuntos Transfronterizos Andorra-Cataluña y a las 18:30 horas, el presidente de la cámara catalana, Josep Rull, atiende a los medios. Consejo General de Andorra"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "8d070cd46bf3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "El secretario general de EH Bildu, Arnaldo Otegi, analiza los resultados logrados por su formación en las elecciones generales. Sede EH Bildu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "1d00eec085ec",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": null,
+  "persona": "",
+  "titulo": "El Ministerio de Hacienda publica los datos de déficit público hasta el mes de septiembre y avanza los del Estado hasta octubre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "0cc9df74db7b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "09:45",
+  "persona": "",
+  "titulo": "La Región de Murcia acoge el I Foro Interregional Agroalimentario Murcia, Andalucía y Comunidad Valenciana, que reúne a Antonio Luque, presidente de DCOOP; Enrique de los Ríos, director general de UNICA Group; Ángel del Pino, director del Departamento de Producción y Desarrollo de ANECOOP; Fernando Gómez, director general de PROEXPORT; Luis Miguel Fernández, gerente de COEXPHAL; Cristina del Campo, directora general de AINIA Hotel Nelva"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "961d1d0f0965",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El INE publica la estadística sobre transporte ferroviario del tercer trimestre de 2026, que detalla el número de mercancías y pasajeros transportados, así como los accidentes registrados"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "180e0b67f301",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "El presidente de la CEOE de Tenerife, Pedro Alfonso; el secretario general del Foro Iberoafricano de Canarias, Agustín Manrique de Lara; y el director general de Relaciones con África de la comunidad autónoma, Luis Padilla, ente otros, presentan un informe sobre la situación socioeconómica y las necesidades formativas de Senegal y Mauritania CEOE de Tenerife (rambla de Santa Cruz, 147)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "d0b25b079e8c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "La secretaria confederal de Internacional y Comunicación de CCOO, Cristina Fabiacén, el secretario general de CCOO de Castilla-La Mancha, Javier Ortega, y la exministra de Trabajo de Chile Jeannette Jara, atienden a los medios antes del inicio de la jornada 'Feminismo sindical, derechos de las mujeres y extrema derecha'. Sede de CCOO (Plaza del Horno de la Magdalena, 1. Junto a Café del Trópico)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "ad5d22a903bf",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Cirsa vota en una junta extraordinaria sobre su absorción por parte de la italiana Lottomatica. Hotel Eurostars Don Cándido"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "b4200b5e7298",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La sociedad anónima cotizada de inversión en el mercado inmobiliario (socimi) Open Union, valorada en 5,5 millones de euros, comienza a cotizar en BME Scaleup, índice dirigido a pequeñas y medianas empresas al igual que BME Growth Palacio de la Bolsa. Plaza de la Lealtad, 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "8ff1e030f4da",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El euríbor cierra el mes de noviembre por encima del 3,3 %, volviendo a las alzas tras bajar ligeramente en octubre, y la hipoteca media costará al mes cerca de 90 euros más"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "a1f63ca9497b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "El secretario general de UGT, Pepe Álvarez, participa en el Encuentro Anual 2026 de la Fundación Manuel Fernández 'Lito'. Auditorio Nacional de Música"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "9f59ff971cdf",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "La vicepresidenta segunda y ministra de Trabajo y Economía Social, Yolanda Díaz, asiste al acto de entrega de los 'Premios Anastasio de Gracia 2026', organizado por la Fundación Manuel Fernández 'Lito', en la Sala de Cámara del Auditorio Nacional de Música, en Madrid"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "0d58f824af02",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Madrid.- El selectivo de la Bolsa española, IBEX 35, cerrará noviembre en positivo en torno a los 19.300 puntos, acumulando un avance de cerca del 2 % en un mes marcado por las resurgidas dudas en la inteligencia artificial (IA), la tensión geopolítica en Oriente Medio, la evolución de la inflación y los tipos de interés"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "6c87d4de2844",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "El presidente de Naturgy, Francisco Reynés, imparte la conferencia 'Una década de transformación energética'. CaixaForum Madrid, paseo del Prado, 36"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "fe6269977802",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "José Luis Calama, el juez de la Audiencia Nacional que investiga el caso Plus Ultra cita a declarar como investigadas a las hijas del expresidente del Gobierno José Luis Rodríguez Zapatero. Audiencia Nacional"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "50e88d56b089",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El INE publica la Estadística de Migraciones y Cambios de Residencia (EMCR) del año 2025"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "47b402822cf9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Buque de Aprovisionamiento de Combate Patiño regresa a su base en Ferrol tras permanecer integrado en la SNMG-2, una de las agrupaciones navales permanentes de la OTAN. Muelle 10 de Navantia Ferrol; acreditaciones en la puerta principal del astillero de 10:00 a 10:15 horas Muelle 10 de Navantia Ferrol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "c14dfa1ba508",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Comienza la XVIII edición del Congreso Nacional de Medioambiente (Conama), que reúne a más de 7.000 profesionales y representantes de administraciones públicas, empresas, universidades y organizaciones sociales hasta el próximo 3 de diciembre en el Centro de Convenciones Norte de Ifema"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "e2079e8db940",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Dos bomberos forestales de Buñol (Valencia) declaran como testigos ante la jueza que instruye la causa penal por la gestión de la dana de Valencia de 2024. Juzgados"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "267d1a7276c4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Encuentro Nacional de Sacerdotes convocado por la Conferencia Episcopal Española (CEE) bajo el título 'Presbíteros: servidores de la comunión', en el que interviene el arzobispo de Turín, el cardenal Roberto Repole, y el presidente de los obispos españoles, Luis Argüello, cierra la jornada. Fundación Pablo VI. Paseo Juan XXIII, 3"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "860b4436723b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Instituto Cervantes acoge la presentación del libro 'Demolingüística del español en Ucrania, Turquía, Armenia y Georgia', undécimo volumen de la colección \"El español en Europa\". Alcalá, 49"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "8e523506d534",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "CSIF Educación Madrid convoca una concentración ante la Consejería de Educación. Calle Alcalá, 32"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "156c5a8f97b4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Amnistía Internacional Euskadi celebra la Jornada Internacional contra la Pena de Muerte 'Ciudades por la Vida'. Palacio Yhon (Edificio La Bolsa)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "221af27c5328",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Acto de presentación del Calendario Solidario Talita 2027, de niños, niñas y jóvenes con discapacidad intelectual y famosos, Hotel H10 Art Gallery. Calle de Enric Granados, 62"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "06e06492fa30",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El cocinero Bittor Arginzoniz, chef y propietario del Asador Etxebarri, ofrece una ponencia en el Basque Culinary Center. Basque Culinary Center"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "d7940a73ca57",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Palau de la Música Catalana presenta una exposición del escultor Lluís Cera con 15 esculturas concebidas para dialogar con el edificio modernista Palau Música"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "6f1ddbc8fd00",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "Una comitiva encabezada por la alcaldesa de Granada, Marifrán Carazo, e integrada por todas las instituciones que forman parte del consorcio de Granada para la Capitalidad Cultural Europea 2031 se desplaza a Madrid para explicar el proyecto a los evaluadores internacionales. Ministerio de Cultura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "c6c43866d1c6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "La Asociación de la Prensa de Madrid entrega al diestro Diego Urdiales el premio Oreja de Oro correspondiente a la Corrida de la Prensa 2026. Gran Vía Venue del Palacio de la Prensa (Gran Vía, 46)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "8d59fb9c935f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El presidente de la Junta de Andalucía, Juanma Moreno, inaugura el Teatro Metropolitano de Alhaurín de la Torre (Málaga) Avda. Presidente Adolfo Suarez"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T12:32:02+00:00",
+  "id": "cc1966090708",
+  "fuente": "infobae_efe",
+  "fecha": "2026-11-30",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Acto conmemorativo del décimo aniversario de la Declaración de la Fallas como Patrimonio Cultural Inmaterial de la Humanidad por la Unesco con la cremà de una figura conmemorativa y un espectáculo piromusical de Hermanos Caballer. Plaza de la Crida (frente a las Torres de Serranos)"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-11-30T11:58:06+00:00",
   "id": "2b19f7578f06",
@@ -4738,345 +5086,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "Sayas participa en la mesa informativa de la coalición UPN-PP."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "fc3f8fd6ead0",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "12:10",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria Sanidad y Política Social, Carmen Fúnez, es entrevistada en Onda Cero Ciudad Real."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "1bdc4c3f7e57",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "12:30",
-  "persona": "Ángeles Armisén",
-  "titulo": "Sémper clausura un mitin en el que también intervienen la presidenta del PP de Palencia, Ángeles Armisén; y los cabezas de lista al Congreso y al Senado, Milagros Marcos y Roberto Martín."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "35252a5fb0f9",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "12:35",
-  "persona": "",
-  "titulo": "Cuca Gamarra es entrevistada en Onda Cero La Rioja."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "ee965453d79a",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "12:45",
-  "persona": "Juan Bravo",
-  "titulo": "El vicesecretario de Hacienda, Vivienda e Infraestructuras, Juan Bravo, atiende a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "559ad239141d",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Carmen Fúnez es entrevistada en la Cadena SER de Ciudad Real."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "159dd8a6148f",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Cuca Gamarra participa en el debate a 4 de TVR La Rioja."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "a7b21cf91db9",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "De los Santos es entrevistado en Ifomo Cantabria."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "9beb3ed191df",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "13:30",
-  "persona": "",
-  "titulo": "Juan Bravo participa en la mesa-coloquio de Casa Ceuta y Ceutís en Sevilla."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "cbd6fb9dbcbf",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Núñez, junto al alcalde de la ciudad, Manuel Serena, mantiene un encuentro con afiliados y simpatizantes del PP."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "94526b583c21",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "15:15",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, asiste a la comida y coloquio del Círculo Ecuestre, en el que interviene el candidato del PP en la provincia de Barcelona, Xavier García Albiol."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "074f3060923a",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Cuca Gamarra visita el Centro de Participación Activa Zona Sur y el Hogar del Jubilado de la ciudad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "37d9e31cbbf6",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Carmen Fúnez interviene en un encuentro con asociaciones de mujeres."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "333b9c372f74",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Miguel Tellado clausura un mitin junto al presidente provincial del PP, Erik Domínguez; el candidato al Congreso, Luis Mariano Camacho; y el secretario general y alcalde del municipio, Cristóbal Pérez."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "892eb90821c4",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Núñez y Serena atienden a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "65d47c3d5834",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "17:00",
-  "persona": "Alberto Nadal",
-  "titulo": "El vicesecretario de Economía y Desarrollo Sostenible del Partido Popular, Alberto Nadal, mantiene una reunión con CEDAC, Consejo de Empresas de Distribución de Alimentos de Cataluña."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "70ae0376ae5c",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "De los Santos visita el Centro de Educación Especial de la Fundación Asilo de Torrelavega, así como su centro infantil, junto al portavoz del PP de Torrelavega, Miguel Angel Vargas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "92dfa70dd00c",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Juan Bravo interviene en el cierre de campaña provincial con el presidente del PP de Andalucía, Juanma Moreno"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "3532f90048d3",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "18:00",
-  "persona": "Manuel Serrano",
-  "titulo": "Núñez, junto a la candidata al Congreso por Madrid, Cayetana Álvarez de Toledo; el alcalde de Albacete, Manuel Serrano; y el cabeza de lista a las generales por la provincia de Albacete, Francisco Navarro; participan en un acto público."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "02d97887e299",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:00",
-  "persona": "Margarita del Cid",
-  "titulo": "Elías Bendodo, la alcaldesa de Torremolinos y candidata al Senado, Margarita del Cid; y la alcaldesa de Mijas, Ana Carmen Mata; participan en un acto público de campaña con motivo de la inauguración de la nueva sede del PP de Mijas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "a3ec3b082377",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Carmen Fúnez interviene en un acto junto a la candidata Raquel Jurado y la alcaldesa del municipio, Encarnación Medina."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "d7ade9ff50d3",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:00",
-  "persona": "Ignacio Dancausa",
-  "titulo": "El presidente nacional de Nuevas Generaciones, Ignacio Dancausa; junto al presidente del PP-Aragón, Jorge Azcón; participa en el mitin de Huesca; en el que también interviene a la candidata al Congreso, Ana Alós."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "f38b7df903a5",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:00",
-  "persona": "Alfonso Fernández Mañueco",
-  "titulo": "El presidente del PP de Castilla y León, Alfonso Fernández Mañueco, clausura un acto público, junto a la presidenta provincial del PP, Paloma Sanz; y los cabezas de lista al Senado y al Congreso, Juan José Sanz Vitorio y Pablo Pérez."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "125e5ba18b4e",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:00",
-  "persona": "Alfonso Rueda",
-  "titulo": "El presidente del PPdeG, Alfonso Rueda, participa en un mitin"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "91881d00c513",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:00",
-  "persona": "Isabel Díaz Ayuso",
-  "titulo": "La presidenta del PP de Madrid, Isabel Díaz Ayuso, participa en un mitin con afiliados y simpatizantes en Alcorcón, junto a la candidata al Senado, Inma Sanz. El acto contará también con las intervenciones del portavoz local en el Ayuntamiento y candidato al Congreso, Roberto Marín Vergara; y el presidente de NNGG Madrid, Álvaro Picazo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "6f79338eb8bf",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:20",
-  "persona": "",
-  "titulo": "Núñez será entrevistado en La Brújula de CLM de Ondacero"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "f7c067833eed",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "Ester Muñoz participa en una reunión con alcaldes del Partido Popular."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "4d72d167ea11",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:30",
-  "persona": "Alicia García",
-  "titulo": "La portavoz del PP en el Senado, Alicia García, interviene en un mitin en Candeleda junto al presidente del PP de Ávila y candidato al Senado, Carlos García; y el candidato del PP al Congreso, Héctor Palencia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "cc84c2d0e5a3",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "19:30",
-  "persona": "Ángela Pumariega",
-  "titulo": "Álvaro Queipo participa en un acto público con la candidata al Congreso de los Diputados, Ángela Pumariega; y con el alcalde de Castrillón, Eloy Alonso."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "44340a874634",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Cuca Gamarra asiste a la entrega de los Premios Valores de la COPE Rioja"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "ec1b99052aa2",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "De los Santos clausura un mitin junto a la presidenta de Cantabria y del PP regional, María José Sáenz de Buruaga."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "57225f856352",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "21:00",
-  "persona": "José Antonio Martín Buro",
-  "titulo": "Núñez, junto a la candidata número uno a las generales por la provincia de Cuenca, Raquel Oliver; el presidente del PP de Cuenca, José Antonio Martín Buro; y la presidenta del GMPP, Beatriz Jiménez; mantienen un encuentro con interventores y apoderados."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "06eaf4450600",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "22:00",
-  "persona": "Alberto Núñez Feijóo",
-  "titulo": "El presidente del PP y candidato a la Presidencia del Gobierno, Alberto Núñez Feijóo, participa en el ‘debate a cuatro’, que organiza la Academia de Televisión y de las Ciencias y las Artes del Audiovisual."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "220499076bf1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La Diputación Permanente del Congreso se reúne, tres días antes de las elecciones generales, en la que será su última sesión antes de la cita electoral"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-25T21:54:31+00:00",
-  "id": "b82afd65c589",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La reina recibe en sendas audiencias a la selección nacional de balonmano en silla de ruedas y a la selección nacional del deporte paralímpico de boccia. Palacio de la Zarzuela"
  }
 ]
