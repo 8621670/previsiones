@@ -1,6 +1,86 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "0442e9c40ebe",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "10:40",
+  "persona": "",
+  "titulo": "Conferència de premsa del portaveu del grup de la CUP-DT, Dani Cornellà, per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "bf823b352c16",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "Ester Capella",
+  "titulo": "Conferència de premsa de la portaveu del grup d'ERC, Ester Capella, per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "5aa7a0485222",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "12:20",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup de Junts per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "a0f1f11a569d",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "12:40",
+  "persona": "",
+  "titulo": "Conferència de premsa del portaveu del grup dels Comuns, David Cid, per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "89654df45363",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "13:00",
+  "persona": "Sònia Hernández",
+  "titulo": "Conferència de premsa de la consellera de Cultura, Sònia Hernández, després del debat i votació finals del Projecte de llei del Patrimoni Cultural Immaterial"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "63c6ecbfef06",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-01",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Celebración del X Congreso bienal del Observatorio contra la Violencia Doméstica y de Género"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "3cb1456707fc",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-01",
+  "hora": null,
+  "persona": "Concha Andreu Rodríguez",
+  "titulo": "La vicepresidenta segunda de la Mesa de la Diputación Permanente del Senado y senadora por La Rioja, Concha Andreu Rodríguez, inaugura este encuentro.."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-11-30T15:59:20+00:00",
+  "id": "af6619ca8578",
+  "fuente": "ajbcn",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "Laia Bonet presenta la segona onada del Baròmetre de Barcelona 2026"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-30T14:26:23+00:00",
   "id": "ba11fe811161",
   "fuente": "parlament",
@@ -5006,85 +5086,5 @@
   "hora": "09:00",
   "persona": "Cuca Gamarra",
   "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, atiende a los medios de comunicación antes de su reunión sectorial agraria."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "215d281babf7",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "09:00",
-  "persona": "Alberto Nadal",
-  "titulo": "El vicesecretario de Economía y Desarrollo Sostenible del Partido Popular, Alberto Nadal, interviene en un desayuno empresarial con representantes de FAGEM, PIMEC Maresme y NEM (Negoci Empresa Mataró). Al finalizar atenderá a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "4aeb1ca6de8c",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "a portavoz de campaña del PP y portavoz del Grupo Popular en el Congreso, Ester Muñoz, asiste a la Diputación Permanente."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "824e71b98bde",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "09:00",
-  "persona": "Fernando López Miras",
-  "titulo": "El presidente del Partido Popular de la Región de Murcia, Fernando López Miras; la cabeza de lista al Congreso, Miriam Guardiola; y la alcaldesa de Murcia, Rebeca Pérez; visitan el mercado de la Fama."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "d0414cb12bb0",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "10:30",
-  "persona": "Jaime De Los Santos",
-  "titulo": "El vicesecretario de Educación e Igualdad del Partido Popular, Jaime De Los Santos, hace declaraciones a los medios de comunicación antes de visitar el Centro de Innovación en Tecnologías de la Educación de Cantabria junto a la cabeza de lista al Congreso, Isabel Urrutia; y al consejero de Educación del PP, Sergio Silva."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "a3b18b815b19",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "10:30",
-  "persona": "Sergio Sayas",
-  "titulo": "El presidente del PP de Navarra, Sergio Sayas, ofrece declaraciones a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "3b1d30806717",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "11:30",
-  "persona": "Elías Bendodo",
-  "titulo": "El vicesecretario de Política Autonómica, Local y Análisis Electoral del PP, Elías Bendodo; y la presidenta del PP de Málaga, Patricia Navarro; atienden a los medios de comunicación en una carpa informativa del Partido Popular."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "0f7ab1b817fd",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Alberto Nadal mantiene una reunión con con Miguel Vicent, presidente de la Federación del Ecosistema Tecnológico de España, y MIquel Martí, ceo de Tech Barcelona; para conocer el proyecto de la Federación del Ecosistema Tecnológico de España y visita al Pier 01 de Tech."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T05:56:59+00:00",
-  "id": "de1857650865",
-  "fuente": "pp",
-  "fecha": "2026-11-25",
-  "hora": "11:45",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, visita la explotación agropecuaria Parreño SL."
  }
 ]
