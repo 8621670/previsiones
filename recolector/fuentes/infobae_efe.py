@@ -1,8 +1,9 @@
 """Agenda informativa de EFE Espana publicada en Infobae.
 
-Genera la URL de cada agenda a partir de su fecha: la ruta corresponde
-al dia anterior y el titular a la fecha de los actos. No se consultan
-URLs cuya fecha prevista de publicacion aun no ha llegado.
+Genera las dos variantes de URL (con y sin ano) de cada agenda.
+La ruta corresponde al dia anterior y el titular a la fecha de los actos.
+Desde el 30/11/2026 se ha observado una URL y un titular sin ano.
+No se consultan URLs cuya fecha prevista de publicacion aun no ha llegado.
 
 Se extrae la seccion AGENDA INFORMATIVA, no las previsiones editoriales
 que la preceden. La hora es opcional; no se inventan personas, cargos
@@ -27,11 +28,17 @@ MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre")
 
 
-def url_agenda(fecha: dt.date) -> str:
+def url_agenda(fecha: dt.date, con_anio: bool = True) -> str:
     publicacion = fecha - dt.timedelta(days=1)
+    sufijo = f"-de-{fecha.year}" if con_anio else ""
     return (f"{URL_BASE}{publicacion:%Y/%m/%d}/temas-del-dia-de-efe-espana-del-"
-            f"{DIAS[fecha.weekday()]}-{fecha.day}-de-{MESES[fecha.month - 1]}-"
-            f"de-{fecha.year}/")
+            f"{DIAS[fecha.weekday()]}-{fecha.day}-de-{MESES[fecha.month - 1]}"
+            f"{sufijo}/")
+
+
+def urls_agenda(fecha: dt.date) -> tuple[str, str]:
+    # Mantener el patron anterior y probar el alternativo si falla.
+    return url_agenda(fecha), url_agenda(fecha, con_anio=False)
 
 
 def _limpiar(texto: str) -> str:
@@ -96,14 +103,29 @@ class InfobaeEFE(Fuente):
         for fecha in fechas:
             if fecha > hoy + dt.timedelta(days=1):
                 continue
-            url = url_agenda(fecha)
-            try:
-                actos = self.parsear(self.descargar(url), fecha)
-            except Exception as error:
-                print(f"  [aviso] {self.clave} {fecha} -> {error}")
-                continue
-            for acto in actos:
-                unicos.setdefault(acto.id, acto)
+            errores: list[str] = []
+            bloqueado = False
+            encontrado = False
+            for url in urls_agenda(fecha):
+                try:
+                    actos = self.parsear(self.descargar(url), fecha, url=url)
+                except Exception as error:
+                    errores.append(f"{url}: {error}")
+                    respuesta = getattr(error, "response", None)
+                    if getattr(respuesta, "status_code", None) in (401, 403, 429):
+                        # No insistir ante una denegacion o limite de peticiones.
+                        bloqueado = True
+                        break
+                    continue
+                for acto in actos:
+                    unicos.setdefault(acto.id, acto)
+                print(f"  {self.clave} {fecha} -> {len(actos)} actos ({url})")
+                encontrado = True
+                break
+            if not encontrado:
+                print(f"  [aviso] {self.clave} {fecha} -> " + " | ".join(errores))
+            if bloqueado:
+                break
         print(f"  {self.clave} -> {len(unicos)} actos")
         return list(unicos.values())
 
@@ -111,7 +133,7 @@ class InfobaeEFE(Fuente):
         # No declarar cubiertas fechas no publicadas, fallidas o sin actos.
         return {a.fecha for a in actos}
 
-    def parsear(self, bruto: str, referencia: dt.date) -> list[Acto]:
+    def parsear(self, bruto: str, referencia: dt.date, url: str | None = None) -> list[Acto]:
         if not isinstance(bruto, str) or not bruto.strip():
             raise ValueError("Respuesta vacia o no textual")
         if re.search(r"<(?:html|body|p|div|article|h1)\b", bruto, re.I):
@@ -122,11 +144,21 @@ class InfobaeEFE(Fuente):
         else:
             lineas = [t for l in bruto.splitlines() if (t := _limpiar(l))]
 
-        fecha_titular = f"{referencia.day} de {MESES[referencia.month - 1]} de {referencia.year}"
-        patron_titular = re.compile(r"temas del dia de efe espana del "
-                                    r"(?:\w+ )?" + re.escape(fecha_titular) + r"\b")
-        if not any(patron_titular.search(_normalizar(l)) for l in lineas):
+        # El ano en la URL de publicacion sigue siendo explicito, incluso
+        # cuando falta en el titular. Si el titular indica otro ano, se rechaza.
+        fecha_titular = f"{referencia.day} de {MESES[referencia.month - 1]}"
+        dia = DIAS[referencia.weekday()]
+        patron_titular = re.compile(
+            r"^temas del dia de efe espana del "
+            + r"(?:" + re.escape(dia) + r" )?" + re.escape(fecha_titular)
+            + r"(?: de (?P<anio>\d{4}))?(?:\s*[-–—|]\s*infobae)?$"
+        )
+        titular = next((m for l in lineas
+                        if (m := patron_titular.fullmatch(_normalizar(l)))
+                        and m.group("anio") in (None, str(referencia.year))), None)
+        if titular is None:
             raise ValueError("No se encuentra el titular de la agenda solicitada")
+        url = url or url_agenda(referencia, con_anio=titular.group("anio") is not None)
 
         comienzo = next((i for i, l in enumerate(lineas)
                          if _normalizar(l).rstrip(":") == "agenda informativa"), None)
@@ -153,7 +185,7 @@ class InfobaeEFE(Fuente):
 
         actos: dict[tuple, Acto] = {}
         for seccion, linea in entradas:
-            acto = self._linea_a_acto(linea, seccion, referencia)
+            acto = self._linea_a_acto(linea, seccion, referencia, url)
             if acto is not None:
                 clave = (acto.fecha, acto.hora, _normalizar(acto.lugar or ""),
                          _normalizar(acto.titulo))
@@ -162,7 +194,8 @@ class InfobaeEFE(Fuente):
             raise ValueError("Agenda localizada, pero no se han reconocido actos")
         return list(actos.values())
 
-    def _linea_a_acto(self, linea: str, seccion: str, fecha: dt.date) -> Acto | None:
+    def _linea_a_acto(self, linea: str, seccion: str, fecha: dt.date,
+                      url: str | None = None) -> Acto | None:
         hora = None
         lugar = None
         tema = ""
@@ -208,5 +241,5 @@ class InfobaeEFE(Fuente):
             titulo=descripcion,
             lugar=lugar or None,
             notas=notas,
-            url=url_agenda(fecha),
+            url=url or url_agenda(fecha),
         )
