@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-01T18:54:16+00:00",
+  "id": "e7756fc272f4",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T18:54:16+00:00",
+  "id": "1fc83a4bef5f",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb entitats memorialistes després del debat i la votació finals del Projecte de llei de memòria democràtica de Catalunya"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-01T15:04:44+00:00",
   "id": "3fe36c944d39",
   "fuente": "parlament",
@@ -5066,25 +5086,5 @@
   "hora": "18:30",
   "persona": "",
   "titulo": "Carmen Fúnez participa en el acto electoral de cierre de campaña junto al alcalde del municipio, José Lozano."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "96832dd72722",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "18:30",
-  "persona": "Alfonso Fernández Mañueco",
-  "titulo": "El presidente del PP de Castilla y León, Alfonso Fernández Mañueco, clausura un acto electoral junto al presidente provincial, Conrado Íscar; y los candidatos al Senado y Congreso, Jesús Julio Carnero y María Pardo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "23e2c1558524",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "El presidente del PP Vasco, Javier De Andrés cierra la campaña electoral del 29N."
  }
 ]
