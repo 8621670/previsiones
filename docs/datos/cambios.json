@@ -1,6 +1,574 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "79799d708864",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "09:30",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió del Consell Executiu."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "c04ed80ca257",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "15:00",
+  "persona": "Salvador Illa",
+  "titulo": "Ple del Parlament."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "b0de9c7b6fdf",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "08:15",
+  "persona": "Olga Pané",
+  "titulo": "Els consellers Pané, Moreno i Menor assisteixen a la commemoració del Dia Mundial de la Sida."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "3b608c412cb7",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "12:30",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la presentació de les Cupra FIP Finals Tarragona de pàdel."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "9c1d5dd98da8",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "12:30",
+  "persona": "Miquel Sàmper",
+  "titulo": "El conseller Sàmper inaugura a Mataró el II Congrés Català del Treball."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "69f22a196976",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "13:45",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig presideix la 32a Trobada CEDAC i el lliurament de la Creu de Sant Miquel."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "23ede0b85c2f",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "14:15",
+  "persona": "Albert Dalmau",
+  "titulo": "El conseller Dalmau clou el Fòrum Futur Municipal de La Vanguardia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "23d6ab70a62f",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "18:30",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler presideix la Jornada de cloenda del Projecte 'EXILIS 1936 - 1946'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "632d77413279",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch assisteix al fòrum de La Vanguardia 'Andorra, un país davant del repte europeu'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "36e86df31b94",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Miquel Sàmper",
+  "titulo": "El conseller Sàmper participa en la festivitat de Sant Eloi, patró del sector del metall."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "1b142e749866",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Alícia Romero",
+  "titulo": "La consellera Romero participa en la II Edició dels Premis ICF Empenta."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "efe4ada6f5b7",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "20:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la presentació de l'estrena de la restauració de la pel·lícula 'Gaudí'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "6a81e3caf593",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "12:00",
+  "persona": "Habitatge i Transició Ecològica",
+  "titulo": "La consellera i portaveu Paneque informa dels acords del Govern."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "1c69a6978356",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita el primer dia de tancament de l'església de Sant Climent de Taüll per obres"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "1a1d1059976f",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "Acte institucional del Dia Mundial de la Sida"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "1f1bdd3acfe6",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Presentació de l’exposició \"Deconstruir el Franquisme. Símbols de la dictadura a Tarragona\""
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "2343112c9d97",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "L'alcaldessa de Santa Coloma de Gramenet, Mireia González, explica en roda de premsa nous avenços amb relació al desenvolupament del PERI Santa Coloma Vella II"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "3d820cb4d73d",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "10:20",
+  "persona": "",
+  "titulo": "Roda de premsa del PSC per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "f54017b39ca6",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Presentació del nou servei de bus urbà de Vic"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "444fd4b933e0",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Posicionament d’Òmnium Cultural davant dels resultats electorals del 29N"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "ec37abb56ae3",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Atenció a mitjans del candidat de BComú a les eleccions municipals, Gerard Pisarello"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "0d821b6405b4",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "10:40",
+  "persona": "",
+  "titulo": "Roda de premsa de la CUP per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "696dae55893d",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "L'alcalde de Barcelona, Jaume Collboni, valora els resultats del 29-N"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "fb406dd728b1",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Festival Temporada Alta presenta l'obra 'Verborrea' del director Pablo Remón"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "7febf17b3878",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "11:20",
+  "persona": "",
+  "titulo": "Jornada: \"Pensem el futur dels Pirineus per actuar des d’avui\""
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "a0d88c52053c",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "11:20",
+  "persona": "",
+  "titulo": "Roda de premsa de Vox per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "116b0cebd65e",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Roda de premsa d'USTEC per informar del seu full de ruta"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "a595494495d1",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Presentació de 'Ciutat Bohigas' al Pavelló Mies Van der Rohe"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "e5ebd391e17f",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Roda de premsa de la portaveu del Govern, Sílvia Paneque, posterior a la reunió del Consell Executiu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "3756814c224d",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Roda de premsa de ERC per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "c72ad6eeb853",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Presentació de dos estudis sobre la transformació econòmica de les Terres de l’Ebre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "fd820735c5fa",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Pimec Tarragona presenta les dades territorials de l’Anuari de la Pime Catalana 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "e4f7ceec41ba",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "12:20",
+  "persona": "",
+  "titulo": "Roda de premsa de Junts per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "c056ccfb87ec",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Inauguració del II Congrés Català del Treball"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "667b25fd4e0c",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "Presentació de la 80a Fira de la Puríssima"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "c72318d83fa1",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Ple monogràfic sobre Educació del Parlament de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "3458dc4668e6",
+  "fuente": "acn",
+  "fecha": "2026-12-01",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Gala de la guia Michelin a Osca"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "415c256e31a6",
+  "fuente": "diba",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Encesa dels llums de Nadal de Can Serra, seu de la Diputació de Barcelona",
+  "antes": {
+   "hora": "19:00",
+   "lugar": "Exterior de Can Serra. Rambla de Catalunya, 126. Barcelona"
+  },
+  "despues": {
+   "hora": "19:00",
+   "lugar": "Exterior de Can Serra. Rambla de Catalunya, 126. Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "0de8cfd40012",
+  "fuente": "pp",
+  "fecha": "2026-11-30",
+  "hora": "12:00",
+  "persona": "Alberto Núñez Feijóo",
+  "titulo": "El presidente del Partido Popular, Alberto Núñez Feijóo, preside la reunión de la Junta Directiva Nacional."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "4e2bb58a8440",
+  "fuente": "pp",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "Juan Bravo",
+  "titulo": "El vicesecretario de Hacienda, Vivienda e Infraestructuras, Juan Bravo, asiste al evento “Perspectivas”, organizado por The Objective."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "1ff66445f310",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "10:00",
+  "persona": "Núria Montserrat",
+  "titulo": "La consellera Montserrat presideix la Junta i la Conferència General del Consell Interuniversitari de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "8d8668d915d0",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "10:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque participa a la jornada 'L'acceleració del model energètic a Catalunya'."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "acca865aa6de",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "11:30",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez es reuneix amb la Federació Espanyola de Beisbol i Softbol."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "8e41dc2a3208",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "13:30",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al lliurament dels Premis MARCA de futbol 2025-2026."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "8b4909bd6d68",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "15:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque assisteix a la cinquena reunió de la Taula d'Experts de l'Aigua."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "5d8675fa2a41",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor fa una visita institucional a Madrid."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "7f990a05c015",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig presideix la reunió del Consell Català de la Innovació Agroalimentària."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "c6133a20cf8a",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez es reuneix amb la rectora de la Universitat de Vic - Universitat Central de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "f57eab0420ab",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler presideix el Ple de la Comissió de Codificació de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "6d4eee8f0538",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "16:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque lliura les claus d'una promoció d'habitatges protegits de lloguer assequible a Vilafranca del Penedès."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "d46b8378f827",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig presideix el lliurament dels Premis Ruralapps."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "dbd82f3abce9",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "18:30",
+  "persona": "Miquel Sàmper",
+  "titulo": "El conseller Sàmper participa en l'acte 'La Nit del ConTech 2026'."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "1617fd9d4c2c",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández encapçala l'acte central de l'Any Blai Bonet."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "dd6aa183e054",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:00",
+  "persona": "Olga Pané Mena",
+  "titulo": "La consellera Pané assisteix als Premis a l'Excel·lència Professional 2026."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "881bbd9c30b8",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "19:30",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch assisteix a la recepció de Nadal del Comitè Espanyol de la LECE i el CCME."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T07:12:13+00:00",
+  "id": "7773f13b2ebb",
+  "fuente": "generalitat",
+  "fecha": "2026-11-30",
+  "hora": "20:15",
+  "persona": "Raúl Moreno Montaña",
+  "titulo": "El conseller Moreno assisteix al sopar solidari i al lliurament del Premi Josep Gassó i Espina de Fundesplai."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-11-30T21:51:33+00:00",
   "id": "4560d790ffcc",
   "fuente": "infobae_efe",
@@ -4510,565 +5078,5 @@
   "hora": "21:00",
   "persona": "",
   "titulo": "Alfonso Fernández Mañueco clausura un acto electoral junto al presidente provincial, Carlos García Carbayo; y los cabezas de lista al Congreso y al Senado, Carmen Seguín y Bienvenido de Arriba."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "e3a9abd75954",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Alfonso Rueda participa en el mitin de cierre de campaña electoral de Ourense."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "3ae111e92149",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "21:05",
-  "persona": "Cuca Gamarra",
-  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, es entrevistada en Vive La Rioja."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "991604287dd9",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "Cuca Gamarra interviene en el acto de cierre de campaña de Calahorra junto a la alcaldesa, Mónica Arceiz."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "cb3bb08f827f",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "23:00",
-  "persona": "Rebeca Pérez",
-  "titulo": "Miguel Tellado y Fernando López Miras intervienen en un mitin de cierre de campaña electoral, en el que también participan la alcaldesa de Murcia, Rebeca Pérez; y los candidatos al Congreso, Miriam Guardiola y Diego Avilés."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "2013660222ab",
-  "fuente": "moncloa",
-  "fecha": "2026-11-27",
-  "hora": "08:30",
-  "persona": "Pedro Sánchez",
-  "titulo": "Es entrevistado en el programa 'Hoy por Hoy', de Cadena SER."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "aaac4bd1b079",
-  "fuente": "moncloa",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Participa en la reunión de seguimiento técnico del buque naufragado, en Capitanía Marítima, en València."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "bcadef29e9e5",
-  "fuente": "moncloa",
-  "fecha": "2026-11-27",
-  "hora": "10:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Se reúne con operadores de los sectores gasista y petrolero, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "97a12a480eb0",
-  "fuente": "moncloa",
-  "fecha": "2026-11-27",
-  "hora": "15:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Es entrevistado en el programa 'En línea', de La Séptima."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "23c7a2e220ef",
-  "fuente": "moncloa",
-  "fecha": "2026-11-27",
-  "hora": "13:15",
-  "persona": "Óscar López",
-  "titulo": "Es entrevistado en el programa 'El Pulso', de La Séptima."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "51719fd4a865",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "La Academia de Televisión convoca una rueda de prensa para evaluar el cara a cara y el debate electoral que ha organizado en esta campaña. Interviene la presidenta de la Academia y moderadora de ambos debates, María Casado. Plató A Madrid Content City"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "4f7c986cd449",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El coordinador federal de IU, Antonio Maíllo, y los candidatos del Frente Amplio Andaluz Enrique Santiago y Engracia Rivera atienden a los medios antes de iniciar un reparto de publicidad electoral. C/Alcalde Próspero Castaño"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "3ca4e897220e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El vicesecretario general del PP y candidato del PP al Congreso por Sevilla, Juan Bravo, participa en un desayuno informativo. Fundación Cajasol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "a432cffc3366",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El ministro y secretario general del PSOE-M, Óscar López, acude a una mesa informativa junto a los candidatos por Madrid y ministros Margarita Robles, Félix Bolaños y Fernando Grande-Marlaska. Plaza de los Abuelos"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "5d2838827268",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La cabeza de lista del PNV al Congreso por Gipuzkoa, Maribel Vaquero, interviene en un acto electoral. Peine del Viento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "4b8eed70137c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El presidente del Gobierno y candidato socialista, Pedro Sánchez, participa en un acto electoral"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "10e756278f22",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El candidato al Congreso por Madrid, Emilio Delgado, atiende a los medios de comunicación. Avenida de Portugal con calle Goya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "af09be29ab0d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "El presidente de Vox y candidato a la Presidencia del Gobierno, Santiago Abascal, atiende a los medios de comunicación. Plaza del Ayuntamiento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "eabcd0f2988f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El secretario general del PSOE de Canarias, el ministro Ángel Víctor Torres, hace declaraciones sobre vivienda pública. Viviendas de Juan XXIII"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "0db5d0132d1c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "El PSOE celebra su acto de cierre de campaña en la Caja Mágica con un acto protagonizado por el presidente del Gobierno y candidato socialista, Pedro Sánchez. Caja Mágica"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "7fca87cec38a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "La ministra de Juventud e Infancia, Sira Rego, y la candidata de Unidad del Pueblo Canario (UPC) al Congreso por Santa Cruz de Tenerife, Marisol Collado, participan en el acto de cierre de campaña de la coalición. Plaza de la Madera"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "560747868a66",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Acto de cierre de campaña del PSN con la presencia de la candidata al Congreso, Elma Saiz, y la secretaria general del PSN-PSOE, María Chivite. Baluarte"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "8cc5621f175e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "El PSPV-PSOE cierra su campaña electoral con un mitin con la secretaria general del partido, la ministra Diana Morant, la cabeza de lista al Congreso por Valencia, Pilar Bernabé, y el ministro de Hacienda, Arcadi España. Plaça de la Vila"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "dade00e5ce21",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El líder del PP y candidato a la Presidencia del Gobierno, Alberto Núñez Feijóo, participa en un acto electoral en Barcelona junto al presidente de la Junta de Andalucía y del PP andaluz, Juanma Moreno"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "12ad1bc2acc2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El secretario general del Partido Popular, Miguel Tellado, y el presidente del Partido Popular de la Región de Murcia, Fernando López Miras participan en un mitin de cierre de campaña. Auditorio El Batel"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "d6733b2cf8f9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La candidata de Podemos a la Presidencia del Gobierno en las elecciones generales, Irene Montero, cierra la campaña con un acto en Madrid junto al cofundador y exsecretario general del partido, Pablo Iglesias, y otros dirigentes de la formación morada. C/Hacienda de Pavones, 209"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "ea2dd3cfdf06",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La candidata de Frente Amplio a la Presidencia del Gobierno en las elecciones generales, Ada Colau, cierra la campaña con un acto en Madrid junto a los candidatos Emilio Delgado, Ernest Urtasun, Toni Valero y Verónica Martínez Barbero y los ministros Yolanda Díaz, Pablo Bustinduy y Mónica García. C/Cifuentes, 5"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "e338e47401fc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Antonio Maíllo, Enrique Santiago, Engracia Rivera y Ana Aranda celebran el acto de cierre de campaña de Frente Amplio en Andalucía. Plaza Vicente Alexaindre s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "d5c2727d8c25",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acto de final de campaña del PSC en Barcelona, con las intervenciones de su cabeza de lista al Congreso por Barcelona, Jordi Hereu, y el presidente de la Generalitat de Cataluña, Salvador Illa. C/ Tigre, 27"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "2b646297f83f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "EH Bildu cierra la campaña electoral con un acto político con las intervenciones de Arnaldo Otegi, secretario general, y Oskar Matute, cabeza de lista al Congreso por Bizkaia. Frontón Labrit"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "dc26ef112a09",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Acto de cierre de campaña del PNV, con las intervenciones del presidente del partido, Aitor Esteban, y el lehendakari, Imanol Pradales. Arenal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "ef20048b8799",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "La candidata de Coalición Canaria-Primero Canarias al Congreso por Santa Cruz, Cristina Valido, participa en el acto de cierre de campaña de la formación nacionalista en Tenerife. Espacio Mutua Tinerfeña"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "5fbd5039173d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "El candidato de Vox a la Presidencia del Gobierno, Santiago Abascal, cierra la campaña electoral de su partido en València. Plaza de Toros, c/ Xàtiva, 28"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "05ca64b55d64",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "23:59",
-  "persona": "",
-  "titulo": "Fin de la campaña electoral"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "13a0ba2ce831",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica el avance del Índice de Precios de Consumo (IPC) de noviembre de 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "719cad0b9fde",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica el avance del (IPC) de noviembre que permite calcular la revalorización de las pensiones para 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "385cdde458e8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "10:15",
-  "persona": "",
-  "titulo": "Víctimas de los accidentes ferroviarios de Urda (Toledo) y la asociación de afectados de Adamuz (Córdoba) comparecen juntas ante los medios de comunicación y hacen lectura de un comunicado. Hotel Westin Madrid Cuzco. Castellana, 133"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "ade077223453",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": null,
-  "persona": "",
-  "titulo": "El jurado popular inicia las deliberaciones sobre el juicio contra el hombre acusado de torturar y matar en Gijón a Susana Sierra, cuyo cadáver apareció en 2025 en un contenedor en la vivienda del procesado. Audiencia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "3723fedbc280",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La jueza de la Audiencia Nacional interroga como testigo a un supuesto confidente en el marco de su investigación sobre la entrada masiva de personas migrantes a Ceuta de los días 30 y 31 de julio. C/ García Gutiérrez s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "eb0163a02aa9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Finaliza el juicio contra el religioso de la escuela Jesuïtes de Casp acusado de abusar de dos alumnas, con la declaración del procesado y las conclusiones de las partes. Audiencia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "c0d80e73a6ce",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Acto conmemorativo del 46 aniversario del atentado terrorista de ETA en la calle Ollerías de Logroño. C/Ollerías con Marqués de Vallejo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "8271e68e5bb2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "09:45",
-  "persona": "",
-  "titulo": "La Red Española de Investigación en COVID Persistente (REiCOP) reúne en su 3ª Jornada, que celebra bajo el lema 'De la evidencia al impacto', a investigadores, profesionales sanitarios, representantes institucionales y asociaciones de pacientes. CaixaForum"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "98532e09984d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "11:15",
-  "persona": "",
-  "titulo": "La ministra de Igualdad y candidata del PSOE al Congreso de los Diputados por Valladolid, Ana Redondo, atiende a los periodistas tras reunirse con miembros de la comunidad gitana. Centro de Iniciativas Ciudadanas Santiago López (calle Pavo Real, 18)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "af28544ed253",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "12:15",
-  "persona": "",
-  "titulo": "El seleccionador nacional de fútbol, Luis de la Fuente, entrega a la Asociación Española contra el Cáncer de La Rioja el cheque con la recaudación conseguida hasta ahora por las ventas de su libro 'La vida se entrena cada día'. C/Lardero, 11"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "2aeac1b319d2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "El comité de la huelga indefinida de la educación pública madrileña convoca una manifestación desde Atocha hasta la Puerta del Sol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "dbded93f5107",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "El joven Leo García, referente en la lucha contra la enfermedad de Piel de Mariposa, enciende la iluminación de Navidad en Sevilladentro de un espectáculo inaugural con la actuación de la cantante Niña Pastori. Avda. de la Constitución"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "eab89cf55af6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Encendido del alumbrado de Navidad de Málaga, con la presencia del alcalde, Francisco de la Torre. Inicio de la calle Larios"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "f15dd0396d0b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "Melilla dará la bienvenida a la Navidad con un encendido de las luces que incluye la actuación del artista David Bisbal. Plaza de España"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "8a3b8f36e6ae",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La actriz Cristina Castaño y la vicepresidenta segunda de AICE, Elena S. Sánchez, anuncian las nominaciones a los premios Feroz 2027. Ayuntamiento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "4f411c044410",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Encuentro con los medios del productor César Benítez, Medalla de Oro de la 32 edición de los Premios Forqué. Asistirá también el presidente de EGEDA, Enrique Cerezo. C/Alcalá, 31"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "b22bb2a2ba60",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La Fiscalía General del Estado celebra el encuentro 'Letras que protegen' sobre literatura juvenil y justicia, en el que participan la Fiscal General del Estado, Teresa Peramato; la Fiscal de la Sala de Menores, María Teresa Vicente, y autores de infantil y juvenil como Pedro Mañas y Eloy Moreno. C/ Fortuny, 4"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "9ccc0bc116be",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "El jurado evalúa la candidatura de Oviedo a Capital Europea de la Cultura 2031. Fábrica de Armas de la Vega"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "bcfa5bbef987",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Conciertos de Khea, Maikel Delacalle y Lewis Potter en la primera edición del festival de música urbana Golden Island. Recinto Ferial"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T21:50:20+00:00",
-  "id": "c28b9bcf6980",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-27",
-  "hora": "20:45",
-  "persona": "",
-  "titulo": "El músico neoyorquino Elliott Murphy actúa en Oviedo dentro de su gira. Sala Tribeca Live"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T17:54:06+00:00",
-  "id": "f7b5c8f4310a",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-27",
-  "hora": "18:00",
-  "persona": "Pedro Sánchez",
-  "titulo": "El secretario general del PSOE, presidente del Gobierno y candidato a la reelección, Pedro Sánchez, interviene en el mitin de cierre de campaña de las Elecciones Generales. Caja Mágica. Camino de Perales 23, Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T17:54:06+00:00",
-  "id": "6428c37c81a5",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-27",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "Es entrevistado en Hoy por Hoy. Cadena SER"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-26T17:54:06+00:00",
-  "id": "72947009945f",
-  "fuente": "psoe_cef",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "Pedro Sánchez",
-  "titulo": "Pedro Sánchez: Interviene en un acto de campaña en Plasencia (Cáceres). Recinto ferial Los Berrocales. C. Miguel de Unamuno"
  }
 ]
