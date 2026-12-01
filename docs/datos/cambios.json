@@ -1,5 +1,53 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-01T11:17:46+00:00",
+  "id": "d7aa8bc88502",
+  "fuente": "parlament",
+  "fecha": "2026-12-01",
+  "hora": "11:40",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup de Junts per valorar l'actualitat política",
+  "antes": {
+   "hora": "12:20",
+   "lugar": "Sala de conferències de premsa, Emissió en directe"
+  },
+  "despues": {
+   "hora": "11:40",
+   "lugar": "Sala de conferències de premsa, Emissió en directe"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T11:17:46+00:00",
+  "id": "8eb091ca2d0a",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Presentació d’un nou equipament d’atenció a la infància a Ciutat Vella"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T11:17:46+00:00",
+  "id": "b5b060b766e4",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "Barcelona desplega el Tapís Memorial de la Sida des del balcó de l’Ajuntament"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T11:17:46+00:00",
+  "id": "c7a7181d14c1",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Atenció a mitjans de l’alcalde de Barcelona Jaume Collboni"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-01T07:12:13+00:00",
   "id": "79799d708864",
@@ -5038,45 +5086,5 @@
   "hora": "19:30",
   "persona": "María Guardiola",
   "titulo": "La presidenta del PP de Extremadura, María Guardiola, interviene en el acto de cierre de campaña, acompañada por el presidente provincial del PP de Badajoz, Manuel Naharro; y el alcalde de Badajoz, Ignacio Gragera."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "f425a117ef76",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Cuca Gamarra interviene en el cierre de campaña de Logroño junto al presidente del PP de La Rioja, Gonzalo Capellán; y el alcalde de la ciudad, Conrado Escobar."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "792146effd99",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Núñez asiste a la gala de entrega de los Premios Quijote 2026 que organiza ADEVI."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "0e569f6cf5b6",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "21:00",
-  "persona": "Fulgencio Gil",
-  "titulo": "Miguel Tellado y Fernando López Miras intervienen en un mitin de cierre de campaña electoral, junto el presidente del PP de Lorca y alcalde del municipio, Fulgencio Gil; y la candidata al Senado, María Hernández."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "4430ffcea369",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Alfonso Fernández Mañueco clausura un acto electoral junto al presidente provincial, Carlos García Carbayo; y los cabezas de lista al Congreso y al Senado, Carmen Seguín y Bienvenido de Arriba."
  }
 ]
