@@ -1,5 +1,95 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "3fe36c944d39",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "12:10",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup d'ERC amb la Plataforma d'Usuaris Avant Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "eb759a9a9386",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "Minut de silenci en record de la darrera víctima de violència masclista"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "91f505d9b68e",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Jordi Valls participa en la inauguració del Tech Spirit Barcelona 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "fa0c861bc189",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Sessió extraordinària de la Comissió de Presidència, Seguretat i Règim Interior"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "46e6777d6fb3",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Jaume Collboni inaugura el nou vestíbul que connecta el metro de Glòries amb el Disseny Hub Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "9fc94f5ce653",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Museu Frederic Marès inaugura l’exposició ‘Subirachs sacre’, una de les cites destacades de l’Any Josep Maria Subirachs"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "ad0a5962786d",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Carmen Zapata participa en la presentació del llibre ‘Les mil i una rumbes’"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "4a7773bf70ac",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Laia Bonet participa en la presentació de ‘Ciutat Bohigas’"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T15:04:44+00:00",
+  "id": "2b19f7578f06",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-01",
+  "hora": "13:45",
+  "persona": "",
+  "titulo": "L’alcalde participa al Fòrum Futur Municipal"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-01T11:17:46+00:00",
   "id": "d7aa8bc88502",
@@ -4996,95 +5086,5 @@
   "hora": "18:30",
   "persona": "",
   "titulo": "El presidente del PP Vasco, Javier De Andrés cierra la campaña electoral del 29N."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "1d16426fb613",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "18:45",
-  "persona": "",
-  "titulo": "Alicia García hará declaraciones a los medios en el acto de cierre de campaña del Partido Popular, en el que estará acompañada por los miembros de la candidatura del PP al Congreso y al Senado por Ávila."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "d65b23713dba",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Alberto Núñez Feijóo cerrará su último acto de esta campaña junto al presidente de la Junta de Andalucía y del PP andaluz, Juanma Moreno; al candidato número uno al Congreso por Sevilla y vicesecretario del PP, Juan Bravo; y al alcalde de Sevilla, José Luis Sanz."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "97d2b9abf327",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "Miguel Tellado",
-  "titulo": "El secretario general del Partido Popular, Miguel Tellado; junto al presidente del Partido Popular de la Región de Murcia, Fernando López Miras; intervienen en un mitin de cierre de campaña; en el que también participan la presidenta del PP de Cartagena y alcaldesa del municipio, Noelia Arroyo; y el cabeza de lista al Senado, Francisco Bernabé."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "cc20ca7ae123",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Ester Muñoz participa en un acto del PP donde cerrará la campaña electoral."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "d240e026d87b",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "Alfonso Rueda",
-  "titulo": "El presidente del PPdeG, Alfonso Rueda, participa en el mitin de cierre de la campaña electoral de A Coruña."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "332093ae1e5b",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:00",
-  "persona": "Isabel Díaz Ayuso",
-  "titulo": "La presidenta del PP de Madrid, Isabel Díaz Ayuso, participa mañana en el mitin de cierre de campaña del PP de Madrid. El acto contará también con las intervenciones de la candidata al Congreso de los Diputados, Cayetana Álvarez de Toledo; el candidato al Senado, Pedro Rollán; y el alcalde de Madrid, José Luis Martínez-Almeida."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "e8f1f6385bd8",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "Acto de cierre de campaña con las intervenciones de Queipo y Pumariega."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "4c4bbc3af4e2",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:30",
-  "persona": "Borja Sémper",
-  "titulo": "El portavoz nacional y de campaña del PP y vicesecretario de Cultura y Deporte, Borja Sémper, junto al presidente del PP de Aragón, Jorge Azcón; la alcaldesa de Zaragoza, Natalia Chueca; y la candidata al Congreso, Rocío Dívar; participan en un mitin."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "c008b855e846",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "19:30",
-  "persona": "María Guardiola",
-  "titulo": "La presidenta del PP de Extremadura, María Guardiola, interviene en el acto de cierre de campaña, acompañada por el presidente provincial del PP de Badajoz, Manuel Naharro; y el alcalde de Badajoz, Ignacio Gragera."
  }
 ]
