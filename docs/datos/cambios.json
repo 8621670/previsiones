@@ -1,6 +1,566 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "ac99ba94ef2e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "José Manuel Albares",
+  "titulo": "Participa en la reunión ministerial del Consejo Atlántico del Norte, a nivel de ministros de Asuntos Exteriores, en la sede de la OTAN, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "2f2ec1d2ef88",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Participa en la cena de trabajo de jefes de delegación en la reunión ministerial de la Organización para la Seguridad y la Cooperación en Europa (OSCE), en Lugano (Suiza)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "be63a0254bf7",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": "12:30",
+  "persona": "Félix Bolaños",
+  "titulo": "Participa en el 'V Encuentro con Jóvenes: la Constitución Española de 1978', en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "be977039ed38",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": "18:30",
+  "persona": "Félix Bolaños",
+  "titulo": "Asiste a la presentación del libro 'La luz de la bienvenida', en la Galería de las Colecciones Reales, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "2bd0962ac3d4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "persona": "Margarita Robles",
+  "titulo": "Participa en la presentación del libro 'Cuando el mundo mira hacia otro lado', de Sor Lucía Caram y el periodista Juan Carlos Cruz Chellew, en el Auditorio del Banco de Sabadell, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "261dc4d79ab7",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": "20:00",
+  "persona": "Arcadi España",
+  "titulo": "Asiste al acto solidario que organiza el Grupo Vectalia, en Alicante."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "53f4f8968743",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": null,
+  "persona": "Luis Planas",
+  "titulo": "Viaja a la República Italiana."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "ed8527b38cbe",
+  "fuente": "moncloa",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "Luis Planas",
+  "titulo": "Interviene en el 182º período de sesiones del Consejo de la FAO, en el que se presenta 'El estado mundial de la agricultura y la alimentación (SOFA 2026)', en Roma."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "701755846cc2",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, els Comuns i la CUP-DT amb entitats de memòria democràtica després del debat i la votació finals del Projecte de llei de memòria democràtica de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "06fd0ead3643",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Jornada sobre el futuro de la UE en la que participan el expresidente del Gobierno Felipe González y los exdirigentes socialistas Joaquín Almunia y Eduardo Madina. Calle Fortuny, 53"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "033592654bc8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El presidente de Castilla-La Mancha, Emiliano García Page, presenta su libro 'Luces de emergencia'. Casa del Libro, Gran Vía, 29"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "01f328795353",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Acto de entrega de la Medalla del Parlamento de Navarra al Comité de Representantes de Personas con Discapacidad de Navarra (CERMIN), en el marco de la celebración del Día de Navarra. Parlamento de Navarra"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "d7c0805e28c4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "El ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones, Félix Bolaños, participa en el 'V Encuentro con Jóvenes: la Constitución Española de 1978', en el Complejo de la Moncloa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "6cb17e6aa8ac",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Reunión de la Comisión Ejecutiva Autonómica del PSOE de Castilla y León y posterior rueda de prensa del secretario autonómico, Carlos Martínez. Sede del PSOE"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "d42fb143acdd",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El INE publica las cifras de entradas de turistas extranjeros y gasto asociado de octubre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "05f10591e60e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Los Ministerios de Trabajo e Inclusión publican los datos de paro registrado y afiliación a la Seguridad Social relativos al mes de noviembre. (Rueda de prensa de los secretarios de Estado de Trabajo, Joaquín Pérez Rey, y Seguridad Social y Pensiones, Borja Suárez, a las 10:00h.)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "62f236ced64d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El congreso Tech Spirit Barcelona reúne en su séptima edición a voces del ecosistema tecnológico de empresas como Nvidia, ElevenLabs y Qilimanjaro Quantum Tech. Llotja de Mar"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "b21751356aeb",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Asepeyo y Fundación CNAE presentan los datos del 'SINISObservatorio de la siniestralidad laboral'. Avenida Juan Pablo II, 54"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "ebb00d8ccc26",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Prosigue en la Audiencia Nacional el juicio contra la antigua cúpula de Duro Felguera y expolíticos de Venezuela por una trama de corrupción en ese país.C/ García Gutiérrez s/n"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "1bf90c1aaff8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El Consejo General de Economistas de España (CGE), a través de su Registro de Economistas Forenses (REFOR-CGE), presenta la décima edición del Atlas Concursal 2026, que analiza la evolución de las insolvencias y la actividad concursal en España, tanto a nivel nacional como autonómico, y en el contexto internacional"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "6b0a75abd3f6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Asociación de Promotores Inmobiliarios de Madrid (Asprima) presenta el informe 'Ley 2/2026: aplicación municipal e impacto en la oferta de vivienda protegida'. C/ Diego de León, 50"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "397db84a703d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El presidente de la asociación de defensa del efectivo, Denaria, Javier Rupérez, y el presidente de GAD3, Narciso Michavila, presentan el VI Barómetro sobre la necesidad de permanencia del dinero en efectivo. C/ Almagro, 46"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "78f4abd4b7ae",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Acto de clausura del 50 aniversario de la planta siderúrgica de Sagunto de ArcelorMittal. Puerto de Sagunto"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "4760d79319aa",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "La alcaldesa de Benetússer, Eva Sanz (09:30 h.), y el alcalde de Alfafar, Juan Ramón Adsuara (11:30 h.), declaran como testigos ante la jueza que instruye la causa pena por la gestión de la dana de 2024. Juzgados"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "51011f986a52",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia de Barcelona juzga al encargado de la coral de una iglesia de la capital catalana acusado de agredir sexualmente a una menor. Audiencia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "ac7a8fea6eb1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia Provincial de Madrid juzga a un acusado de intentar matar a un hombre al atropellarle con su coche durante una pelea por una discusión de tráfico en 2024 en Alcobendas. C/ Santiago de Compostela, 96"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "fc83951b5a0e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia Provincial de Madrid comienza el juicio a una cuidadora acusada de estafar a una anciana de 91 años con deterioro cognitivo grave a la que atendía tras intentar casarse con ella, hacerse nombrar heredera universal y controlar sus cuentas bancarias. C/ Santiago de Compostela, 96"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "1998193fcf42",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia Provincial de Madrid reanuda con declaraciones de testigos el juicio a un responsable de mantenimiento del Parque Warner por la supuesta adjudicación ilícita de contratos de obras y mantenimientos a empresas de familiares y allegados. C/ Santiago de Compostela, 96"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "7b16fc34dbca",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Los aspirantes a dos plazas de magistrado de la Sala de lo Social del Tribunal Supremo comparecen ante la Comisión de Calificación del Consejo General del Poder Judicial. CGPJ"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "8dbe52af7aa9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La Fundación Mapfre presenta el informe informe 'Sénior Auto', que analiza qué vehículos se adaptan mejor a las necesidades de los conductores sénior en España. Paseo de Recoletos, 23"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "418fda2ead9e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "La Audiencia de Barcelona notifica la sentencia del juicio a cuatro agentes de la Policía Nacional acusados de dejar tuerto debido al impacto de una pelota de goma a Roger Español en las cargas del 1-O. Hacia las 13:15 las acusaciones y las entidades que acompañan a Roger Español, como Iridia, Òmnium Cultural, la ANC y Stop Bales de Goma, valoran la sentencia. Audiencia de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "9d00120e5f07",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "La ministra de Defensa, Margarita Robles, participa en la presentación del libro 'Cuando el mundo mira hacia otro lado', de Sor Lucía Caram y el periodista Juan Carlos Cruz Chellew, en el Auditorio del Banco de Sabadell. C/Serrano, 71"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "e8b41feb7855",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El Congreso del Observatorio de Violencia de Género del Poder Judicial aborda en su segunda y última jornada la violencia digital en una mesa redonda. Senado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "3a34ec76e8cd",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Agencia Espacial Europea (ESA) da a conocer la cuarta publicación de datos reportados por la misión Gaia, que entre 2013 y 2025 estuvo cartografiando el universo para crear el mapa tridimensional más grande y preciso de la Vía Láctea. Centro Europeo de Astronomía Espacial (ESAC)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "02bd60c329b8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Lilly y la Asociación Nacional de Informadores de la Salud (ANIS) presentan los primeros resultados de la encuesta 'Mirada social sobre la enfermedad de Alzheimer en España 2026'. C/ Santa Isabel, 51"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "fc7799b51f20",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Fundación Bertelsmann presenta la 'Radiografía de la Formación Dual Universitaria 2026'. C/ O'Donell, 10"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "292903ccd2e3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La directora general de la OECC, Elena Pita, participa con distintos expertos en el foro 'Las profesiones frente a la emergencia climática y sus consecuencias' en el CONAMA 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "db2f1ca2a643",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El comité de huelga de los profesores de la educación pública no universitaria de Madrid convoca una concentración ante la Consejería de Educación. C/ Alcalá, 31"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "85a02f6ed52d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "La Sociedad Española de Médicos de Atención Primaria (SEMERGEN) presenta el documento ‘Propuestas de consenso para el impulso de la investigación clínica en Atención Primaria’. C/ Jorge Juan, 66"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "df0a5f9358b3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Gala de entrega de los premios Meninas 2026, concedidos por la Delegación del Gobierno en Madrid. Calle Miguel Ángel, 25"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "aad8287725f0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Presentación del libro 'La luz de la bienvenida', que recoge los discursos de Felipe VI y León XIV en el Palacio Real durante la visita del papa a España. Asiste el ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones, Félix Bolaños. Galería de las Colecciones Reales"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "fbd98c6de094",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Entrega de los Premios de Periodismo Francisco de Cossío en su 40 edición. Centro Cultural Miguel Delibes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "b4cbe2e32b70",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Celebración de la V Gala de los Premios Ídolo a la creación digital. A las 18:00 horas inicio de la alfombra roja. Auditori Fòrum del CCIB"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "181322c72ccc",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "07:00",
+  "persona": "",
+  "titulo": "Regreso de las pinturas profanas al Monasterio de Sijena"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "83513c4c1254",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El ayuntamiento de Cartagena (Murcia) presenta un nuevo hallazgo realizado durante las excavaciones del anfiteatro romano. Anfiteatro"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "907d840cb58c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Presentación de la exposición 'F.G.L.: Flamenco García Lorca'. Centro Federico García Lorca"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "03903b195a34",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El escritor Arturo Pérez-Reverte anuncia la lista de galardonados de la tercera edición de los Premios Zenda. Café Varela. C/ Preciados, 37"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "bffb6266e375",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El Museo Arqueológico Nacional (MAN) inaugura la exposición ‘El Antiguo Egipto en el Museo Arqueológico Nacional: 25 años del proyecto Djehuty en Luxor’. C/ Serrano, 13"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "25c56cec2256",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Ayuntamiento de El Burgo de Ebro presenta los avances de la nueva campaña arqueológica en La Cabañeta, uno de los yacimientos de época romana republicana más relevantes de la península ibérica. Diputación"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "11afea128640",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:15",
+  "persona": "",
+  "titulo": "Inauguración de la tercera edición del festival de literatura y arte jondo FlamencoLee. C/Madre de Dios, 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "46e83c5d879f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El actor José María Pou presenta ‘Gigante’ que se pondrá en escena del 2 al 8 de diciembre. Teatro Olympia (C/ San Vicente, 44)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "e7d60f67d352",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La reina asiste al homenaje al guionista Rafael Azcona en el Festival de Cine Ópera Prima. Cine Moncayo (Avd. del Barrio, 36)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "67c1b01a2d89",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El Centro Pompidou presenta la exposición 'A ras de suelo. La infancia en un siglo de fotografía', que incluye obras de Henri Cartier-Bresson, Sabine Weiss, Diane Arbus o Christian Boltanski. Pasaje del Dr. Carrillo Casaux"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "c457090fe5ea",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "La obra 'Los chicos del Coro, el Musical', se presenta unas horas antes de su estreno. Teatre Apolo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "c5ce41a45072",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-02",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Los escritores Aurora Luque -Premio Nacional de Poesía-, Juan Gómez Bárcena y Brenda Navarro presentan 'Palimpsestos, historias que contar', una ficción literaria colectiva creada a partir de la reutilización de obras libres de derechos de la Biblioteca Nacional de España Digital. Biblioteca Nacional"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-01T21:03:31+00:00",
+  "id": "1fc83a4bef5f",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb entitats memorialistes després del debat i la votació finals del Projecte de llei de memòria democràtica de Catalunya"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-01T18:54:16+00:00",
   "id": "e7756fc272f4",
   "fuente": "parlament",
@@ -4526,565 +5086,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "Jornada Anual de l'AEQT"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "99a385cb82bb",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La delegació del govern espanyol a Catalunya presenta el dispositiu de les eleccions generals"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "b0b173c57622",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Roda de premsa a l'ACN del cap de llista del PSC per Barcelona, Jordi Hereu"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "97837b8b2cb8",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Acte electoral del PP amb Alberto Núñez Feijóo, Xavier Garcia Albiol i Alejandro Fernández"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "75d7bae95021",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Acte electoral del PSOE, amb Pedro Sánchez (seguiment a distància)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "3c15b247cb7c",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Trobada amb els mitjans de la candidata per Barcelona de Junts, Míriam Nogueras"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "e18f758a9871",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Concentració en contra de les agressions, amenaces i intimidacions que pateixen els treballadors del transport públic i aparcaments"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "a39d66c6b280",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "I Congrés Internacional d'Oleoturisme i Gastronomia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "0f22f2f36f30",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Declaracions del president d'ERC, Oriol Junqueras"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "6b32dbcc917c",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "La consellera Paneque visita les obres de rehabilitació d'habitatges del Pla 50.000 a Sant Joan de les Abadesses"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "411d52bbdfd8",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Acte electoral d'ERC, amb Gabriel Rufián, Oriol Junqueras i Elisenda Alamany"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "f09be425908b",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Acte de tancament de campanya del PSOE, amb Pedro Sánchez"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "ec138235d4a8",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Acte de final de campanya de Front Ampli, amb Ada Colau, Emilio Delgado i Ernest Urtasun"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "c9cda778aaaf",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acte de tancament de campanya del PP, amb Alberto Núñez Feijóo (seguiment a distància)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "20d91a147d6f",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acte de tancament de campanya d'ERC, amb Gabriel Rufián, Oriol Junqueras i Elisenda Alamany"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "5d9edc3f93a1",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acte de tancament de campanya de Junts, amb Míriam Nogueras i Jordi Turull"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "7fef1b51f31c",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Acte de tancament de campanya del PSC, amb Jordi Hereu i Salvador Illa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "c4a0f05169da",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "El cap del llista del PP per Barcelona, Xavier Garcia Albiol, visita Lleida"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "061f7cc5279c",
-  "fuente": "acn",
-  "fecha": "2026-11-27",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Acte de final de campanya de Vox, amb Santiago Abascal (seguiment a distància)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "31af7059ad03",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "08:30",
-  "persona": "Juan Bravo",
-  "titulo": "El vicesecretario de Hacienda, Vivienda e Infraestructuras, Juan Bravo, es entrevistado en directo en el programa “Despierta Andalucía” de Canal Sur."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "3d19e9adf3c4",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Juan Bravo es entrevistado en el programa “La mañana de Andalucía” de Canal Sur Radio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "0ec43c2a9ebe",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Cuca Gamarra interviene en un desayuno informativo electoral."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "1d98df57aaeb",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "09:30",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez; junto al presidente del PP de Cuenca, José Antonio Martín-Buro; la cabeza de lista a las generales por la provincia de Cuenca, Raquel Oliver; y la presidenta del GMPP, Beatriz Jiménez, atienden a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "bd1e3225fb5a",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "09:50",
-  "persona": "Ester Muñoz",
-  "titulo": "La portavoz de campaña del PP y portavoz del Grupo Popular en el Congreso, Ester Muñoz, atiende a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "2fc5fc99dbc1",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Ester Muñoz mantiene una reunión con la Federación Leonesa de Empresario (FELE) y con el Circulo Empresarial Leonés (CEL)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "ae2761124bfa",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "10:30",
-  "persona": "Alberto Nadal",
-  "titulo": "El vicesecretario de Economía y Desarrollo Sostenible del Partido Popular, Alberto Nadal, ¡es entrevistado en el programa The pulse with Francine Lacqua! de Bloomberg TV"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "ecb04ce276bd",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Juan Bravo es el invitado del encuentro informativo de Europa Press Andalucía."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "12a7c6548093",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "10:30",
-  "persona": "Alicia García",
-  "titulo": "La portavoz del PP en el Senado, Alicia García, interviene en un desayuno informativo con el presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco. En el acto también participarán y estarán acompañados por miembros de la candidatura del PP al Congreso y al Senado por Ávila."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "54e6c2c4a8c7",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "10:30",
-  "persona": "Sergio Sayas",
-  "titulo": "El presidente del PP de Navarra, Sergio Sayas, asiste a las declaraciones a medios de la coalición UPN-PP."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "20cf28766a14",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "Alma Ezcurra",
-  "titulo": "La vicesecretaria de Coordinación Sectorial, Alma Ezcurra, visita la mesa informativa del PP en el barrio de Salamanca."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "9bb37d433fbe",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Ester Muñoz visita el municipio de Cistierna."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "e7209650b31d",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "11:30",
-  "persona": "Elías Bendodo",
-  "titulo": "El vicesecretario de Política Autonómica, Local y Análisis Electoral del PP, Elías Bendodo; el presidente del PP andaluz, Juanma Moreno; la presidenta provincial, Patricia Navarro; y la presidenta local y alcaldesa del municipio, Ángeles Muñoz, participan en un acto público con motivo del cierre de campaña de la formación provincial."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "19d67836812b",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "11:30",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, y el alcalde de Madrid, José Luis Martínez Almeida, atienden a los medios junto a los alcaldes de Ciudad Real, Francisco Cañizares, y de Puertollano, Miguel Ángel Ruiz. Posteriormente realizarán un paseo electoral por el centro de la ciudad"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "2f96e0100100",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "11:30",
-  "persona": "Jorge Azcón",
-  "titulo": "El presidente del PP de Aragón, Jorge Azcón, y los candidatos al Senado y al Congreso, Emma Buj y Alberto Herrero, respectivamente, hacen balance de campaña en una rueda de prensa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "099f68da0043",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "11:30",
-  "persona": "Fernando López Miras",
-  "titulo": "El presidente del Partido Popular de la Región de Murcia, Fernando López Miras; la cabeza de lista al Congreso, Miriam Guardiola; el cabeza de lista al Senado, Francisco Bernabé; junto al restos de miembros de las candidaturas realizan una valoración de la campaña electoral."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "6ab61c1880a2",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Sayas participa en la mesa informativa de la coalición UPNPP."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "179a9e465670",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Alma Ezcurra visita la mesa informativa del PP en el distrito de Chamartín."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "4dcde62bec95",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:00",
-  "persona": "María José Sáenz de Buruaga",
-  "titulo": "La presidenta del PP de Cantabria, María José Sáenz de Buruaga, interviene en un acto de cierre de campaña, acompañada de la candidata número uno al Congreso de los Diputados, Isabel Urrutia; y de la candidata al Senado y alcaldesa de Santander, Gema Igual."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "7a99b7408c2a",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:15",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo; y la candidata al Congreso de los Diputados, Ángela Pumariega; atienden a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "7544c53c9322",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Elías Bendodo es entrevistado en Canal Sur Radio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "17d376b191ae",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Cuca Gamarra asiste al acto por el 46 aniversario del atentado de ETA en la calle Ollerías."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "42c8998c94aa",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Alicia García interviene en un acto de campaña junto al alcalde de Sotillo de La Adrada, Juan Pablo Martín; y los candidatos del PP al Congreso y al Senado por Ávila. Posteriormente, darán un paseo electoral."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "ae0a626fb87e",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Ester Muñoz participa en un encuentro con alcaldes y portavoces del PP de la zona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "969dfbc82bff",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "12:45",
-  "persona": "",
-  "titulo": "Alberto Nadal visita el Centro Ocupacional para personas con discapacidad intelectual de, Aspadir, junto a Janette Novo, presidenta del PP de Rivas Vaciamadrid. Atenderá a los medios a su llegada. Lugar: Avenida de la Integración 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "4c0cc6492e60",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "13:00",
-  "persona": "Miguel Ángel Valverde",
-  "titulo": "Carmen Fúnez y José Luis Martínez Almeida participan en un mitin electoral junto al presidente del PP de Castilla-La Mancha, Paco Núñez; el alcalde provincial del PP, Miguel Ángel Valverde; y el alcalde de la ciudad, Francisco Cañizares."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "6bf9cbcec649",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "13:00",
-  "persona": "Jaime de los Santos",
-  "titulo": "El vicesecretario de Educación e Igualdad del PP, Jaime de los Santos, y la presidenta del PP de Carabanchel, Esther Platero, recorren el eje comercial y visitan una mesa informativa del PP de Carabanchel."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "7f6422f974df",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "13:15",
-  "persona": "",
-  "titulo": "Cuca Gamarra es entrevistada en Radio Rioja-Cadena SER."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "a86f9622f155",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "13:30",
-  "persona": "",
-  "titulo": "Juan Bravo mantiene una reunión “After Work” con jóvenes de la provincia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "343424265669",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Elías Bendodo participa en un almuerzo con alcaldes y portavoces populares de la Serranía de Ronda."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "b070e4513e60",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Elías Bendodo es entrevistado en Canal Sur Televisión."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "b9780ff5a221",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "17:00",
-  "persona": "Miguel Tellado",
-  "titulo": "El secretario general del PP, Miguel Tellado; junto al presidedente del PP de la Comuniadad Valenciana, Juanfran Pérez Llorca; intervienen en un acto del PP. Estarán acompañados por el alcalde de Orihuela, José Vegara; la candidata al Senado, Eva Ortiz; y el presidente del PP de la provincia, Toni Pérez."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "b21f849612bc",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "17:00",
-  "persona": "Dolors Montserrat",
-  "titulo": "La secretaria general del PP Europeo, Dolors Montserrat, visita la carpa del PP y atiende a los medios de comunicación, junto al presidente del PP provincial, Daniel Ruiz; y la candidata al Congreso, Diana Moya. Después visitará la iluminación y el mercado navideño."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "aa63a22900fb",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Cuca Gamarra participa en un encuentro con vecinos y en un paseo electoral."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "4d1ff28b1b39",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Núñez visita la localidad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "f31dc867d559",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "17:30",
-  "persona": "Alfonso Rueda",
-  "titulo": "El presidente del PPdeG, Alfonso Rueda, realiza un paseo por el municipio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "fd5fcdd6f8f2",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Sayas participa en el correré de la coalición UPN-PP."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T05:59:46+00:00",
-  "id": "aac0f969441f",
-  "fuente": "pp",
-  "fecha": "2026-11-26",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Carmen Fúnez participa en el acto electoral de cierre de campaña junto al alcalde del municipio, José Lozano."
  }
 ]
