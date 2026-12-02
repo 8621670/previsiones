@@ -2,37 +2,56 @@ name: Correo diario
 
 on:
   schedule:
-    # Una sola ejecución a las 8:30 en España peninsular, incluso con el cambio de hora.
-    - cron: "30 8 * * 1-5"
-      timezone: "Europe/Madrid"
+    # UTC: cubre las 08:30, 08:45, 09:15 y 09:45 de Madrid en ambos horarios.
+    # Python descarta las ejecuciones anteriores a las 08:30 y los duplicados.
+    - cron: "30,45 6 * * 1-5"
+    - cron: "15,30,45 7 * * 1-5"
+    - cron: "15,45 8 * * 1-5"
+  workflow_run:
+    workflows: ["Recolectar agendas"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       forzar:
-        description: "Enviar aunque no sean las 8:30 de la mañana"
+        description: "Enviar fuera del horario si aun no se ha enviado hoy"
         type: boolean
         default: true
 
+permissions:
+  contents: write
+
+# Serializa el envio programado, el respaldo y el manual.
+concurrency:
+  group: correo-diario
+  cancel-in-progress: false
+
 jobs:
   enviar:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Enviar el correo
+      - name: Enviar el correo (con control diario)
         env:
           CORREO_REMITENTE: ${{ secrets.CORREO_REMITENTE }}
           CORREO_CLAVE: ${{ secrets.CORREO_CLAVE }}
           CORREO_DESTINO: ${{ secrets.CORREO_DESTINO }}
+          FORZAR: ${{ github.event_name == 'workflow_dispatch' && inputs.forzar }}
         run: |
-          EXTRA=""
-          # Si GitHub retrasa una ejecución programada, enviar igualmente.
-          if [ "${{ github.event_name }}" = "schedule" ] || \
-             { [ "${{ github.event_name }}" = "workflow_dispatch" ] && \
-               [ "${{ github.event.inputs.forzar }}" = "true" ]; }; then
-            EXTRA="--forzar"
+          EXTRA=()
+          if [ "$FORZAR" = "true" ]; then
+            EXTRA+=(--forzar)
           fi
-          python herramientas/correo_diario.py $EXTRA
+          python herramientas/correo_diario.py --control-diario "${EXTRA[@]}"
