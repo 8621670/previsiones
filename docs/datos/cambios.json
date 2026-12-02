@@ -1,6 +1,116 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "3d5ee9464cd9",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups d'ERC i la CUP-DT amb l'alcalde de Sant Julià de Ramis i representants de Som Poble 1972 amb relació a la restitució del municipi de Medinyà"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "c0f493b63c36",
+  "fuente": "parlament",
+  "fecha": "2026-12-02",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup de Junts amb representants de l'entitat PEDPAL per valorar la proposició de llei d'atenció pal·liativa pediàtrica que es debat avui al ple"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "fe0c844111ec",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Les secretàries tercera i quarta de la Mesa, Rosa Maria Ibarra i Judit Alcalá, assisteixen a l'acte de lliurament de la Medalla d'or de la Generalitat de Catalunya a Isidre Fainé"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "10bfddaf0e1f",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte de commemoració dels cinquanta anys del Patronat de Turisme Costa Brava Girona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "dd95baf55770",
+  "fuente": "diba",
+  "fecha": "2027-02-19",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Planifiquem la salut local amb dades"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "91f505d9b68e",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Jordi Valls participa en la inauguració del Tech Spirit Barcelona 2026"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "fa0c861bc189",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Sessió extraordinària de la Comissió de Presidència, Seguretat i Règim Interior"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "46e6777d6fb3",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Jaume Collboni inaugura el nou vestíbul que connecta el metro de Glòries amb el Disseny Hub Barcelona"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "9fc94f5ce653",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Museu Frederic Marès inaugura l’exposició ‘Subirachs sacre’, una de les cites destacades de l’Any Josep Maria Subirachs"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "8eb091ca2d0a",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-02",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Presentació d’un nou equipament d’atenció a la infància a Ciutat Vella"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T11:13:45+00:00",
+  "id": "b1b8c2d4f23b",
+  "fuente": "diba",
+  "fecha": "2027-02-19",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Planifiquem la salut local amb evidència"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-02T07:10:04+00:00",
   "id": "8f367e47b01e",
   "fuente": "generalitat",
@@ -4944,123 +5054,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "El Ateneo de Badajoz organiza una ruta histórica por las esculturas y monumentos de la ciudad de Badajoz. Pardaleras"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "942af5b9631a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "Gala de clausura de la séptima edición del Festival Internacional de Cine de Granada-Premios Lorca. Sala Paraninfo del Parque Tecnológico de la Salud (PTS)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "387248980f4b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "22:00",
-  "persona": "",
-  "titulo": "Concierto del cantante Sergio Dalma, en su gira 'Ritorno a vía Dalma'. Pabellón Santiago Martín"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T19:56:06+00:00",
-  "id": "18cf7a3f64a8",
-  "fuente": "moncloa",
-  "fecha": "2026-11-28",
-  "hora": "11:30",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Visita el dispositivo puesto en marcha en el Centro Nacional de Difusión de Datos, en el Pabellón 14 del recinto ferial de IFEMA-Madrid, para difundir la información de las elecciones generales del 29N."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-11-27T19:56:06+00:00",
-  "id": "dc2109653e2b",
-  "fuente": "parlament",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, exerceix el seu dret de vot en les eleccions generals",
-  "antes": {
-   "hora": "11:00",
-   "lugar": "Escola Lanaspa-Giralt. Terrassa"
-  },
-  "despues": {
-   "hora": "11:00",
-   "lugar": "Terrassa"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T15:49:35+00:00",
-  "id": "d435144297cc",
-  "fuente": "parlament",
-  "fecha": "2026-11-28",
-  "hora": "12:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix al partit entre les seleccions femenines de futbol de Catalunya i Corea del Sud"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T15:49:35+00:00",
-  "id": "ee512a7034ad",
-  "fuente": "parlament",
-  "fecha": "2026-11-28",
-  "hora": "18:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a la celebració del cinquantè aniversari de l'associació La Nostra Dansa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T15:49:35+00:00",
-  "id": "dc2109653e2b",
-  "fuente": "parlament",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, exerceix el seu dret de vot en les eleccions generals"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T14:19:12+00:00",
-  "id": "e23a39a63fc9",
-  "fuente": "generalitat",
-  "fecha": "2026-11-27",
-  "hora": "18:10",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig assisteix a l'acte de lliurament del primer guardó \"Genet d'Honor de la vila de Guissona\"."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T14:19:12+00:00",
-  "id": "c8ff5980ed89",
-  "fuente": "parlament",
-  "fecha": "2026-11-27",
-  "hora": "09:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, fa una salutació als estudiants universitaris participants en la National Model United Nations Spain 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T14:19:12+00:00",
-  "id": "3b7eb037a38a",
-  "fuente": "parlament",
-  "fecha": "2026-11-27",
-  "hora": "18:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a l'acte de lliurament del primer guardó Genet d'Honor de la Vila de Guissona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T14:19:12+00:00",
-  "id": "9f6c3865a128",
-  "fuente": "ajbcn",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Jaume Collboni exerceix el seu dret a vot a les eleccions generals"
  }
 ]
