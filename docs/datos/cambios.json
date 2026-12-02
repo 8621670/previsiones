@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-02T18:53:06+00:00",
+  "id": "aa458cbfa47e",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Raquel Gil participa en la jornada de cloenda del Projectes Integrals amb Contractació (PICs)"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-02T15:15:21+00:00",
   "id": "90511e388bb9",
   "fuente": "ajbcn",
@@ -5044,15 +5054,5 @@
   "hora": "11:30",
   "persona": "",
   "titulo": "El ministro del Interior, Fernando Grande-Marlaska, visita el Centro Nacional de Difusión de Datos con motivo de las elecciones del 29N. Recinto ferial de IFEMA-Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "61c08811d7dc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa para presentar los detalles de las elecciones y el dispositivo de difusión de datos. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. (Av. del Partenón, 5)"
  }
 ]
