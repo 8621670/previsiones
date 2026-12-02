@@ -23,7 +23,9 @@ import datetime as dt
 import json
 import os
 import smtplib
+import subprocess
 import sys
+import time
 from email.message import EmailMessage
 from html import escape
 from pathlib import Path
@@ -202,24 +204,87 @@ def construir(actos: list[dict], cambios: list[tuple], dia: dt.date, generado: s
     return asunto, html, "\n".join(texto)
 
 
+def horario_automatico(ahora: dt.datetime) -> bool:
+    """Lunes a viernes, a partir de las 08:30 de Madrid."""
+    return ahora.weekday() < 5 and (ahora.hour, ahora.minute) >= (8, 30)
+
+
+def referencia_envio(dia: dt.date) -> str:
+    return f"refs/tags/correo-enviado/{dia.isoformat()}"
+
+
+def git(*argumentos: str) -> subprocess.CompletedProcess:
+    return subprocess.run(
+        ["git", *argumentos], cwd=RAIZ, capture_output=True,
+        text=True, timeout=60, check=False,
+    )
+
+
+def envio_registrado(referencia: str) -> bool:
+    resultado = git("ls-remote", "--exit-code", "--refs", "origin", referencia)
+    if resultado.returncode == 0:
+        return True
+    if resultado.returncode == 2:
+        return False
+    raise RuntimeError(f"No se pudo consultar el registro de envios: {resultado.stderr.strip()}")
+
+
+def comprobar_registro(referencia: str) -> None:
+    """Comprueba acceso de escritura antes de contactar con Gmail."""
+    resultado = git("push", "--dry-run", "origin", f"HEAD:{referencia}")
+    if resultado.returncode:
+        raise RuntimeError(f"No se puede escribir el registro de envios: {resultado.stderr.strip()}")
+
+
+def registrar_envio(referencia: str) -> None:
+    """Marca el dia solo despues de que el servidor SMTP acepte el mensaje."""
+    ultimo_error = ""
+    for intento in range(3):
+        try:
+            resultado = git("push", "origin", f"HEAD:{referencia}")
+            if resultado.returncode == 0 or envio_registrado(referencia):
+                print(f"Envio registrado: {referencia}", flush=True)
+                return
+            ultimo_error = resultado.stderr.strip()
+        except (RuntimeError, subprocess.SubprocessError) as error:
+            ultimo_error = str(error)
+        if intento < 2:
+            time.sleep(3 * (intento + 1))
+    raise RuntimeError(
+        "Gmail acepto el mensaje, pero no se pudo registrar el envio. "
+        f"Revisar antes de reenviar. {ultimo_error}"
+    )
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description="Correo diario de la agenda")
     p.add_argument("--probar", action="store_true",
                    help="muestra el correo por pantalla y no envía nada")
     p.add_argument("--forzar", action="store_true",
-                   help="envía aunque no sea la hora prevista")
+                   help="envía aunque no sea la hora prevista; respeta el registro diario")
+    p.add_argument("--control-diario", action="store_true",
+                   help="consulta y registra el envio diario en GitHub")
     args = p.parse_args(argv)
 
     ahora = dt.datetime.now(MADRID)
-    # El reloj de GitHub va en UTC y no cambia con el horario de verano, así
-    # que el workflow dispara dos veces y aquí se descarta la que no toca
-    if not (args.probar or args.forzar) and ahora.hour != 8:
-        print(f"No son las 8 en Madrid, son las {ahora:%H:%M}. No se envía.")
+    hoy = ahora.date()
+    if not (args.probar or args.forzar) and not horario_automatico(ahora):
+        print(f"Fuera del horario de envio: {ahora:%Y-%m-%d %H:%M %Z}. No se envia.")
         return 0
 
-    datos = cargar("actos.json", {"actos": [], "generado": ""})
+    referencia = referencia_envio(hoy)
+    if args.control_diario and not args.probar:
+        if envio_registrado(referencia):
+            print(f"El correo de {hoy} ya se envio. No se repite.")
+            return 0
+        comprobar_registro(referencia)
+        # No registrar un correo vacio por un fallo al leer los datos.
+        datos = json.loads((DATOS / "actos.json").read_text(encoding="utf-8"))
+        if not isinstance(datos, dict) or not isinstance(datos.get("actos"), list):
+            raise ValueError("actos.json no contiene una lista de actos valida")
+    else:
+        datos = cargar("actos.json", {"actos": [], "generado": ""})
     todos = datos.get("actos") or []
-    hoy = ahora.date()
 
     actos = actos_del_dia(todos, hoy.isoformat())
     cambios = cambios_recientes(
@@ -250,8 +315,18 @@ def main(argv=None) -> int:
 
     with smtplib.SMTP_SSL(SERVIDOR, PUERTO, timeout=30) as smtp:
         smtp.login(remitente, clave)
-        smtp.send_message(mensaje)
+        rechazados = smtp.send_message(mensaje)
+        print(f"Gmail ha aceptado el mensaje. {len(actos)} actos, {len(cambios)} cambios.",
+              flush=True)
+        if args.control_diario:
+            registrar_envio(referencia)
 
+    if rechazados:
+        # SMTP ha aceptado el mensaje para parte de los destinatarios.
+        # No repetir el correo a quienes ya lo han recibido.
+        print(f"AVISO: Gmail rechazo {len(rechazados)} destinatario(s). "
+              "Revisar las direcciones antes de reenviar.", file=sys.stderr)
+        return 1
     print(f"Enviado a {destino}. {len(actos)} actos, {len(cambios)} cambios.")
     return 0
 
