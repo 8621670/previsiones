@@ -1,6 +1,716 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "df7c5ddafdad",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "16:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Se reúne con el Comité de Expertos en materia ferroviaria, en la sede del Ministerio de Transportes y Movilidad Sostenible."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "867d8d108ff9",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "18:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Clausura el Congreso Nacional del Medio Ambiente (CONAMA 2026), en el Centro de Convenciones Norte de IFEMA Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "063c3cdc8e2f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "10:30",
+  "persona": "Félix Bolaños",
+  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "975d4eb00deb",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "10:45",
+  "persona": "Margarita Robles",
+  "titulo": "Visita la Brigada Acorazada Guadarrama XII en la base Militar 'El Goloso', en Madrid, y mantiene una videconferencia con el contingente desplegado en Letonia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "6f59d4972bc2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "Margarita Robles",
+  "titulo": "Preside la inauguración de la exposición temporal 'De duque a rey. El primer viaje de Carlos', en el Museo Naval de Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "133416762178",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "09:00",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Asiste al Consejo de Justicia y Asuntos de Interior (JAI) del Consejo Europeo en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "776e3a13789b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Participa en la clausura del 50 aniversario del Patronat de Turisme Costa Brava Girona, en el marco de la Fira de Girona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "4bba85121a53",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": null,
+  "persona": "Luis Planas",
+  "titulo": "Continúa viaje en la República Italiana."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "e835f6322c42",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "12:15",
+  "persona": "Luis Planas",
+  "titulo": "Participa en el 182º período de sesiones del Consejo de la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO), en Roma."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "7ea2ac385282",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "12:30",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Acompaña a S.M. el Rey, que interviene en la sesión plenaria del Comité Europeo de las Regiones, en la sede del Parlamento Europeo, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "caacf70b3f4a",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Acompaña a S.M. el Rey en su encuentro con la delegación oficial española en el Comité Europeo de las Regiones, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "338697c1c57c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "13:30",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Acompaña a S.M. el Rey en su encuentro con la presidenta del Parlamento Europeo, Roberta Metsola, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "6fcc3e6d8923",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "15:15",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Acompaña a S.M. el Rey en su encuentro con el personal español en el Comité Europeo de las Regiones, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "ab5bb74412d8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "15:45",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Acompaña a S.M. el Rey en su encuentro con la presidenta del Comité Europeo de las Regiones, Kata Tüttő, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "685e90da2d49",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Anuncia oficialmente la ciudad española elegida Capital Europea de la Cultura 2031, que disputan las ciudades de Cáceres, Granada, Las Palmas de Gran Canaria y Oviedo, en el Auditorio del Museo Arqueológico Nacional, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "91841980b335",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "10:30",
+  "persona": "Elma Saiz",
+  "titulo": "Acompaña a S.M. la Reina, que preside la reunión del Consejo Rector del Real Patronato sobre Discapacidad y los Premios Nacionales de Discapacidad Reina Letizia, en la Academia de las Artes y las Ciencias Cinematográficas de España, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "68863de259fa",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "97f850838400",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Les secretàries tercera i quarta de la Mesa, Rosa Maria Ibarra i Judit Alcalá, assisteixen a l'acte de lliurament de la Medalla d'Or de la Generalitat a Isidre Fainé"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "b462be8ddf81",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte de commemoració del cinquantè aniversari del Patronat de Turisme Costa Brava Girona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "42caed9aba40",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "Presentación de la 46 oleada del Barómetro del Real Instituto Elcano (BRIE) sobre política exterior y relaciones internacionales. C/Príncipe de Vergara, 51"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "77e5b908f443",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Acto de inauguración de ocho tondos dedicados a diputadas de la II República. Congreso de los Diputados"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "96c7c0307580",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Entrega de la Medalla de Oro de Navarra al filósofo Daniel Innerarity en el acto central del Día de Navarra que preside la presidenta María Chivite. INAP"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "6b3f1f642725",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "El lehendakari, Imanol Pradales, preside el acto institucional con motivo del Día Internacional del Euskera. Ajuria Enea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "f86e23005cef",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Reunión ordinaria del consell nacional de ERC, tras las elecciones generales del pasado domingo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "92b7b07cfdba",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco, participa en el coloquio 'Conversaciones institucionales' con el expresidente del Gobierno José María Aznar . Teatro Principal María Luisa Ponte (C/ Doctrina, s/n)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "dc2bbeec277e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": null,
+  "persona": "",
+  "titulo": "El presidente de la Fundación La Caixa y CriteriaCaixa, Isidro Fainé, recibe la Medalla de Oro de la Generalitat en una ceremonia con el presidente de la Generalitat, Salvador Illa. Palau de la Generalitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "828f5921ced8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El presidente de la Confederación Nacional de la Construcción (CNC), Pedro Fernández Alén, interviene en un desayuno informativo organizado por Fórum Europa. Será presentado por el presidente de la CEOE, Antonio Garamendi. The Palace Hotel Madrid (Plaza de las Cortes, nº7)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "4ff8b44ce13c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Encuentro con la prensa organizado por la Mesa del Turismo de España para valorar el año 2026 y avanzar previsiones de 2027 en el contexto del inicio de una nueva legislatura de Gobierno. Hotel Ilunión Pío XII (Avda. Pío XII, 77)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "ca8654bcc2b0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Prosigue en la Audiencia Nacional el juicio contra la antigua cúpula de Duro Felguera y expolíticos de Venezuela por una trama de corrupción en ese país.C/ García Gutiérrez s/n"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "fa1ce3aede5f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El juez de la Audiencia Nacional Santiago Pedraz ha citado al empresario Claudio Rivas, socio de Víctor de Aldama, en la causa que investiga un presunto fraude de al menos 182,5 millones de euros en el sector de los hidrocarburos. C/ García Gutierrez s/n"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "ca810a1c4f17",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El presidente de la CNMC, Juan José Ganuza, inaugura la jornada 'Infraestructura de recarga para vehículos eléctricos: competencia para acelerar la transición energética'. CNMC (C/Alcalá, 47)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "cb75957642ff",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El director de BBVA Research y Economista Jefe de Grupo BBVA, Jorge Sicilia, y el responsable de Análisis Económico de BBVA Research, Rafael Doménech, presentan en rueda de prensa una nueva edición del informe 'Situación España'. Ciudad BBVA"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "768417675350",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El Banco de España publica el Informe de estabilidad financiera de otoño. C/Alcalá, 48"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "28f09256f9a9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "El vicepresidente primero y ministro de Economía, Comercio y Empresa en funciones, Carlos Cuerpo, se reúne con el Comité de Expertos en materia ferroviaria. Ministerio de Transportes y Movilidad Sostenible"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "ca294a792d22",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "El sector de los grandes almacenes estrena la mesa negociadora para un nuevo convenio colectivo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "a1ec77b7acc2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El ministro de Industria y Turismo, Jordi Hereu, participa en la clausura del 50 aniversario del Patronat de Turisme Costa Brava Girona. Fira de Girona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "beb8222b3121",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Fundación Cepaim presenta el IV Informe sobre el estado y evolución de las migraciones y la convivencia intercultural en España (EMCIE 2026). En línea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "65ef9987ac50",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El juez que investiga a Alberto González Amador, expareja de la presidenta de la Comunidad de Madrid, interroga como imputado al presidente de Quirón Prevención, Fernando Camino, ante las sospechas de los investigadores de que el primero le habría pagado una comisión de casi medio millón de euros mediante la compra de una empresa propiedad de su mujer. Juzgados de Plaza Castilla"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "14e82e5398c5",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Los aspirantes a una plaza de nueva creación en la Sala de lo Civil del Tribunal Supremo comparecen ante la Comisión de Calificación del CGPJ"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "ae8e963d18ed",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "I Congreso Internacional de Bandas Juveniles Violentas. C/Obispo Trejo, 2"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "525a62784da5",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "La ministra de Defensa, Margarita Robles, visita la Brigada Acorazada Guadarrama XII en la base Militar 'El Goloso' y mantiene una videconferencia con el contingente desplegado en Letonia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "0489a5b88518",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Los Mossos d'Esquadra dan detalles sobre una operación contra una red dedicada al tráfico internacional de drogas sintéticas. Travessera de les Corts, 321"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "706ffec1b5c9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Museo Naval presenta de la exposición temporal 'De duque a rey. El primer viaje de Carlos' Paseo del Prado, 3. Inaugura a las 19:00 la ministra de Defensa en funciones, Margarita Robles"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "e81627392bcf",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "El presidente del Consejo General de la Abogacía Española, Salvador González, se desplaza a El Hierro, para conocer de primera mano la situación de los profesionales del Turno de Oficio ante la llegada de personas migrantes. CATE de San Andrés"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "a8f4d2cecb9e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": null,
+  "persona": "",
+  "titulo": "NAUFRAGIO IBIZA.- Hora prevista para la llegada del buque Med Emre, que naufragó la pasada semana con un cargamento de 7.000 toneladas de gasoil, al puerto de Cartagena (Murcia)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "9591f3077470",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Presentación del 'Informe de Sostenibilidad en España 2026' de Fundación Alternativas, que apuesta por la fiscalidad ambiental"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "624e31aa5ddf",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Presentación el proyecto científico ULYSSES, impulsado por la Fundación Data for Science, una herramienta que permite conocer el recorrido de los 400 dispositivos que se han lanzado al mar e imitan el comportamiento de la basura flotante en el golfo de Bizkaia. Puerto de Bilbao"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "c6e5cd72c167",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Barcelona acoge el Séptimo Congreso Nacional de Agentes Forestales y Medioambientales. Hotel EXE (Campus UAB)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "adccca8e659a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La ong Acción contra el Hambre presenta el Observatorio de la seguridad alimentaria. C/ Aravaca, 22"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "95a085701db4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Fad Juventud presenta su nueva campaña de sensibilización social, 'Valientes', una campaña que cuestiona los prejuicios y estereotipos que pesan sobre la juventud actual. Bastardo Hostel (C/ San Mateo, 3)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "1c70880addc4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La reina preside la reunión del Consejo del Patronato sobre la Discapacidad y entrega los premios nacionales que llevan su nombre. Asisten las ministras en funciones de Inclusión, Seguridad Social y Migraciones y de Igualdad. Academia de las Artes y las Ciencias Cinematográficas (C/ Zurbano, 3)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "437758e5255b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La Sociedad Española de Enfermedades Infecciosas y Microbiología Clínica (SEIMC) celebra el V Encuentro SEIMC con Comunicadores Sanitarios. Colegio Oficial de Médicos de Madrid (Santa Isabel, 51)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "c730460f5e0f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "17:15",
+  "persona": "",
+  "titulo": "Atención a medios previa al acto de reconocimiento organizado por los colegios oficiales de Médicos y Enfermería a los profesionales sanitarios que intervinieron tras el accidente ferroviario del 28 de octubre en Urda (Toledo). Sala Thalía"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "86939485d59b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "La vicepresidenta y ministra para la Transición Ecológica en funciones, Sara Aagesen, clausura el Congreso Nacional de Medio Ambiente (Conama). Ifema"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "f27ff77ad60f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "07:00",
+  "persona": "",
+  "titulo": "Da comienzo, en el Día de Navarra, la tercera edición de la 'Jornada de la Jota', una cita que reunirá tradición, música y gastronomía con grupos de Navarra, La Rioja y Aragón"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "2692fabc5585",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El escritor y académico Javier Cercas presenta 'El primer posmoderno' (Taurus), un retrato biográfico y crítico del escritor y cineasta Gonzalo Suárez. Café Comercial (Glorieta de Bilbao)-"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "ccdc12c36ee3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El autor irlandés afincado en Nueva York Colum McCann habla de su nueva novela 'Twist'. CCCB"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "6a9d2d9b83b5",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Inauguración de Monacal 2026. Feria de Dulces Conventuales, con participación de diecisiete comunidades conventuales. Plaza de Santa María"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "f9694b369db9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentación del Belén del Príncipe del Palacio Real. Palacio Real"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "133e174d551a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentación de la exposición 'Garnaud Bilduma. Colección Garnaud. Musée du Papier d’Angoulême', que muestra la historia de las artes gráficas, la publicidad y el diseño comercial a través de una de las colecciones más destacadas de Francia. Museo BIBAT"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "c1cd03868f01",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Presentación del segundo volumen del Catálogo Razonado de pinturas de Joaquín Sorolla. Museo del Prado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "d39f44c9c12e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El Museo de América presenta la exposición ‘La ilusión de la simetría: Pedro Lasch’, sobre la obra del artista mexicano-estadounidense. Avenida Reyes Católicos, 6"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "c51b5dac46d4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El Centro Atlántico de Arte Moderno presenta 'Alcanzar la orilla', la primera exposición en un museo dedicada al universo artístico de la creadora española Rossy de Palma. C/ Los Balcones, 11"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "0a1d46369871",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "La Academia del Cine Catalán anuncia el ganador de su premio de Honor de este año"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "2fe9555b896b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "La Guía Repsol da a conocer los nuevos 'Soletes', que distinguen establecimientos que destacan por su autenticidad, cercanía y una propuesta gastronómica apetecible y asequible. Edificio Metálico"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "dbbe2bf393db",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El ministro de Cultura en funciones, Ernest Urtasun, anuncia la ciudad española que será Capital Europea de la Cultura 2031. Museo Arqueológico Nacional"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "3e2b458183ec",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "El director del Museo del Prado presenta 'Mirar el Prado', de Alejandro Vergara Sharp. Museo del Prado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "87c250eb588d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "La Real Academia Española (RAE) celebra un pleno en el que se votará a un nuevo director tras ocho años de mandato de Santiago Muñoz Machado, quien ya ha anunciado que renuncia a seguir al frente. RAE"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "b64a70113a61",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-03",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "El cantante Víctor Manuel pronuncia el pregón de la fiesta de Santa Bárbara, patrona de los mineros. Parque de Jovellanos"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "fe0c844111ec",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Les secretàries tercera i quarta de la Mesa, Rosa Maria Ibarra i Judit Alcalá, assisteixen a l'acte de lliurament de la Medalla d'or de la Generalitat de Catalunya a Isidre Fainé"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-02T21:02:20+00:00",
+  "id": "10bfddaf0e1f",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte de commemoració dels cinquanta anys del Patronat de Turisme Costa Brava Girona"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-02T18:53:06+00:00",
   "id": "aa458cbfa47e",
   "fuente": "ajbcn",
@@ -4336,723 +5046,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "La presidenta de Cantabria, María José Sáenz de Buruaga, vota en el colegio Eloy Villanueva de Santander. C/San Pedro del Mar, 53"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "73dea2cfd50f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El presidente del Parlamento de Cataluña, Josep Rull, atiende a los medios tras ejercer su derecho al voto en Terrassa (Barcelona). Escuela Lanaspa-Giralt. C/ Pantà, 10"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "01f1cf168ea6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El alcalde de Barcelona, Jaume Collboni, atiende a los medios tras ejercer su derecho a voto en las elecciones generales. Escuela Casp-Sagrat Cor de Jesús. C/ Casp, 25"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "6429473071bc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La cabeza de lista del PSOE al Congreso por Asturias, Adriana Lastra, vota en el CP Germán Fernández Ramos. C/ Manuel Fernández Avello, 12"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "8733242b5a41",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La cabeza de lista del PP al Congreso por Valencia y alcaldesa de la capital valenciana, María José Catalá, vota en el instituto Sant Vicent Ferrer. C/ Almirante Cadarso, 22"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "fbbfa0da9cf9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El presidente de Castilla-La Mancha y secretario general del PSOE castellanomanchego, Emiliano García-Page, vota en su colegio electoral. Colegio Ciudad de Nara"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "d5a670f6f9c6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El líder de Vox y candidato de esta formación a la presidencia del Gobierno, Santiago Abascal, ejerce su derecho al voto en el Colegio Pinar del Rey. Avenida de San Luis, 23"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "db4e00bcafc1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La presidenta del Partido Popular de Extremadura, María Guardiola, atiende a los medios de comunicación antes de ejercer su derecho al voto. Hotel Extremadura"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "ad93c35e8411",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La secretaria general del PSPV-PSOE y ministra de Ciencia, Diana Morant, vota en el local de la Falla Marqués de Campo-Perú de Gandia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "d667817f4b41",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El secretario general del PSE-EE, Eneko Andueza, vota en un colegio de Portugalete. Colegio Público Maestro Zubeldia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "4d590072e438",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El portavoz de Adelante Andalucía, José Ignacio García, votará acompañado de su madre en la Sala Paul, Jerez de la Frontera. Sala Paul, Jerez de la Frontera"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "c441d93b984e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El presidente de la Junta de Castilla y León y del PP-CyL, Alfonso Fernández Mañueco, ejerce su derecho al voto en Salamanca. Delegación Territorial de Economía y Hacienda. Plaza de la Constitución,1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "2ff52cc713c6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El secretario general de la FSA-PSOE y presidente del Principado de Asturias, Adrián Barbón, vota en el CP Elena Sánchez Tamargo. C/ Luis Alonso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "170952c26f9a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El presidente de la Xunta y líder del PP gallego, Alfonso Rueda, vota este domingo en el colegio electoral situado en el Centro Galego de Tecnificación Deportiva de Pontevedra. Centro Galego de Tecnificación Deportiva de Pontevedra, en la calle Padre Fernando Olmedo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "43e50ce09b95",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Votación del lehendakari, Imanol Pradales. Centro Cultural Santa Clara. C/ Casilda Iturrizar, 10"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "5c270a97cb2a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la participación registrada a las 14:00 horas en las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Avenida del Partenón, 5"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "b35e99b7d6a0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Junts per Catalunya hace seguimiento de la noche electoral desde el Hotel Catalonia Eixample 1864. Hotel Catalonia Eixample 1864. C/ Roger de Llúria, 60 y 'streaming' en el canal de YouTube de Junts per Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "44e80a69aa2d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "La ministra de Infancia y Juventud, Sira Rego, vota en Rivas Vaciamadrid (Madrid). Ciudad Educativa Municipal Hipatia, Avenida Ocho de marzo, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "ffd3a73e1dd2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Seguimiento de la noche electoral de Frente Amplio y rueda de prensa de valoración de los resultados Espacio Larra. Calle de Larra, 14"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "612736ff7345",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Comuns-Frente Amplio hace seguimiento de los resultados de la noche electoral desde su sede en Barcelona. Sede de Comuns. C/ Marina, 131"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "122fe84f09dc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Seguimiento de la noche electoral de Podemos con posibles intervenciones para analizar los resultados Sede de Podemos. Calle Francisco Villaespesa, 18"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "f45b01c10b93",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "ERC hace seguimiento de la noche electoral desde la Sala de Exposiciones del Campus UPF Ciutadella. Sala de Exposiciones del Campus UPF Ciutadella. C/ Ramon Trias Fargas, 25-27"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "7bb6ed1c8930",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Los dirigentes del PP se reúnen en la sede del partido de la calle Génova para el seguimiento de la noche electoral Sede del PP. Génova 13"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "67ddbcc1db2c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa sobre la participación registrada a las 18:00 horas en las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E.. Av. del Partenón, 5"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "aac274c8ea06",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Los dirigentes de Vox se dan cita en la sede del partido en la calle Bambú para el seguimiento de la noche electoral. Calle Bambú 12"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "853aff02fed0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "Los dirigentes del PSOE se reúnen en la sede del PSOE en Ferraz para el seguimiento de la noche electoral. Calle Ferraz, 70"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "341179ac15fa",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Dirigentes y candidatos del PNV se reúnen en la sede del partido en Bilbao para seguir el escrutinio de los resultados de las elecciones generales. Sabin Etxea"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "299c04b13511",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "EH Bildu sigue la noche electoral en el Mercado del Ensanche de Bilbao, donde se dan cita sus dirigentes y candidatos a las elecciones. Mercado del Ensanche"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "16c44bbc1c40",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Adelante Andalucía, con el líder de esta formación, José Ignacio García, a la cabeza, sigue el escrutinio y los resultados de las elecciones generales en la Casa Sáhara de Sevilla, un espacio sociocultural vinculado a la solidaridad con el pueblo saharaui y distintos colectivos sociales. Casa Sáhara, calle Virgen del Carmen Dolorosa, 7"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "84ba36727ef9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "22:30",
-  "persona": "",
-  "titulo": "La ministra portavoz del Gobierno, Elma Saiz, y el ministro del Interior, Fernando Grande-Marlaska, comparecen en rueda de prensa para facilitar los resultados provisionales de las elecciones generales del 29N. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. Avenida del Partenón, 5"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "f3d847f0a308",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": null,
-  "persona": "",
-  "titulo": "La dársena de Escombreras, del puerto murciano de Cartagena, la única con calado suficiente para acogerlo del Levante español, se prepara para recibir el buque Med Emre. Dársena de Escombreras"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "3674cddde054",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": null,
-  "persona": "",
-  "titulo": "El XVIII Congreso Nacional del Medioambiente (CONAMA) arranca mañana lunes con la entrega del Premio a la Sostenibilidad de Pequeños y Medianos Municipios, concedido este año al proyecto MADRE, Manejo Agroecológico y Desarrollo rural en Ecosistemas de la Sierra de las Nieves"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "87e129ac1de1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Conciertos del grupo local Lalians, Lucha Luna, desde Seattle y el DJ John Grant para clausurar el Fona Fall Fest 2026. Club Mutante"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T21:33:29+00:00",
-  "id": "bdf713224f03",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-29",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Representación de 'Tot fent la bella Helena\", una coproducción del Teatre Principal y el Teatre Lliure de Barcelona, con puesta en escena del mallorquín Miquel Mas Fiol. Teatro Principal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T17:41:02+00:00",
-  "id": "234c785a0ee4",
-  "fuente": "moncloa",
-  "fecha": "2026-11-29",
-  "hora": "22:30",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Comparece en rueda de prensa, junto a la ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno, para facilitar los datos de los resultados provisionales de las elecciones generales, en el Centro Nacional de Difusión de Datos, en el recinto ferial de IFEMA-Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T17:41:02+00:00",
-  "id": "f096a36980e6",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-29",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "9:00 a"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T15:42:35+00:00",
-  "id": "50ec7dfc83a5",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-29",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "(hora insular)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "600f70c6251a",
-  "fuente": "generalitat",
-  "fecha": "2026-11-28",
-  "hora": "12:00",
-  "persona": "Berni Álvarez",
-  "titulo": "Els consellers Álvarez i Menor assisteixen al partit de futbol entre la selecció catalana femenina i la de Corea del Sud."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "c01bb6d5d94b",
-  "fuente": "generalitat",
-  "fecha": "2026-11-28",
-  "hora": "13:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque clou l'acte del centenari del Col·legi d'Agents Comercials de Girona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "cb9bc766ac84",
-  "fuente": "generalitat",
-  "fecha": "2026-11-28",
-  "hora": "17:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque assisteix a la commemoració dels 50 anys de l'inici de la campanya de defensa dels Aiguamolls de l'Empordà."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "415c256e31a6",
-  "fuente": "diba",
-  "fecha": "2026-12-02",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Encesa dels llums de Nadal de Can Serra, seu de la Diputació de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "1f9e52a6dc82",
-  "fuente": "diba",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Equipaments culturals de proximitat. Gestió, licitacions, i operativitat (2a edició)"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "fb35dcda5008",
-  "fuente": "diba",
-  "fecha": "2026-12-14",
-  "hora": null,
-  "persona": "",
-  "titulo": "Jornada de Polítiques de proximitat i cohesió social als barris",
-  "antes": {
-   "hora": null,
-   "lugar": "Universitat Pompeu Fabra – Campus del Poblenou"
-  },
-  "despues": {
-   "hora": null,
-   "lugar": "Universitat Pompeu Fabra – Campus del Poblenou"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "af009a9c13bb",
-  "fuente": "diba",
-  "fecha": "2026-11-26",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Reunió amb les Comarques de l'Oficina Tècnica de Turisme- Agenda Soledad Bravo- esdeveniment"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "8a5e7a706dce",
-  "fuente": "diba",
-  "fecha": "2026-11-25",
-  "hora": null,
-  "persona": "",
-  "titulo": "Entrevista a Ràdio Barcelona - Cadena SER - Agenda Soledad Bravo- entrevista"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "feed8850311f",
-  "fuente": "diba",
-  "fecha": "2026-12-01",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Taller per a joves Escape Room 'Dones que Transformen' a Balenyà"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "cb5b120f46ac",
-  "fuente": "diba",
-  "fecha": "2026-11-27",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Prèvia reunió Generalitat - Taula món local educació 360"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "a4e09b276a3f",
-  "fuente": "diba",
-  "fecha": "2026-11-26",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Acte Premis Innovació EAPC 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "bb78fd6d8f85",
-  "fuente": "diba",
-  "fecha": "2026-11-26",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Junta de govern"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "7d4af853e535",
-  "fuente": "diba",
-  "fecha": "2026-11-25",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Jornada zones educatives de la FRMP"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "740c79273d1d",
-  "fuente": "diba",
-  "fecha": "2026-12-02",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Coneix el Servei Local de Teleassistència [Martorell]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "d0939696a812",
-  "fuente": "diba",
-  "fecha": "2026-11-25",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Consells pràctics que ens fan la vida més fàcil, mobilitat segura i prevenció de caigudes [Sant Quintí de Mediona]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "c951d825b01c",
-  "fuente": "diba",
-  "fecha": "2027-01-19",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Canet de Mar: taller per a famílies d’habilitats educatives en el bon ús de les pantalles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "fb43241536f3",
-  "fuente": "diba",
-  "fecha": "2027-02-11",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Argentona: taller per a famílies d’habilitats educatives en el bon ús de les pantalles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "9d6d67358b46",
-  "fuente": "diba",
-  "fecha": "2027-03-16",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "4ª Sessió: 'Abordatge de la violència filioparental: addiccions a drogues i a pantalles, joves i les seves famílies'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "ea3607df529a",
-  "fuente": "diba",
-  "fecha": "2027-02-11",
-  "hora": "08:00",
-  "persona": "",
-  "titulo": "Arrancada del Gestor d'expedients a l'Ajuntament de Balenyà"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "903612181139",
-  "fuente": "diba",
-  "fecha": "2026-12-02",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament de Balenyà"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "f5f8466042a6",
-  "fuente": "diba",
-  "fecha": "2027-02-23",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "1ª Sessió: 'Abordatge de la violència filioparental: addiccions a drogues i a pantalles, joves i les seves famílies'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "842e717327f0",
-  "fuente": "diba",
-  "fecha": "2027-03-09",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "3ª Sessió: 'Abordatge de la violència filioparental: addiccions a drogues i a pantalles, joves i les seves famílies'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "f441a5fc66e6",
-  "fuente": "diba",
-  "fecha": "2027-03-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "2ª Sessió: 'Abordatge de la violència filioparental: addiccions a drogues i a pantalles, joves i les seves famílies'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "5e34d331c3ee",
-  "fuente": "diba",
-  "fecha": "2026-11-25",
-  "hora": "15:30",
-  "persona": "",
-  "titulo": "Les prioritats de la presidència irlandesa de la UE davant la IA"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "2b85c231c698",
-  "fuente": "diba",
-  "fecha": "2026-11-28",
-  "hora": null,
-  "persona": "",
-  "titulo": "Visibles + poesiaquina"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "a9309cfcc6b9",
-  "fuente": "diba",
-  "fecha": "2026-11-26",
-  "hora": null,
-  "persona": "",
-  "titulo": "Curs de lectures ICPS"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T08:12:58+00:00",
-  "id": "7f0271eeb858",
-  "fuente": "diba",
-  "fecha": "2026-11-25",
-  "hora": null,
-  "persona": "",
-  "titulo": "Curs claus de gènere per a comandaments"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T05:55:34+00:00",
-  "id": "9fd6f9f79546",
-  "fuente": "acn",
-  "fecha": "2026-11-28",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "Els arqueòlegs de la UdG expliquen a l'ACN els resultats de la represa de les excavacions al poblat iber de la Creueta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T05:55:34+00:00",
-  "id": "1824ed9db5b8",
-  "fuente": "acn",
-  "fecha": "2026-11-28",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN visita l'Ajuntament de Santa Margarida i els Monjos amb motiu de la creació d'una capsa del temps per ser oberta el 2126."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T05:55:34+00:00",
-  "id": "f737c4c0ca1f",
-  "fuente": "acn",
-  "fecha": "2026-11-28",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN analitza les dades d'exportacions de porcí en el primer aniversari del brot de PPA"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T05:55:34+00:00",
-  "id": "bb6d88107698",
-  "fuente": "acn",
-  "fecha": "2026-11-28",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Jornada extraordinària d’exàmens pràctics del carnet de conduir"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T05:55:34+00:00",
-  "id": "949fd87c3ee9",
-  "fuente": "acn",
-  "fecha": "2026-11-28",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Festival internacional del Cinema del Vi i el Cava"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T05:55:34+00:00",
-  "id": "d0e60535da74",
-  "fuente": "acn",
-  "fecha": "2026-11-28",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Manifestació convocada per la plataforma NO AL PLEMCAT als Aiguamolls de l’Empordà"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-28T05:55:34+00:00",
-  "id": "0228e5a7d119",
-  "fuente": "acn",
-  "fecha": "2026-11-28",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Manifestació per demanar la llibertat dels detinguts durant la vaga general que estan empresonats"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "a46fa729164f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El ministro del Interior, Fernando Grande-Marlaska, visita el Centro Nacional de Difusión de Datos con motivo de las elecciones del 29N. Recinto ferial de IFEMA-Madrid"
  }
 ]
