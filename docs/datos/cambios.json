@@ -1,6 +1,66 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-02T15:15:21+00:00",
+  "id": "90511e388bb9",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Jaume Collboni i Carlos Cordón presenten novetats sobre el servei públic de bicicleta compartida"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T15:15:21+00:00",
+  "id": "0570ff54b490",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Jaume Collboni participa a l’acte de lliurament de reconeixements de la Capital Europea del Nadal 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T15:15:21+00:00",
+  "id": "626dd792e296",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "Juan Espadas",
+  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, asiste al acto institucional en el que tendrá lugar la entrega del I Premio ZFS a la Industria Comprometida, organizado por la Zona Franca de Sevilla (ZFS), con motivo del décimo aniversario de su puesta en funcionamiento (Real Círculo de Labradores y Propietarios, c/ Pedro Caravaca, 1). Sevilla"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T15:15:21+00:00",
+  "id": "344738b1d360",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-03",
+  "hora": "12:30",
+  "persona": "Salvador Vidal Varela",
+  "titulo": "El senador por León, Salvador Vidal Varela, asiste al acto oficial del Cuerpo de la Policía Local con motivo de la festividad de su patrono, San Marcelo (Palacio de Exposiciones y Congresos, c/ Gómez Salazar). León"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T15:15:21+00:00",
+  "id": "ad6c0c10de4f",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-03",
+  "hora": "18:00",
+  "persona": "Concha Andreu Rodríguez",
+  "titulo": "La vicepresidenta segunda de la Mesa de la Diputación Permanente del Senado y senadora por La Rioja, Concha Andreu Rodríguez, asiste al acto de imposición de Condecoraciones de la Orden del Mérito Civil, con motivo de la conmemoración del XLVIII Aniversario de la Constitución Española (Delegación del Gobierno, c/ Muro de Francisco de la Mata, 3). Logroño (La Rioja)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-02T15:15:21+00:00",
+  "id": "db92359fbb17",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "Consol Cantenys Arbolí",
+  "titulo": "La secretaria segunda de la Diputación Permanente del Senado y senadora por Girona, Consol Cantenys Arbolí, asiste al acto de conmemoración del 50 aniversario del Patronato de Turismo Costa Brava Girona (Feria de Girona, Paseo de la Devesa, 34).Girona"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-02T11:13:45+00:00",
   "id": "3d5ee9464cd9",
   "fuente": "parlament",
@@ -4994,65 +5054,5 @@
   "hora": "12:30",
   "persona": "",
   "titulo": "La secretaria de Estado de Comunicación, Lydia del Canto, y la subsecretaria del Ministerio del Interior, Susana Crisóstomo, ofrecen una rueda de prensa para presentar los detalles de las elecciones y el dispositivo de difusión de datos. Recinto ferial de IFEMA-Madrid, pabellón 14, puerta E. (Av. del Partenón, 5)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "36b711570d5b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La iniciativa 'Mikel Zabalza Gogoan' organiza un acto de recuerdo al joven detenido por la Guardia Civil en 1985 en San Sebastián y cuyo cuerpo apareció 20 días después en el río Bidasoa. Barrio de Altza"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "d6d6b1f0955e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Diócesis de Coria-Cáceres celebra una jornada de reflexión y sensibilización sobre la trata de personas bajo el lema 'Una sociedad sin trata: dignidad, justicia y esperanza' con participación del obispo de Coria-Cáceres. Chalet de Los Málagas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "20d6b020278a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Recogida de basura marina organizada simultáneamente en diferentes localidades de Gipuzkoa por la red Itsas Zaintza del Barco Museo Ecoactivo Mater, en colaboración con la Diputación Foral del territorio"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "b3beeea144bd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El colectivo Xega celebra una jornada con motivo de la reciente aprobación de la ley LGTBI en el Principado. Museo del Pueblo de Asturias"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "6e98ce633b89",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Las principales asociaciones de víctimas de la dana del 29 de octubre de 2024 y decenas de colectivos sociales de las zonas afectadas celebran una concentración en la plaza de la Virgen de València, frente al Palau de la Generalitat, para \"mantener viva\" la memoria de los 234 fallecidos en las riadas y de los tres trabajadores que perecieron en las labores de limpieza y reconstrucción. Plaza de la Virgen,"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-27T21:53:09+00:00",
-  "id": "a582efb10cf9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-28",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Ateneo de Badajoz organiza una ruta histórica por las esculturas y monumentos de la ciudad de Badajoz. Pardaleras"
  }
 ]
