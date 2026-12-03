@@ -1,6 +1,84 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-03T18:55:32+00:00",
+  "id": "5efff205c7b2",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Els secretaris segon, tercera i quarta de la Mesa, Juli Fernández, Rosa Maria Ibarra i Judit Alcalá, assisteixen a l'acte de lliurament de la Medalla d'Or de la Generalitat a Isidre Fainé"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T18:55:32+00:00",
+  "id": "70055a3bebda",
+  "fuente": "parlament",
+  "fecha": "2026-12-04",
+  "hora": "18:15",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita l'Ajuntament de Malla i el Museu municipal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T18:55:32+00:00",
+  "id": "29fa3a9fbe4c",
+  "fuente": "parlament",
+  "fecha": "2026-12-04",
+  "hora": "19:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, fa la conferència 'Les assemblees de Pau i Treva de Déu'"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-03T18:55:32+00:00",
+  "id": "8c58a08f2599",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Jaume Collboni és entrevistat al programa «Hoy por Hoy»",
+  "antes": {
+   "hora": "08:30",
+   "lugar": "(Cadena Ser)"
+  },
+  "despues": {
+   "hora": "09:00",
+   "lugar": "(Cadena Ser)"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T18:55:32+00:00",
+  "id": "3381ea3b5e05",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació de la programació del «Barcelona Festival de Nadal 2026»"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T18:55:32+00:00",
+  "id": "9f3f4a924ede",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Xavier Marcé participa en l’acte d’encesa de l’enllumenat de Nadal del barri de Torre Baró"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-03T18:55:32+00:00",
+  "id": "97f850838400",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Les secretàries tercera i quarta de la Mesa, Rosa Maria Ibarra i Judit Alcalá, assisteixen a l'acte de lliurament de la Medalla d'Or de la Generalitat a Isidre Fainé"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-03T15:21:35+00:00",
   "id": "944bfd7e96a3",
   "fuente": "moncloa",
@@ -4992,75 +5070,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "Votació de la candidata de Junts, Míriam Nogueras"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "70b31edbc5a0",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral del PSC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "2e6bf12afe0d",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral de Junts"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "bf6bbe2250a8",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral d'ERC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "693c20b38b8f",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral del PPC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "5c48110bd27d",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral de Vox"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "f33176ac49ab",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral de Comuns-Front Ampli"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "d0235ce65ab9",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral del PSOE"
  }
 ]
