@@ -1,5 +1,85 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "944bfd7e96a3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-03",
+  "hora": "13:30",
+  "persona": "Ana Redondo",
+  "titulo": "Asiste al minuto de silencio por las últimas víctimas de violencia de género, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "b6f4a67ddc26",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": null,
+  "persona": "",
+  "titulo": "Ponència: Projecte de llei de foment del mecenatge"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "30a84595157c",
+  "fuente": "parlament",
+  "fecha": "2026-12-03",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup de Junts amb el sindicat USTEC amb motiu del ple monogràfic sobre l'educació i el futur de la joventut"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "65831924d5b3",
+  "fuente": "parlament",
+  "fecha": "2026-12-04",
+  "hora": "12:30",
+  "persona": "Raquel Sans",
+  "titulo": "La vicepresidenta primera, Raquel Sans, i la secretària tercera de la Mesa, Rosa Maria Ibarra, assisteixen a l'acte institucional amb motiu de la reobertura del Museu Arqueològic de Tàrraco"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "4279eab85db7",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Laia Bonet presenta els nous paviments sostenibles del repte ‘La secció de carrer del segle XXI’"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "d2ef4e51f320",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Acte de col·locació de la primera pedra del nou equipament de l’Institut Escola Cal Maiol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "6361464bda63",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-04",
+  "hora": "12:30",
+  "persona": "Salvador Vidal Varela",
+  "titulo": "El senador por León, Salvador Vidal Varela, asiste al acto institucional de celebración del XLVIII aniversario de la Constitución Española organizado por la Delegación Territorial de la Junta de Castilla y León, la Subdelegación del Gobierno, la Diputación Provincial y el Ayuntamiento de León (Delegación Territorial de Castilla y León, Av. de los Peregrinos, s/n). León"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-03T15:21:35+00:00",
+  "id": "aa458cbfa47e",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Raquel Gil participa en la jornada de cloenda del Projectes Integrals amb Contractació (PICs)"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-03T11:22:11+00:00",
   "id": "415c256e31a6",
@@ -4982,85 +5062,5 @@
   "hora": "19:00",
   "persona": "",
   "titulo": "Seguiment de la nit electoral del PSOE"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "9cce90b2bab9",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral del PP"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "8434f9d9c422",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Seguiment de la nit electoral de Front Ampli"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "ed995fb76bbe",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Seguiment dels resultats electorals del 29-N a les circumscripcions de Girona, Lleida i Tarragona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "047102a96584",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "09:30",
-  "persona": "Alberto Nadal",
-  "titulo": "El vicesecretario de Economía y Desarrollo Sostenible, Alberto Nadal, acude a votar."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "5cb404c39a7e",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "09:45",
-  "persona": "Elías Bendodo",
-  "titulo": "El vicesecretario de Política Autonómica y Municipal y Análisis Electoral, Elías Bendodo, ejerce su derecho al voto."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "226b733dade9",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "10:00",
-  "persona": "Miguel Tellado",
-  "titulo": "El secretario general del PP, Miguel Tellado, acude a votar."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "40db2a4f489a",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "10:00",
-  "persona": "Juan Bravo",
-  "titulo": "El vicesecretario de Hacienda, Vivienda e Infraestructuras, Juan Bravo, acude a votar."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "750726f7e5b7",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "10:15",
-  "persona": "Jaime de los Santos",
-  "titulo": "El vicesecretario de Educación e Igualdad del PP, Jaime de los Santos, ejerce su derecho al voto."
  }
 ]
