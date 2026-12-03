@@ -1,5 +1,61 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-03T11:22:11+00:00",
+  "id": "415c256e31a6",
+  "fuente": "diba",
+  "fecha": "2026-12-02",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Encesa dels llums de Nadal de Can Serra, seu de la Diputació de Barcelona",
+  "antes": {
+   "hora": "19:00",
+   "lugar": "Exterior de Can Serra. Rambla de Catalunya, 126. Barcelona, Barcelona"
+  },
+  "despues": {
+   "hora": "19:00",
+   "lugar": "Exterior de Can Serra. Rambla de Catalunya, 126. Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-03T11:22:11+00:00",
+  "id": "2d81996c4b72",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "AG_desembre01_Parlem de",
+  "antes": {
+   "hora": "10:00",
+   "lugar": "Can Serra, vestíbul planta baixa, Barcelona"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Can Serra, vestíbul planta baixa, Barcelona"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T11:22:11+00:00",
+  "id": "8c58a08f2599",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "Jaume Collboni és entrevistat al programa «Hoy por Hoy»"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-03T11:22:11+00:00",
+  "id": "90511e388bb9",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Jaume Collboni i Carlos Cordón presenten novetats sobre el servei públic de bicicleta compartida"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-03T07:22:48+00:00",
   "id": "a40b84948bb0",
@@ -5006,45 +5062,5 @@
   "hora": "10:15",
   "persona": "Jaime de los Santos",
   "titulo": "El vicesecretario de Educación e Igualdad del PP, Jaime de los Santos, ejerce su derecho al voto."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "d217cf56bca8",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "10:30",
-  "persona": "Alberto Núñez Feijóo",
-  "titulo": "El presidente del Partido Popular y candidato a la Presidencia del Gobierno, Alberto Núñez Feijóo, ejerce su derecho al voto. A continuación, atiende a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "e7ac5fdf0ff3",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "10:30",
-  "persona": "Ester Muñoz",
-  "titulo": "La portavoz de campaña del PP y del Grupo Popular en el Congreso, Ester Muñoz, acude a votar."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "838bc0b10428",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "10:45",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, ejerce su derecho al voto."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "354de790f906",
-  "fuente": "pp",
-  "fecha": "2026-11-28",
-  "hora": "11:00",
-  "persona": "Cuca Gamarra",
-  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, acude a votar."
  }
 ]
