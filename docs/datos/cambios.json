@@ -1,6 +1,126 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "82ef493b43b4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "06:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en la reunión del comité de crisis del operativo de recepción, amarre y recuperación del buque naufragado Med EMRE, en la Torre de Salvamento Marítimo en el Puerto de Cartagena (Murcia)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "8d16b5bd63a2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Se reúne con operadores de los sectores gasista y petrolero, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "cbfafe4c885c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": null,
+  "persona": "José Manuel Albares",
+  "titulo": "Viaja a la República Francesa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "9371934726ff",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "10:30",
+  "persona": "José Manuel Albares",
+  "titulo": "Mantiene una reunión con representantes de la conferencia ministerial sobre la 'flota fantasma' rusa, en París."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "3944c69dce28",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": null,
+  "persona": "Margarita Robles",
+  "titulo": "Viaja a la República Francesa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "693dc868fa86",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "Margarita Robles",
+  "titulo": "Asiste a la ceremonia de bienvenida a los ministros de Asuntos Exteriores y Defensa que participan en la conferencia ministerial sobre la lucha contra la 'flota fantasma' rusa, que presiden conjuntamente Francia y Reino Unido, en el Centro de Conferencias del Ministerio para Europa y de Asuntos Exteriores, en París (Francia)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "e2552342be9d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "10:30",
+  "persona": "Margarita Robles",
+  "titulo": "Participa en la reunión de alto nivel de los jefes de delegación que participan en la conferencia ministerial sobre la lucha contra la 'flota fantasma' rusa, en la sala de plenos del Centro de Conferencias del Ministerio para Europa y de Asuntos Exteriores, en París (Francia)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "c593f334c8df",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "13:30",
+  "persona": "Arcadi España",
+  "titulo": "Clausura el foro 'España 360', organizado por Prensa Ibérica, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "5fa9c7c1edfc",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "12:00",
+  "persona": "Luis Planas",
+  "titulo": "Preside el acto de recepción de nuevos funcionarios de carrera del Cuerpo de Ingenieros Agrónomos del Estado, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "89b45bbd6a1b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "12:30",
+  "persona": "Ernest Urtasun",
+  "titulo": "Participa en el acto de reapertura del Museo Nacional Arqueológico de Tarragona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "bf475a3b1fd4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "Mónica García",
+  "titulo": "Inaugura el acto para la presentación de la aplicación ‘Atlas asistencial para la enfermedad traumática grave’, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T21:03:25+00:00",
+  "id": "beede0e4b067",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "12:00",
+  "persona": "Sira Rego",
+  "titulo": "Mantiene un encuentro con estudiantes de la Universidad de Salamanca en el marco de la Cátedra conjunta MINJUIN - USAL, en la sede del ministerio."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-03T18:55:32+00:00",
   "id": "5efff205c7b2",
   "fuente": "parlament",
@@ -4950,125 +5070,5 @@
   "hora": "04:00",
   "persona": "",
   "titulo": "L'ACN parla amb Mossos d'Esquadra sobre la sinistralitat amb fauna cinegètica a les carreteres tarragonines i ebrenques"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "3b262bc8b244",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "04:30",
-  "persona": "",
-  "titulo": "L'ACN parla amb un estudiant lleidatà que ha creat una app per millorar la seguretat ciutadana"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "280039f07b50",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Seguiment de la jornada electoral"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "39781b6dd48c",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Votació del candidat dels Comuns-Front Ampli Ernest Urtasun"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "f3a61fa0dfdc",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Votació del secretari general de Junts, Jordi Turull"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "f7b0ea51fcc8",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Votació d'Ignacio Garriga, president de Vox"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "8b96539b4a63",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Votació del president d'ERC, Oriol Junqueras"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "25c4e27bcd4c",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Votació de la cap de llista dels Comuns-Front Ampli, Ada Colau"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "c6eabc576f1c",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Votació del candidat d'ERC al 29-N, Gabriel Rufián"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "8f2afbe0e4c5",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Votació del president de la Generalitat i primer secretari del PSC, Salvador Illa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "627035de20c2",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Votació del candidat del PPC, Xavier García Albiol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "1ce2259a92d5",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Votació del candidat del PSC, Jordi Hereu"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "a0ca022c5ebe",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Votació de la candidata de Junts, Míriam Nogueras"
  }
 ]
