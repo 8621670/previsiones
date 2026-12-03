@@ -1,6 +1,306 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "e181434c87bd",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "06:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Asiste a la reunión del comité de crisis del operativo de recepción, amarre y recuperación del buque naufragado Med EMRE, en la Torre de Salvamento Marítimo en el Puerto de Cartagena (Murcia)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "f6d2a8ca6189",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El Parlamento Vasco debate y vota las cuatro enmiendas a la totalidad de la oposición al proyecto de ley de los presupuestos autonómicos de 2027. Parlamento Vasco"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "086296afdf20",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Reunión de la Ejecutiva Federal del PSOE para continuar con el proceso de aprobación de la gestora del partido. Ferraz, 70"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "92c50cc9f027",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "10:15",
+  "persona": "",
+  "titulo": "Felipe VI recibe en audiencias a la Asociación industrial para el impulso de datos y la inteligencia artificial en España, a la Asamblea del Consejo General de los Colegios Oficiales de Farmacéuticos de España y a los presidentes de los consejos generales y colegios profesionales asociados a Unión Profesional. Palacio de la Zarzuela"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "6debec449e3a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Acto con motivo del Día de la Constitución organizado por la Comunidad de Madrid. Real Casa de Correos. Puerta del Sol, 7"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "15e730a29c8d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Acto institucional con motivo del Día de la Constitución, con intervenciones del presidente regional, Emiliano García-Page, y del presidente de las Cortes de Castilla-La Mancha, Pablo Bellido. Cortes C-LM"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "4afbf87589a7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Las juntas electorales inician el escrutinio general de los votos, que incluye los del Censo de Residentes Ausentes (CERA)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "8326d53e0511",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": null,
+  "persona": "",
+  "titulo": "Primer día de la huelga de la huelga convocada por CSIF para la plantilla de los filtros de seguridad del aeropuerto Josep Tarradellas Barcelona-El Prat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "e8806b031b4d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El Instituto Nacional de Estadística (INE) publica la estadística de precios de la vivienda correspondiente al tercer trimestre de 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "dd282bdaf338",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El Instituto Nacional de Estadística (INE) publica las ejecuciones hipotecarias y desahucios en el tercer trimestre de 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "f2f388fd641b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Inauguración de la vigésima octava edición de la Feria del Automóvil de Valencia, que hasta el domingo reunirá en 50.000 m2 de Feria Valencia a 52 marcas oficiales y más de 4.000 vehículos a la venta. Feria Valencia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "e005f6f6628f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Las hermanas de Manuel José García Caparrós y el coordinador general de IU Andalucía, Toni Valero, participan en el homenaje al joven sindicalista muerto por disparos en la manifestación por la autonomía andaluza en 1977. Avda.Esquina Comandante Benítez con Alameda de Colón"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "35eca510dbdf",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El alcalde de Massanassa, Francisco Comes (09.30 h.), y el alcalde de Albal, José Miguel Ferris (11.30 h.), declaran como testigos ante la jueza que instruye la causa pena por la gestión de la dana de Valencia de 2024. Juzgados"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "ae7cccd70aad",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Segunda jornada del I Congreso Internacional de Bandas Juveniles Violentas, con la participación de representantes de la judicatura de menores y la Audiencia y Fiscalía Provincial de Madrid. UNED (C/ Obispo Trejo,2)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "08ca9d56730b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Ceremonia de entrega del mando de la Operación Atalanta contra la piratería en el océano Índico. Base Naval"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "4bdac398ad05",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "A las tres de la tarde comienza la operación especial de tráfico del puente de la Constitución y la Inmaculada, en el que prevé 7,5 millones de desplazamientos de largo recorrido por carretera"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "ab98373dc9d3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "06:00",
+  "persona": "",
+  "titulo": "Operación de llegada y amarre del buque Med Emre al puerto de Cartagena. Dársena de Escombreras"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "11472890506c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "El presidente de la Generalitat de Cataluña, Salvador Illa, asiste a la sexta reunión de la Mesa del Pacto Nacional de Salud Mental. Palau Generalitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "c0104a1acb09",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Teatro Circo Price visita con varios artistas del Circo Raluy Legacy el área de Pediatría del Hospital General Universitario Gregorio Marañón. Calle O'Donnell, 48"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "797b9cb37c5a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El viceconsejero de Universidades, Ciro Gutiérrez, y representantes de la Universidad de La Laguna inauguran la exposición 'María Sklodowsda-Curie. Una polaca en París'. Facultad Bellas Artes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "04302819f278",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "18:15",
+  "persona": "",
+  "titulo": "Lectura del manifiesto 'No estáis solas' del cuarto Congreso contra la islamofobia. CaixaForum València"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "0541d94b0ec4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "Santander da la bienvenida a la Navidad este viernes con el encendido de cuatro millones de luces led"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "5423da280310",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "Los jugadores de la Real Sociedad Álvaro Odriozola y Ainhoa Moraza son los encargados de pulsar el botón que activará la iluminación navideña en San Sebastián tras un espectáculo con un millar de drones sobre la bahía de La Concha"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "d420ae428e44",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Se inaugura el belén gigante de Alicante, que forma parte del Libro Guiness de los Records, con un espectáculo de luz y sonido. Plaza del Ayuntamiento"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "0831266ac7e8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "La súpercentenaria Esperanza Cortiñas, que con sus recién cumplidos 110 años es la persona de más edad de Galicia, enciende las luces de Navidad de Ourense. Alameda"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "0b5a400cb7c8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Diputación de Alicante y À Punt presenta la serie 'Buscant Jaume I', una serie documental sobre la conquista y construcción del Reino de Valencia. Palacio Provincial"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "69ab0487a09f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Se inaugura una exposición que reúne 180 piezas con el título 'Arte y poder en la colección de la Casa Alba'. Casa de la Misericordia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "d486aaf4fe6f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El Museo Arqueológico de Tarraco abre sus puertas tras el proceso de rehabilitación integral iniciado en 2018, en un acto con la presencia del presidente de la Generalitat, Salvador Illa, y el ministro de Cultura en funciones, Ernest Urtasun. Plaça del Rei, 5"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "9e5d5a2e25eb",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-04",
+  "hora": "12:15",
+  "persona": "",
+  "titulo": "El presidente de Aragón, Jorge Azcón, visita el Monasterio de Sijena y firma el acta de recepción de las pinturas profanas. Monasterio de Sijena"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-03T22:38:39+00:00",
+  "id": "82ef493b43b4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-04",
+  "hora": "06:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en la reunión del comité de crisis del operativo de recepción, amarre y recuperación del buque naufragado Med EMRE, en la Torre de Salvamento Marítimo en el Puerto de Cartagena (Murcia)."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-03T21:03:25+00:00",
   "id": "82ef493b43b4",
   "fuente": "moncloa",
@@ -4762,313 +5062,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "Ponència: Proposició de llei de modificació de la Llei 5/2008, del dret de les dones a erradicar la violència masclista"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "ed2c40312210",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Entrada en funcionament del segon aparcament als antics terrenys d'Adif"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "b4ad23186542",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L'IRTA presenta dos nous fotobioreactors per impulsar la recerca en microalgues i proteïnes alternatives"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "0a40a4891bf9",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Palau de la Música Catalana presenta l’exposició ‘Espai per a un acord’"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "65f421dfc64a",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Valoració de l'actualitat política del Sindicat de Llogateres"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "32f399fa1b29",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Roda de premsa de la CUP per a valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "71efa51e6b2e",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Roda de premsa del secretari general de Junts, Jordi Turull"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "36ae655127fa",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Roda de premsa d'ERC per a valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "e3ec54062506",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Roda de premsa del PSC després de la reunió de la seva executiva"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "7dbb8e7304d0",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "L'Ajuntament de Barcelona presenta la segona onada del baròmetre municipal del 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "e46c91462627",
-  "fuente": "acn",
-  "fecha": "2026-11-30",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Gran final del XVI Torneig de Dramatúrgia Catalana del Festival Temporada Alta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T19:43:00+00:00",
-  "id": "5fd8d6084af2",
-  "fuente": "moncloa",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "Yolanda Díaz",
-  "titulo": "Asiste al acto de entrega de los 'Premios Anastasio de Gracia 2026', organizado por la Fundación Manuel Fernández 'Lito', en la Sala de Cámara del Auditorio Nacional de Música, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "10867b03cab5",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "09:00",
-  "persona": "Miquel Sàmper",
-  "titulo": "El conseller Sàmper exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "afbd3fbad9f0",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "09:30",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "770b29092341",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "09:30",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "0401720b0e79",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "09:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "2eb6a78210ff",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "09:30",
-  "persona": "Albert Dalmau",
-  "titulo": "El conseller Dalmau exerceix el seu dret a vot a les eleccions generals ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "567c04eb2523",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "10:00",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "6e99d2374657",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "10:30",
-  "persona": "Sònia Hernández",
-  "titulo": "La consellera Hernández exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "a7a254dfb0e0",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "10:30",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "28cb25cbe3eb",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "11:00",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "b768193f905c",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "Núria Parlon",
-  "titulo": "La consellera Parlon exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "efd7c28a0452",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "11:30",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "22d3daa1471f",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "12:00",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pané exerceix el seu vot en les eleccions generals 2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "5c09abdedc5c",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "12:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "209f3ab4d438",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "13:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "715f873a4990",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "16:00",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat exerceix el seu dret a vot a les eleccions generals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T09:51:20+00:00",
-  "id": "c646533637ee",
-  "fuente": "generalitat",
-  "fecha": "2026-11-29",
-  "hora": "18:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a l'espectacle 'Tots ocells'."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-11-29T08:12:44+00:00",
-  "id": "50ec7dfc83a5",
-  "fuente": "psoe_general",
-  "fecha": "2026-11-29",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "(hora insular)",
-  "antes": {
-   "hora": "10:00",
-   "lugar": null
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": null
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "b73134d80858",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN fa ressò d'un estudi de l'Icatmar sobre la gamba vermella"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-29T05:54:17+00:00",
-  "id": "4d239b0deac3",
-  "fuente": "acn",
-  "fecha": "2026-11-29",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN parla amb Mossos d'Esquadra sobre la sinistralitat amb fauna cinegètica a les carreteres tarragonines i ebrenques"
  }
 ]
