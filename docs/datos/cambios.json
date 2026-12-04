@@ -1,6 +1,256 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "78455e62e77f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "08:30",
+  "persona": "Salvador Illa",
+  "titulo": "Taula del Pacte de Salut Mental."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "6c3d0af0bc65",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "10:50",
+  "persona": "Salvador Illa",
+  "titulo": "Dia Internacional de les Persones amb Discapacitat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "9b28cb061daf",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "12:30",
+  "persona": "Salvador Illa",
+  "titulo": "Reobertura Museu Arqueològic de Tàrraco."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "2034ed6c6b2c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió del Patronat de la Muntanya de Montserrat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "754664c829db",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "09:10",
+  "persona": "Alícia Romero",
+  "titulo": "La consellera Romero fa una visita institucional a Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "b9247d311a4d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "09:15",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández és entrevistada per la periodista Ariadna Oltra al programa 'Els matins' de TV3."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "0cb7f281ad02",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "09:30",
+  "persona": "Miquel Sàmper",
+  "titulo": "Els consellers Sàmper i Vila intervenen en la presentació del Pla de treball de la Comissió per a l'Impuls del Català en el Món del Treball."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "d9aaec02cd91",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch intervé al XVII Fòrum Euromed."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "c7e0b0063b87",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque obre la presentació del Balanç Energètic de Catalunya ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "830186511b9d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor inaugura la jornada commemorativa del 25N."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "bac77a97850b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "10:50",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó col·loca la primera pedra de l'Institut Escola Cal Maiol."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "6f5332027ce7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "11:30",
+  "persona": "Olga Pané Mena",
+  "titulo": "La consellera Pane clou el III Congrés Català de Gestió Clínica i Sanitària."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "d5e2f6255aeb",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "11:35",
+  "persona": "Núria Montserrat",
+  "titulo": "La consellera Montserrat presenta el projecte del futur edifici Montilivi Central de la UdG."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "19de280911d6",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch intervé en el lliurament del Premi Ernest Udina a la Trajectòria Europeista 2026."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "4820ec90c894",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó visita el Centre de Formació d'Adults Concepció Arenal."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "156e10449b96",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "12:30",
+  "persona": "Miquel Sàmper",
+  "titulo": "El conseller Sàmper fa una visita institucional a Lleida."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "f5366e83d0c8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler clou la jornada 25N: Dia Internacional per a l'Eliminació de la Violència contra les Dones."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "bd5c104633cc",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig visita Recuits I Formatges Nuri C.B."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "e292e605fa19",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "13:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque presenta el projecte de la variant de Sarral ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "814f326e31b7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "15:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque presideix l'acte d'adhesió de Senan a l'Acord nacional per a l'Agenda 2030."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "4f6cec07279d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "16:15",
+  "persona": "Albert Dalmau",
+  "titulo": "El conseller Dalmau presideix la reunió de la Comissió Bilateral Generalitat - Conselh Generau d'Aran."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "11dd680f3217",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque assisteix al lliurament del II Premi Feliu Matamala."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "7e3761f3af5e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El conseller Vila participa en el lliurament dels Premis SAGA."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "78d8a47e4b34",
+  "fuente": "generalitat",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la jornada de competició de les Cupra FIP Finals Tarragona de pàdel."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-04T08:32:05+00:00",
+  "id": "8c58a08f2599",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Jaume Collboni és entrevistat al programa «Hoy por Hoy»"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-04T05:59:48+00:00",
   "id": "690d77eccc07",
   "fuente": "acn",
@@ -4804,255 +5054,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "La sociedad anónima cotizada de inversión en el mercado inmobiliario (socimi) Open Union, valorada en 5,5 millones de euros, comienza a cotizar en BME Scaleup, índice dirigido a pequeñas y medianas empresas al igual que BME Growth Palacio de la Bolsa. Plaza de la Lealtad, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "8ff1e030f4da",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El euríbor cierra el mes de noviembre por encima del 3,3 %, volviendo a las alzas tras bajar ligeramente en octubre, y la hipoteca media costará al mes cerca de 90 euros más"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "a1f63ca9497b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "El secretario general de UGT, Pepe Álvarez, participa en el Encuentro Anual 2026 de la Fundación Manuel Fernández 'Lito'. Auditorio Nacional de Música"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "9f59ff971cdf",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "La vicepresidenta segunda y ministra de Trabajo y Economía Social, Yolanda Díaz, asiste al acto de entrega de los 'Premios Anastasio de Gracia 2026', organizado por la Fundación Manuel Fernández 'Lito', en la Sala de Cámara del Auditorio Nacional de Música, en Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "0d58f824af02",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Madrid.- El selectivo de la Bolsa española, IBEX 35, cerrará noviembre en positivo en torno a los 19.300 puntos, acumulando un avance de cerca del 2 % en un mes marcado por las resurgidas dudas en la inteligencia artificial (IA), la tensión geopolítica en Oriente Medio, la evolución de la inflación y los tipos de interés"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "6c87d4de2844",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "El presidente de Naturgy, Francisco Reynés, imparte la conferencia 'Una década de transformación energética'. CaixaForum Madrid, paseo del Prado, 36"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "fe6269977802",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "José Luis Calama, el juez de la Audiencia Nacional que investiga el caso Plus Ultra cita a declarar como investigadas a las hijas del expresidente del Gobierno José Luis Rodríguez Zapatero. Audiencia Nacional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "50e88d56b089",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El INE publica la Estadística de Migraciones y Cambios de Residencia (EMCR) del año 2025"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "47b402822cf9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Buque de Aprovisionamiento de Combate Patiño regresa a su base en Ferrol tras permanecer integrado en la SNMG-2, una de las agrupaciones navales permanentes de la OTAN. Muelle 10 de Navantia Ferrol; acreditaciones en la puerta principal del astillero de 10:00 a 10:15 horas Muelle 10 de Navantia Ferrol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "c14dfa1ba508",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Comienza la XVIII edición del Congreso Nacional de Medioambiente (Conama), que reúne a más de 7.000 profesionales y representantes de administraciones públicas, empresas, universidades y organizaciones sociales hasta el próximo 3 de diciembre en el Centro de Convenciones Norte de Ifema"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "e2079e8db940",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Dos bomberos forestales de Buñol (Valencia) declaran como testigos ante la jueza que instruye la causa penal por la gestión de la dana de Valencia de 2024. Juzgados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "267d1a7276c4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Encuentro Nacional de Sacerdotes convocado por la Conferencia Episcopal Española (CEE) bajo el título 'Presbíteros: servidores de la comunión', en el que interviene el arzobispo de Turín, el cardenal Roberto Repole, y el presidente de los obispos españoles, Luis Argüello, cierra la jornada. Fundación Pablo VI. Paseo Juan XXIII, 3"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "860b4436723b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Instituto Cervantes acoge la presentación del libro 'Demolingüística del español en Ucrania, Turquía, Armenia y Georgia', undécimo volumen de la colección \"El español en Europa\". Alcalá, 49"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "8e523506d534",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "CSIF Educación Madrid convoca una concentración ante la Consejería de Educación. Calle Alcalá, 32"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "156c5a8f97b4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Amnistía Internacional Euskadi celebra la Jornada Internacional contra la Pena de Muerte 'Ciudades por la Vida'. Palacio Yhon (Edificio La Bolsa)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "221af27c5328",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Acto de presentación del Calendario Solidario Talita 2027, de niños, niñas y jóvenes con discapacidad intelectual y famosos, Hotel H10 Art Gallery. Calle de Enric Granados, 62"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "06e06492fa30",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El cocinero Bittor Arginzoniz, chef y propietario del Asador Etxebarri, ofrece una ponencia en el Basque Culinary Center. Basque Culinary Center"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "d7940a73ca57",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Palau de la Música Catalana presenta una exposición del escultor Lluís Cera con 15 esculturas concebidas para dialogar con el edificio modernista Palau Música"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "6f1ddbc8fd00",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "Una comitiva encabezada por la alcaldesa de Granada, Marifrán Carazo, e integrada por todas las instituciones que forman parte del consorcio de Granada para la Capitalidad Cultural Europea 2031 se desplaza a Madrid para explicar el proyecto a los evaluadores internacionales. Ministerio de Cultura"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "c6c43866d1c6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "La Asociación de la Prensa de Madrid entrega al diestro Diego Urdiales el premio Oreja de Oro correspondiente a la Corrida de la Prensa 2026. Gran Vía Venue del Palacio de la Prensa (Gran Vía, 46)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "8d59fb9c935f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El presidente de la Junta de Andalucía, Juanma Moreno, inaugura el Teatro Metropolitano de Alhaurín de la Torre (Málaga) Avda. Presidente Adolfo Suarez"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "cc1966090708",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Acto conmemorativo del décimo aniversario de la Declaración de la Fallas como Patrimonio Cultural Inmaterial de la Humanidad por la Unesco con la cremà de una figura conmemorativa y un espectáculo piromusical de Hermanos Caballer. Plaza de la Crida (frente a las Torres de Serranos)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T11:58:06+00:00",
-  "id": "2b19f7578f06",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "11:50",
-  "persona": "",
-  "titulo": "L’alcalde participa al Fòrum Futur Municipal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T11:58:06+00:00",
-  "id": "54bc9af47d80",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "David Escudé participa a les jornades “Més esport, més BCNESTAR”"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T10:07:02+00:00",
-  "id": "8f22ab6a463d",
-  "fuente": "parlament",
-  "fecha": "2026-11-30",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "La Mesa del Parlament, encapçalada pel president, Josep Rull, fa una visita oficial al Consell General d'Andorra amb motiu de la segona reunió de la Comissió Interparlamentària per a Seguiment dels Assumptes i Afers Transfronterers Andorra-Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T10:07:02+00:00",
-  "id": "af6619ca8578",
-  "fuente": "ajbcn",
-  "fecha": "2026-11-30",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Laia Bonet presenta la segona onada del Baròmetre de Barcelona 2026"
  }
 ]
