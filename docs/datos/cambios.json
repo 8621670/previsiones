@@ -1,6 +1,306 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "690d77eccc07",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN publica un reportatge sobre previsions turístiques pel Pont de la Puríssima a les zones de costa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "bba6c7405cc7",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "04:30",
+  "persona": "",
+  "titulo": "L'ACN entrevista l'artista Xicu pel seu nou EP 'dius que tens fred i que tens son'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "6b8fd997e004",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L'ACN visita el jaciment arqueològic de la reoberta cova del Calvari"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "5e8954156da0",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "El president de la Generalitat encapçala la 6a reunió de la Taula del Pacte Nacional de Salut Mental"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "b0bd54940076",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "L'INE publica l'estadística de preus de l'habitatge"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "4d1c4ee32665",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Vaga dels vigilants de seguretat de l’aeroport del Prat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "977ec9313d05",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "L'ACN publica un reportatge sobre previsions turístiques pel Pont de la Puríssima a les zones de muntanya de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "1819326b0e82",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "L'INE publica l'estadística d'execucions hipotecàries"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "73630d9f2b56",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Presentació del Pla de treball de la Comissió per a l'Impuls del Català en el Món del Treball en el marc del Consell del Diàleg Social"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "e3b2249816c5",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La consellera Sílvia Paneque inaugura la jornada ‘Transició energètica en evolució: diagnosi oportunitats i reptes regulatoris’ de l’ICAEN"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "fe925924cd8e",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Manifestació del col·lectiu de les VTC"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "b39072fe7c4d",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "10:15",
+  "persona": "",
+  "titulo": "El conseller d'Agricultura, Òscar Ordeig, visita la confraria de Roses i valora la proposta de noves retallades dels dies de pesca"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "5682f28b80e7",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La Generalitat, l'Ajuntament i la multinacional Amazon presenten el projecte per restaurar el Rec del Molí"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "66a0fb3f2153",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "10:35",
+  "persona": "",
+  "titulo": "Acte de col·locació de la primera pedra del nou equipament de l'Institut Escola Cal Maiol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "70098fcf3a0a",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació del viver d'empreses que s'instal·larà a l'Aeroport de Lleida-Alguaire"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "5081632f5754",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació de la programació de Nadal a Barcelona 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "d427934f7643",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "L'Associació de Micropobles de Catalunya presenta el 'Manifest per uns serveis bàsics dignes als municipis rurals'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "5c5c467ba4c1",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "L'ACN visita l'inici de la temporada d'esquí a l'estació de Boí Taüll"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "6608cdc880db",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "11:35",
+  "persona": "",
+  "titulo": "La consellera de Recerca i Universitats, Núria Montserrat, presenta el projecte del futur edifici Montilivi Central de la UdG"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "112da4715b6e",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "12:15",
+  "persona": "",
+  "titulo": "El president de l'Aragó, Jorge Azcón, visita el monestir de Santa Maria de Sixena"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "2e03c913c0a4",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "El ministre de Cultura en funcions, Ernest Urtasun, i el president de la Generalitat, Salvador Illa, participen en l'acte de reobertura del Museu Arqueològic de Tàrraco"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "3bb4ed4a747a",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Visita de premsa al 32 MANGA Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "87455c40716b",
+  "fuente": "acn",
+  "fecha": "2026-12-04",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Reunió de la comissió bilateral entre la Generalitat i el Conselh Generau d'Aran"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "8e8fdfaa0972",
+  "fuente": "pp",
+  "fecha": "2026-12-03",
+  "hora": "09:20",
+  "persona": "Ester Muñoz",
+  "titulo": "La portavoz del GPP en el Congreso, Ester Muñoz, es entrevistada en el programa Espejo Público en Antena 3."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "1cf20ab31c13",
+  "fuente": "pp",
+  "fecha": "2026-12-03",
+  "hora": "09:30",
+  "persona": "Javier De Andrés",
+  "titulo": "El presidente del PP del P. Vasco, Javier De Andrés, defiende la enmienda a la totalidad a los presupuestos del Gobierno Vasco para 2027."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "7a542f30afba",
+  "fuente": "pp",
+  "fecha": "2026-12-03",
+  "hora": "11:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en el acto institucional con motivo del Día de la Constitución."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "fe6bb53b6168",
+  "fuente": "pp",
+  "fecha": "2026-12-03",
+  "hora": "12:00",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias y portavoz parlamentario, Álvaro Queipo, asiste al acto institucional del Día de la Constitución de la Junta General del Principado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "8e11d37b7b5c",
+  "fuente": "pp",
+  "fecha": "2026-12-03",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Núñez, junto al alcalde de Ciudad Real, Francisco Cañizares, atienden a los medios de comunicación."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "9c0de49cfc98",
+  "fuente": "pp",
+  "fecha": "2026-12-03",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Queipo preside la reunión de la Junta Directiva del PP de Asturias."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-04T05:59:48+00:00",
+  "id": "1d905aa29950",
+  "fuente": "pp",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Núñez, junto al alcalde de la ciudad, Miguel Ángel Ruiz, participan en el acto del encendido de la iluminación de Navidad."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-03T22:38:39+00:00",
   "id": "e181434c87bd",
   "fuente": "moncloa",
@@ -4754,313 +5054,5 @@
   "hora": "16:30",
   "persona": "",
   "titulo": "Laia Bonet presenta la segona onada del Baròmetre de Barcelona 2026"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-11-30T10:07:02+00:00",
-  "id": "2667f7a34917",
-  "fuente": "ajbcn",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Jordi Valls participa en l’acte central del 25N de l’Eixample",
-  "antes": {
-   "hora": "18:00",
-   "lugar": null
-  },
-  "despues": {
-   "hora": "18:00",
-   "lugar": null
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T10:07:02+00:00",
-  "id": "b5b060b766e4",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "Barcelona desplega el Tapís Memorial de la Sida des del balcó de l’Ajuntament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T10:07:02+00:00",
-  "id": "bcf2af81686f",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Marta Villanueva presideix l’acte institucional del Dia Internacional de les Persones amb Discapacitat"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-11-30T10:07:02+00:00",
-  "id": "0f97fbc225af",
-  "fuente": "parlament",
-  "fecha": "2026-11-30",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "La Mesa del Parlament, encapçalada pel president, Josep Rull, fa una visita oficial al Consell General d'Andorra amb motiu de la segona reunió de la Comissió Interparlamentària pel seguiment dels assumptes i afers transfronterers Andorra-Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "1ff66445f310",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "10:00",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat presideix la Junta i la Conferència General del Consell Interuniversitari de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "8d8668d915d0",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "10:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque participa a la jornada 'L'acceleració del model energètic a Catalunya'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "acca865aa6de",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "11:30",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez es reuneix amb la Federació Espanyola de Beisbol i Softbol."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "8e41dc2a3208",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "13:30",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix al lliurament dels Premis MARCA de futbol 2025-2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "8b4909bd6d68",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "15:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque assisteix a la cinquena reunió de la Taula d'Experts de l'Aigua."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "c6133a20cf8a",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez es reuneix amb la rectora de la Universitat de Vic - Universitat Central de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "f57eab0420ab",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler presideix el Ple de la Comissió de Codificació de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "5d8675fa2a41",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor fa una visita institucional a Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "7f990a05c015",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig presideix la reunió del Consell Català de la Innovació Agroalimentària."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "6d4eee8f0538",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque lliura les claus d'una promoció d'habitatges protegits de lloguer assequible a Vilafranca del Penedès."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "d46b8378f827",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig presideix el lliurament dels Premis Ruralapps."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "dbd82f3abce9",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "18:30",
-  "persona": "Miquel Sàmper",
-  "titulo": "El conseller Sàmper participa en l'acte 'La Nit del ConTech 2026'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "1617fd9d4c2c",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández encapçala l'acte central de l'Any Blai Bonet."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "dd6aa183e054",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pané assisteix als Premis a l'Excel·lència Professional 2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "881bbd9c30b8",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:30",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch assisteix a la recepció de Nadal del Comitè Espanyol de la LECE i el CCME."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "7773f13b2ebb",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "20:15",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno assisteix al sopar solidari i al lliurament del Premi Josep Gassó i Espina de Fundesplai."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-11-30T08:37:23+00:00",
-  "id": "f64166dadef7",
-  "fuente": "ajbcn",
-  "fecha": "2026-11-30",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Barcelona celebra el Dia Internacional de la Ciutat Educadora 2026 amb un debat sobre el pensament cític, els valors democràtics i la desinformació"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "0f97fbc225af",
-  "fuente": "parlament",
-  "fecha": "2026-11-30",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "La Mesa del Parlament, encapçalada pel president, Josep Rull, fa una visita oficial al Consell General d'Andorra amb motiu de la segona reunió de la Comissió Interparlamentària pel seguiment dels assumptes i afers transfronterers Andorra-Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "689e9413216b",
-  "fuente": "parlament",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix al concert de Joan Amèric"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "a63b87672024",
-  "fuente": "parlament",
-  "fecha": "2026-12-01",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Ponència: Proposició de llei de transport de persones en vehicles de fins a nou places"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "b14067046d98",
-  "fuente": "parlament",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió d'Educació i Formació Professional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "dd1e35674a73",
-  "fuente": "parlament",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Mesa del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "eaf23f9f0ef8",
-  "fuente": "parlament",
-  "fecha": "2026-12-01",
-  "hora": "14:50",
-  "persona": "",
-  "titulo": "Comissió d'Economia i Finances"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "405d9839679d",
-  "fuente": "parlament",
-  "fecha": "2026-12-01",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Ple del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "c08aa1c38502",
-  "fuente": "parlament",
-  "fecha": "2026-12-02",
-  "hora": "08:45",
-  "persona": "",
-  "titulo": "Comissió de Matèries Secretes i Reservades"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T06:06:19+00:00",
-  "id": "80c33cd4979a",
-  "fuente": "parlament",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Ponència: Proposició de llei de modificació de la Llei 5/2008, del dret de les dones a erradicar la violència masclista"
  }
 ]
