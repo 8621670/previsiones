@@ -1,6 +1,90 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-04T10:04:28+00:00",
+  "id": "eb492d92e1e3",
+  "fuente": "parlament",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, es reuneix amb Carles Puigdemont, cent trentè president de la Generalitat i diputat del Parlament"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-04T10:04:28+00:00",
+  "id": "eb1e06819f9d",
+  "fuente": "diba",
+  "fecha": "2027-03-09",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 1a edició",
+  "antes": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-04T10:04:28+00:00",
+  "id": "6a0d319242ca",
+  "fuente": "diba",
+  "fecha": "2027-03-16",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 2a edició",
+  "antes": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-04T10:04:28+00:00",
+  "id": "b36f6fbdeb43",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'",
+  "antes": {
+   "hora": "10:00",
+   "lugar": "Espai Ildefons Cerdà. Can Serra, seu central de la Diputació de Barcelona (Rambla de Catalunya, 126) de Barcelona, Barcelona"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Espai Ildefons Cerdà. Can Serra, seu central de la Diputació de Barcelona (Rambla de Catalunya, 126) de Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-04T10:04:28+00:00",
+  "id": "4279eab85db7",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Laia Bonet presenta els nous paviments sostenibles del repte ‘La secció de carrer del segle XXI’"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-04T10:04:28+00:00",
+  "id": "d2ef4e51f320",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-04",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Acte de col·locació de la primera pedra del nou equipament de l’Institut Escola Cal Maiol"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-04T08:32:05+00:00",
   "id": "78455e62e77f",
   "fuente": "generalitat",
@@ -4994,65 +5078,5 @@
   "hora": null,
   "persona": "",
   "titulo": "El Ministerio de Hacienda publica los datos de déficit público hasta el mes de septiembre y avanza los del Estado hasta octubre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "0cc9df74db7b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "09:45",
-  "persona": "",
-  "titulo": "La Región de Murcia acoge el I Foro Interregional Agroalimentario Murcia, Andalucía y Comunidad Valenciana, que reúne a Antonio Luque, presidente de DCOOP; Enrique de los Ríos, director general de UNICA Group; Ángel del Pino, director del Departamento de Producción y Desarrollo de ANECOOP; Fernando Gómez, director general de PROEXPORT; Luis Miguel Fernández, gerente de COEXPHAL; Cristina del Campo, directora general de AINIA Hotel Nelva"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "961d1d0f0965",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica la estadística sobre transporte ferroviario del tercer trimestre de 2026, que detalla el número de mercancías y pasajeros transportados, así como los accidentes registrados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "180e0b67f301",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "El presidente de la CEOE de Tenerife, Pedro Alfonso; el secretario general del Foro Iberoafricano de Canarias, Agustín Manrique de Lara; y el director general de Relaciones con África de la comunidad autónoma, Luis Padilla, ente otros, presentan un informe sobre la situación socioeconómica y las necesidades formativas de Senegal y Mauritania CEOE de Tenerife (rambla de Santa Cruz, 147)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "d0b25b079e8c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "La secretaria confederal de Internacional y Comunicación de CCOO, Cristina Fabiacén, el secretario general de CCOO de Castilla-La Mancha, Javier Ortega, y la exministra de Trabajo de Chile Jeannette Jara, atienden a los medios antes del inicio de la jornada 'Feminismo sindical, derechos de las mujeres y extrema derecha'. Sede de CCOO (Plaza del Horno de la Magdalena, 1. Junto a Café del Trópico)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "ad5d22a903bf",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Cirsa vota en una junta extraordinaria sobre su absorción por parte de la italiana Lottomatica. Hotel Eurostars Don Cándido"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T12:32:02+00:00",
-  "id": "b4200b5e7298",
-  "fuente": "infobae_efe",
-  "fecha": "2026-11-30",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La sociedad anónima cotizada de inversión en el mercado inmobiliario (socimi) Open Union, valorada en 5,5 millones de euros, comienza a cotizar en BME Scaleup, índice dirigido a pequeñas y medianas empresas al igual que BME Growth Palacio de la Bolsa. Plaza de la Lealtad, 1"
  }
 ]
