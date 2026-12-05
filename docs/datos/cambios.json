@@ -1,6 +1,36 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-05T19:45:30+00:00",
+  "id": "f7e3ddfa19d4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "Pedro Sánchez",
+  "titulo": "Asiste al acto conmemorativo del 48º aniversario de la Constitución Española, en el Congreso."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T19:45:30+00:00",
+  "id": "1efad07e70a2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-06",
+  "hora": null,
+  "persona": "José Manuel Albares",
+  "titulo": "Viaja al Estado de Catar​​."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T19:45:30+00:00",
+  "id": "fe1575f54869",
+  "fuente": "moncloa",
+  "fecha": "2026-12-06",
+  "hora": "09:30",
+  "persona": "José Manuel Albares",
+  "titulo": "Participa en la 24ª edición del Foro de Doha, bajo el lema 'Redefining global trust', en el Sheraton Grand Doha."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-05T09:50:51+00:00",
   "id": "af25e6911bce",
   "fuente": "diba",
@@ -5032,35 +5062,5 @@
   "hora": "09:00",
   "persona": "",
   "titulo": "El INE publica las cifras de alojamientos extrahoteleros de octubre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "68f54b81c8e6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "11:50",
-  "persona": "",
-  "titulo": "El alcalde de Barcelona, Jaume Collboni, participa en el Foro Futuro Municipal con una ponencia sobre vivienda. Avenida Diagonal, 671"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "65b7ad9bff08",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "El Banco de España confirma el dato del euríbor a 12 meses -el índice más utilizado como principal referencia para fijar el tipo de interés de los préstamos hipotecarios en España- en noviembre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "fbbe6fd163e5",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La jueza María Tardón toma declaración como imputado al ex delegado del Gobierno en Ceuta Miguel Ángel Pérez Triano, quien dimitió de su cargo el pasado 28 de septiembre, en la causa en la que se investiga la entrada masiva de inmigrantes procedentes de Marruecos los pasados 30 y 31 de julio. C/García Gutiérrez s/n"
  }
 ]
