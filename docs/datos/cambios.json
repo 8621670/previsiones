@@ -1,6 +1,156 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "55c2814c3417",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Acto de Izado solemne de la bandera nacional con motivo del Día de la Constitución. Carera de San Jerónimo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "4b90379ac9ca",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La diputada electa del PNV por Gipuzkoa y anterior portavoz del Grupo Vasco, Maribel Vaquero, hace declaraciones a los periodistas. Frontón Atano"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "7bdb862f23c1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Acto conmemorativo del 48 aniversario de la aprobación de la Constitución. Palacio de la Almudaina"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "afb99330ca94",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Acto institucional en el Congreso de los Diputados con motivo del Día de la Constitución Congreso. Salón de Pasos Perdidos"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "8d705f780033",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Un grupo de ciudadanos vascos constitucionalistas se reúne en la plaza Cervantes de San Sebastián para celebrar el Día de la Constitución con un reparto de ejemplares de la Carta Magna. Plaza Cervantes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "54698d321063",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La presidenta del PP de Bizkaia, Amaya Fernández, y la portavoz del PP en el Ayuntamiento de Bilbao, Esther Martínez, celebran el Día de la Constitución con un reparto de ejemplares de la Carta Magna entre los ciudadanos, en una iniciativa llevada a cabo por los jóvenes de Nuevas Generaciones del partido. Plaza Jado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "18e9845f8b5a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El candidato a diputado general de Bizkaia, Iker Casanova, hace declaraciones ante los medios de comunicación. Plaza Plateruena"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "d7c4ae54ecf8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El Parlament restituye en la puerta de entrada del edificio el escudo de Cataluña colocado en 1932 y que fue retirado durante el franquismo, en un acto en el que tomará la palabra el presidente de la cámara, Josep Ruill. Palau del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "60bb482cc110",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "Primera de las jornadas de paros parciales convocados entre los vigilantes de seguridad Metro Bilbao en demanda de mejoras salariales y en la dotación de protección ante el aumento de agresiones que viene sufriendo el colectivo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "c787e3605c1a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": null,
+  "persona": "",
+  "titulo": "Continúan los trabajos de inspección y estabilización del buque Med Emre, previos a la extracción de las 7.000 toneladas de combustible que alberga. Dársena de Escombreras"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "0dd9aaf193ae",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Manifestación de Ecologistas en Acción en defensa del agua como bien común imprescindible para los ecosistemas y la vida humana, que se enmarca en el X Congreso Confederal de la organización. Hay atención a medios. Parque Abelardo Sánchez"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "ecfa5dd37e01",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "XXXVI Homenaje Nacional a The Beatles en Sevilla. Long Rock. C/ José de la Cámara esquina Blanco White"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "c421ff5a86d1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El campeón del mundo de Moto3, Máximo Quiles, enciende el gran árbol de Navidad de la plaza circular, de 35 metros de altura. Plaza Circular"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "ef3fded390c1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "El grupo The Jacksons ofrece un concierto gratuito en Maspalomas con motivo del encendido navideño del Ayuntamiento de San Bartolomé de Tirajana. Auditorio del Parque del Sur y el Campo Número 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T21:44:28+00:00",
+  "id": "ac1a49365729",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-06",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Concierto de Niña Pastori, que presenta “Color Fania”, un proyecto inspirado en el universo de Fania Records y que reinterpreta algunos de los grandes clásicos del sello. Roig Arena"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-05T19:45:30+00:00",
   "id": "f7e3ddfa19d4",
   "fuente": "moncloa",
@@ -4912,155 +5062,5 @@
   "hora": "18:00",
   "persona": "Òscar Ordeig i Molist",
   "titulo": "El conseller Ordeig presideix el lliurament dels Premis Ruralapps."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "dbd82f3abce9",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "18:30",
-  "persona": "Miquel Sàmper",
-  "titulo": "El conseller Sàmper participa en l'acte 'La Nit del ConTech 2026'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "1617fd9d4c2c",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández encapçala l'acte central de l'Any Blai Bonet."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "dd6aa183e054",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pané assisteix als Premis a l'Excel·lència Professional 2026."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "881bbd9c30b8",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:30",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch assisteix a la recepció de Nadal del Comitè Espanyol de la LECE i el CCME."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "7773f13b2ebb",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "20:15",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno assisteix al sopar solidari i al lliurament del Premi Josep Gassó i Espina de Fundesplai."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "4560d790ffcc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "GOVERN CATALUÑA- El Govern de Salvador Illa celebra su reunión semanal y analiza las consecuencias de la mayoría lograda por PP y Vox en las elecciones generales y la dimisión de Pedro Sánchez como líder del PSOE. Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "cbc9e592bb18",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El presidente del Gobierno en funciones, Pedro Sánchez, preside la reunión del Consejo de Ministros en el Palacio de la Moncloa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "d86fb1921e4e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El lehendakari, Imanol Pradales, preside la reunión extraordinaria del Consejo de Gobierno en el Hospital Universitario de Basurto"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "11016f655d47",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El rey recibe en audiencia a una representación del Centro memorial de las Víctimas del Terrorismo. Palacio de la Zarzuela"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "6ea97a174295",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La Junta Directiva Nacional del Partido Popular analiza los resultados de las elecciones del 29N. Calle Génova 13"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "43f6c49bfbfc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": null,
-  "persona": "",
-  "titulo": "Los partidos de Frente Amplio se reúnen para reflexionar de manera conjunta sobre los resultados electorales de la coalición, heredera de Sumar e impulsada por IU, Movimiento Sumar, Más Madrid y los comunes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "b9119082c973",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El exdirector del Centro Nacional de Inteligencia (CNI) Félix Sanz Roldán participa en un coloquio sobre 'España ante un nuevo orden mundial. Mientras manejamos el desorden'. Centro Ibercaja (Plaza de la Diversidad, 2)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "58b785e1c8d2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "El expresidente de la Junta de Extremadura Juan Carlos Rodríguez Ibarra presenta su libro 'Sacando pecho'. Palacio provincial"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "10bfeb1c2f80",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": null,
-  "persona": "",
-  "titulo": "Las patronales del automóvil Anfac, Faconauto y Ganvam difunden datos de vehículos matriculados en noviembre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "9d387f594599",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica las cifras de alojamientos extrahoteleros de octubre"
  }
 ]
