@@ -1,6 +1,186 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "af25e6911bce",
+  "fuente": "diba",
+  "fecha": "2026-12-10",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Europa 2050: Quin món volem d'aquí a 25 anys?"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "d5fbf94fdecc",
+  "fuente": "diba",
+  "fecha": "2026-12-11",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Inauguració de l’exposició 'Univers Cerdà, més enllà de l’Eixample' a Centelles"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "156dcf61b36f",
+  "fuente": "diba",
+  "fecha": "2026-12-04",
+  "hora": null,
+  "persona": "",
+  "titulo": "Jornada Gestió d’Emergències Municipals i Protecció Civil: Espai d’experiències"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "f9e9bf3bffc4",
+  "fuente": "diba",
+  "fecha": "2027-03-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Arrencada del Gestor d'expedients a l'Ajuntament del Brull"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "8ccb40b7319e",
+  "fuente": "diba",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament de Folgueroles"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "5ef5ee35fb5c",
+  "fuente": "diba",
+  "fecha": "2027-03-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Arrencada del Gestor d'expedients a l'Ajuntament de Vilanova de Sau"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "662912161bd5",
+  "fuente": "diba",
+  "fecha": "2026-12-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Arrencada del Gestor d'expedients a l'Ajuntament de Folgueroles"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "f185e1433cff",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament del Brull"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "1f22d531e5b8",
+  "fuente": "diba",
+  "fecha": "2026-12-03",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament de Vilanova de Sau"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "9705ee556b14",
+  "fuente": "diba",
+  "fecha": "2026-12-03",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Convocatòria Comissió d'Ordenació del Sistema Educatiu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "de5f388ee867",
+  "fuente": "diba",
+  "fecha": "2026-12-02",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Reunió Zona Governança Educativa El Prat de Llobregat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "4dc4f14ac102",
+  "fuente": "diba",
+  "fecha": "2026-12-03",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Presentació guia mesures d'accessibilitat econòmica Aliança 360"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "165b9ef48b39",
+  "fuente": "diba",
+  "fecha": "2026-12-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Reunió Comissió Mixta"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "6a734a97be5d",
+  "fuente": "diba",
+  "fecha": "2027-03-04",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Curs: La seguretat alimentària municipal per a nous tècnics de Salut Pública. Nocions bàsiques"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "a8bda7393f37",
+  "fuente": "diba",
+  "fecha": "2027-02-03",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Curs: Planificació i gestió del control de plagues urbanes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "1a986575908d",
+  "fuente": "diba",
+  "fecha": "2026-12-17",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Segona sessió del Cicle 'La reacció democràtica'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "e6cc38b2dff3",
+  "fuente": "diba",
+  "fecha": "2026-12-10",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Resultats de la 18a edició del Cercle de Comparació Intermunicipal dels Serveis Locals d'Ocupació"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-05T09:50:51+00:00",
+  "id": "54b51b9e9393",
+  "fuente": "diba",
+  "fecha": "2026-12-02",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "Presentació de la segona fase del Pla Zonal als municipis de la província"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-05T05:57:45+00:00",
   "id": "34204669f0f6",
   "fuente": "generalitat",
@@ -4882,185 +5062,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "La jueza María Tardón toma declaración como imputado al ex delegado del Gobierno en Ceuta Miguel Ángel Pérez Triano, quien dimitió de su cargo el pasado 28 de septiembre, en la causa en la que se investiga la entrada masiva de inmigrantes procedentes de Marruecos los pasados 30 y 31 de julio. C/García Gutiérrez s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "899d7c08bcbd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Tribunal Supremo revisa la sentencia que absolvió al exfutbolista Dani Alves de la violación de una joven en Barcelona en diciembre de 2022. Plaza de las Salesas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "1838cf037cfc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Tribunal Constitucional estudia la admisión a trámite del recurso de Eugenio Pino, director adjunto de la Policía con el Gobierno de Mariano Rajoy, contra la sentencia que le condenó a un año de prisión por revelar secretos de Jordi Pujol Ferrusola, hijo mayor del expresident catalán, contenidos en un 'pendrive'. TC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "3014662e9199",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Juicio en la Audiencia Provincial de Toledo contra un hombre acusado de maltratar, amenazar y agredir sexualmente a su pareja durante nueve años en la localidad toledana de Orgaz"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "cd47d39f3583",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Provincial de Madrid juzga a un responsable de mantenimiento del Parque Warner por la supuesta adjudicación ilícita de contratos de obras y mantenimientos a empresas de familiares y allegados. C/ Santiago de Compostela, 96"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "c66622e759ed",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Inauguración en Gernika de la exposición ‘Hotel Monbar, 1985. 40 años de la mayor masacre de los GAL’ en la que participan el director del Instituto de la Memoria, la Convivencia y los Derechos Humanos Gogora, Alberto Alonso, y Ainara Esteran, en representación de las familias de las víctimas del atentado. Gernika-Lumo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "beb3690ed603",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Coloquio organizado por Uzturre Foroa con la participación de Mikel Paredes, hermano de 'Txiki', uno de los últimos fusilados del franquismo, y de las víctimas de ETA Alberto Muñagorri y Naiara Zamarreño. Topic"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "d5cdcc17e6d0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": null,
-  "persona": "",
-  "titulo": "El Ministerio para la Transición Ecológica y el Reto Demográfico actualiza como cada martes los datos correspondientes a la reserva hídrica en los embalses españoles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "bca85995dca8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "Barcelona despliega el Tapiz Memorial del Sida desde el balcón del Ayuntamiento. Plaza Sant Jaume"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "d9b3c5e967cb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El comité de huelga de los profesores de la educación pública no universitaria de Madrid convoca una manifestación y atienden a los medios al llegar a las 12 h. ante la Asamblea de Madrid. Desde la antigua Junta de Puente de Vallecas a la Asamblea de Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "dfe99cd87f0d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La ministra de Sanidad, Mónica García, interviene en el acto institucional con motivo del Día Mundial del Sida y que será inaugurado por el director general de Salud Pública, Pedro Gullón. Paseo del Prado, 18-20"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "84951511cc13",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "X Congreso de Violencia Doméstica y de Género del Poder Judicial. Asiste el ministro del Interior, Fernando Grande Marlaska. Senado"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "a9904d582752",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "USTEC, el sindicato mayoritario de los docentes en la escuela pública catalana, detalla su hoja de ruta en pleno conflicto educativo en Cataluña. C/ Valencia, 524"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "75c42c6325da",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Miembros de Cesida, la Coordinadora Estatal de VIH y sida, leerán en la explanada del Ministerio de Sanidad un manifiesto con motivo del Día Mundial del Sida que lleva por lema 'Comunidad, derechos y vida digna'. Paseo del Prado, 18–20"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "e76eef80b0b0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "La Fundación Profesor Manuel Broseta da a conocer el fallo del XXXV Premio de Convivencia en una rueda de prensa al término de la reunión del jurado, presidido en esta edición por el abogado y exdiputado Adolfo Suárez Illana. CEV (Plaza Conde de Carlet, 3)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "1ea67224f3bd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "El Grupo Social ONCE lanza la campaña de sensibilización 'La inclusión no es fácil...es mejor'. C/Fray Luis de León, 11"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "50a93577a656",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "El presidente de la Conferencia Episcopal Española, Luis Argüello, imparte la conferencia 'Concordia, diálogo y pluralidad en una sociedad polarizada'. Hotel Valencia Palace (P.Alameda, 32)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "d5ec65e962be",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:15",
-  "persona": "",
-  "titulo": "Presentación de la exposición 'La miniatura en las colecciones reales'. Galería de las Colecciones Reales"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-11-30T21:51:33+00:00",
-  "id": "01e2e02cc3dc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-01",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Patricia Guerrero, directora artística del Ballet Flamenco de Andalucía, presenta el espectáculo 'Tierra bendita' que se estrena el 10 de diciembre en Centro Danza Matadero Nave 16.1 Centro Danza Matadero, Pº de la Chopera, 14"
  }
 ]
