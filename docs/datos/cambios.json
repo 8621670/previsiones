@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-06T19:50:36+00:00",
+  "id": "232ef3c9cb2c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-07",
+  "hora": null,
+  "persona": "Margarita Robles",
+  "titulo": "Viaja a la República Italiana."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T19:50:36+00:00",
+  "id": "c0ebcbd25031",
+  "fuente": "moncloa",
+  "fecha": "2026-12-07",
+  "hora": "12:00",
+  "persona": "Margarita Robles",
+  "titulo": "Visita el cazaminas 'Turia', integrado en la Agrupación Permanente de Medidas Contra Minas de la OTAN número 2 (SNMCMG-2), en Nápoles."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-06T09:50:17+00:00",
   "id": "6790ad88c5df",
   "fuente": "generalitat",
@@ -5034,25 +5054,5 @@
   "hora": "11:30",
   "persona": "",
   "titulo": "Roda de premsa d'USTEC per informar del seu full de ruta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "a595494495d1",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Presentació de 'Ciutat Bohigas' al Pavelló Mies Van der Rohe"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "e5ebd391e17f",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Roda de premsa de la portaveu del Govern, Sílvia Paneque, posterior a la reunió del Consell Executiu"
  }
 ]
