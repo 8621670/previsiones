@@ -1,6 +1,76 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-06T09:50:17+00:00",
+  "id": "6790ad88c5df",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "12:00",
+  "persona": "Salvador Illa",
+  "titulo": "Acte institucional del Dia de la Constitució."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T09:50:17+00:00",
+  "id": "43a5697f9340",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "09:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig assisteix a l'Esmorzar de Pagès de la 80a Fira de la Puríssima de Sant Boi de Llobregat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T09:50:17+00:00",
+  "id": "446b566cad08",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "10:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández fa un viatge institucional a Nova York."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-06T09:50:17+00:00",
+  "id": "cbd2f1c13a23",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "10:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque presenta el projecte del nou parc solar a l'antic abocador de Puigpalter."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-06T09:50:17+00:00",
+  "id": "db991067bfe1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "11:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó visita el Manga Barcelona."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-06T09:50:17+00:00",
+  "id": "a2e7a696cba8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "11:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la inauguració del Pavelló Ciutat de Castelldefels."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-06T09:50:17+00:00",
+  "id": "ba3fc6c51866",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "12:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera GI-643 entre Parlavà i Serra de Daró."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-06T05:55:37+00:00",
   "id": "cbd2f1c13a23",
   "fuente": "generalitat",
@@ -4984,75 +5054,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "Roda de premsa de la portaveu del Govern, Sílvia Paneque, posterior a la reunió del Consell Executiu"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "3756814c224d",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Roda de premsa de ERC per a valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "c72ad6eeb853",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Presentació de dos estudis sobre la transformació econòmica de les Terres de l’Ebre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "fd820735c5fa",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Pimec Tarragona presenta les dades territorials de l’Anuari de la Pime Catalana 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "e4f7ceec41ba",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "12:20",
-  "persona": "",
-  "titulo": "Roda de premsa de Junts per a valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "c056ccfb87ec",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Inauguració del II Congrés Català del Treball"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "667b25fd4e0c",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "13:30",
-  "persona": "",
-  "titulo": "Presentació de la 80a Fira de la Puríssima"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "c72318d83fa1",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Ple monogràfic sobre Educació del Parlament de Catalunya"
  }
 ]
