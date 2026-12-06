@@ -1,6 +1,156 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "cbd2f1c13a23",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "10:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque presenta el projecte del nou parc solar a l'antic abocador de Puigpalter."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "db991067bfe1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "11:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó visita el Manga Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "a2e7a696cba8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "11:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la inauguració del Pavelló Ciutat de Castelldefels."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "ba3fc6c51866",
+  "fuente": "generalitat",
+  "fecha": "2026-12-05",
+  "hora": "12:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera GI-643 entre Parlavà i Serra de Daró."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "aa8cf1e206fd",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb l'alcalde de Xerta sobre com el municipi es recupera dels efectes dels aiguats de fa dos mesos"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "90e5aed641a0",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb experts sobre les conseqüències d'una eventual derogació de la llei d'habitatge"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "c6118d478492",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista el director de màrqueting de Nintendo Ibèrica, Manuel Curdi en el marc del Manga Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "f5800ee6680e",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Acte al Congrés amb motiu del Dia de la Constitució"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "ea5b325a8fb1",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El Parlament restitueix a la porta d’entrada del palau l’escut de Catalunya retirat durant el franquisme"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "c6925a0f9c0f",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Primera concentració de caganers humans de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "309d2ea5b335",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "L'ACN visita la festa del Tió de Mura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "f11c581dc4c3",
+  "fuente": "acn",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "9è Ranxo dels Vaguistes de Camarasa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "1e00f52bd6f8",
+  "fuente": "pp",
+  "fecha": "2026-12-05",
+  "hora": "10:30",
+  "persona": "Ester Muñoz",
+  "titulo": "La portavoz del Grupo Parlamentario Popular en el Congreso, Ester Muñoz, asiste al acto de Izado solemne de la Bandera Nacional con motivo del Día de la Constitución."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "6d0d713a5e1e",
+  "fuente": "pp",
+  "fecha": "2026-12-05",
+  "hora": "12:00",
+  "persona": "Alberto Núñez Feijóo",
+  "titulo": "El presidente del Partido Popular, Alberto Núñez Feijóo, asiste al acto conmemorativo del Día de la Constitución."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T05:55:37+00:00",
+  "id": "f9bf99570a61",
+  "fuente": "pp",
+  "fecha": "2026-12-05",
+  "hora": "12:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, asiste al acto con motivo del Día de la Constitución."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-05T21:44:28+00:00",
   "id": "55c2814c3417",
   "fuente": "infobae_efe",
@@ -4904,163 +5054,5 @@
   "hora": "15:00",
   "persona": "",
   "titulo": "Ple monogràfic sobre Educació del Parlament de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "3458dc4668e6",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Gala de la guia Michelin a Osca"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "415c256e31a6",
-  "fuente": "diba",
-  "fecha": "2026-12-02",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Encesa dels llums de Nadal de Can Serra, seu de la Diputació de Barcelona",
-  "antes": {
-   "hora": "19:00",
-   "lugar": "Exterior de Can Serra. Rambla de Catalunya, 126. Barcelona"
-  },
-  "despues": {
-   "hora": "19:00",
-   "lugar": "Exterior de Can Serra. Rambla de Catalunya, 126. Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "0de8cfd40012",
-  "fuente": "pp",
-  "fecha": "2026-11-30",
-  "hora": "12:00",
-  "persona": "Alberto Núñez Feijóo",
-  "titulo": "El presidente del Partido Popular, Alberto Núñez Feijóo, preside la reunión de la Junta Directiva Nacional."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "4e2bb58a8440",
-  "fuente": "pp",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "Juan Bravo",
-  "titulo": "El vicesecretario de Hacienda, Vivienda e Infraestructuras, Juan Bravo, asiste al evento “Perspectivas”, organizado por The Objective."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "1ff66445f310",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "10:00",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat presideix la Junta i la Conferència General del Consell Interuniversitari de Catalunya."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "8d8668d915d0",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "10:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque participa a la jornada 'L'acceleració del model energètic a Catalunya'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "acca865aa6de",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "11:30",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez es reuneix amb la Federació Espanyola de Beisbol i Softbol."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "8e41dc2a3208",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "13:30",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix al lliurament dels Premis MARCA de futbol 2025-2026."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "8b4909bd6d68",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "15:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque assisteix a la cinquena reunió de la Taula d'Experts de l'Aigua."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "5d8675fa2a41",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor fa una visita institucional a Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "7f990a05c015",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig presideix la reunió del Consell Català de la Innovació Agroalimentària."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "c6133a20cf8a",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez es reuneix amb la rectora de la Universitat de Vic - Universitat Central de Catalunya."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "f57eab0420ab",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler presideix el Ple de la Comissió de Codificació de Catalunya."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "6d4eee8f0538",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "16:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque lliura les claus d'una promoció d'habitatges protegits de lloguer assequible a Vilafranca del Penedès."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "d46b8378f827",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "18:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig presideix el lliurament dels Premis Ruralapps."
  }
 ]
