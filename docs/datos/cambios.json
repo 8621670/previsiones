@@ -1,6 +1,56 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-06T21:44:34+00:00",
+  "id": "401ee37765a2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-07",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "La Federación de Asociaciones Africanas en Canarias celebra un acto de homenaje de los inmigrantes que han perdido la vida en el mar, tras la muerte esta semana de más de 200 personas que se quedaron a la deriva en un cayuco que partió hacia las islas desde Senegal (apertura de puertas a las 17.30 horas). Edificio Sindical (avda. Primero de Mayo, 21)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T21:44:34+00:00",
+  "id": "3583d78dea6a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-07",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Los escobones con retamas y el fuego son las señas de identidad de la fiesta de 'Los escobazos', en Jarandilla de la Vera, declarada de interés turístico nacional. Calles y plazas de la ciudad"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T21:44:34+00:00",
+  "id": "7eda3e7c0ae4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-07",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Concierto de Marta Sánchez en el Festival Mar Abierto. Auditorio Alfredo Kraus"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T21:44:34+00:00",
+  "id": "e92c14bcc365",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-07",
+  "hora": "22:00",
+  "persona": "",
+  "titulo": "Concierto del cantante Raphael en su gira 'Raphaelísimo'. Gran Canaria Arena"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-06T21:44:34+00:00",
+  "id": "9815517e867b",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Jordi Valls obre el Congrés ChipNation 2026, el IV Congrés Nacional de la Indústria dels Semiconductors"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-06T19:50:36+00:00",
   "id": "232ef3c9cb2c",
   "fuente": "moncloa",
@@ -5004,55 +5054,5 @@
   "hora": "10:40",
   "persona": "",
   "titulo": "Roda de premsa de la CUP per a valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "696dae55893d",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "L'alcalde de Barcelona, Jaume Collboni, valora els resultats del 29-N"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "fb406dd728b1",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Festival Temporada Alta presenta l'obra 'Verborrea' del director Pablo Remón"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "7febf17b3878",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "11:20",
-  "persona": "",
-  "titulo": "Jornada: \"Pensem el futur dels Pirineus per actuar des d’avui\""
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "a0d88c52053c",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "11:20",
-  "persona": "",
-  "titulo": "Roda de premsa de Vox per a valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "116b0cebd65e",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Roda de premsa d'USTEC per informar del seu full de ruta"
  }
 ]
