@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-07T08:38:44+00:00",
+  "id": "c8344bae7e62",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-07T06:05:52+00:00",
   "id": "e455746a6466",
   "fuente": "generalitat",
@@ -5036,15 +5046,5 @@
   "hora": "12:30",
   "persona": "",
   "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb entitats memorialistes després del debat i la votació finals del Projecte de llei de memòria democràtica de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "3fe36c944d39",
-  "fuente": "parlament",
-  "fecha": "2026-12-02",
-  "hora": "12:10",
-  "persona": "",
-  "titulo": "Conferència de premsa del grup d'ERC amb la Plataforma d'Usuaris Avant Catalunya"
  }
 ]
