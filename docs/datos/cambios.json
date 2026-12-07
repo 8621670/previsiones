@@ -1,6 +1,346 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "e455746a6466",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "08:30",
+  "persona": "Salvador Illa",
+  "titulo": "(14.30 hora catalana) Trobada empresarial organitzada per la Cambra de Comerç de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "ed6d60303d42",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "10:30",
+  "persona": "Salvador Illa",
+  "titulo": "(16.30 hora catalana) Reunió amb Salesforce."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "3501f9c74bd4",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "16:30",
+  "persona": "Salvador Illa",
+  "titulo": "(22.30 hora catalana) Reunió amb el sotssecretari general d'Afers Humanitaris de les Nacions Unides."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "70731739a388",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "17:30",
+  "persona": "Salvador Illa",
+  "titulo": "(23.30 h, hora catalana) Reunió amb el secretari general adjunt de les Nacions Unides i administrador del PNUD."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "5791ec6720e2",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "18:00",
+  "persona": "Salvador Illa",
+  "titulo": "(00.00 hora catalana) Concert commemoratiu del 150è aniversari del naixement de Pau Casals."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "fc9615c87913",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "20:30",
+  "persona": "Salvador Illa",
+  "titulo": "(2.30 hora catalana) Trobada amb la comunitat catalana a Nova York."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "56b3c277b6ed",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "09:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque signa un protocol d'intencions amb l'Ajuntament de Salt per impulsar un pla de regeneració urbana."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "d736b107c24a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-06",
+  "hora": "12:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez inicia el viatge institucional a Hong Kong."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "a7b4773fabbc",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Mesa del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "ce78d5fd0176",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió d'Estudi sobre el Feixisme, el Racisme i els Discursos d'Odi"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "609831641c34",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió de Drets Socials i Inclusió"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "20d13faf9764",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió de Territori i Habitatge"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "2587ec0461ce",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Junta de Portaveus"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "a1c7adfa3405",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Ponència: Proposició de llei de protecció i promoció de la salut mental infantil i juvenil a Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "a61e8c11d667",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Ponència: Proposició de llei de modificació de la Llei 12/2015, de cooperatives"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "5e12653e08da",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió d'Interior i Seguretat Pública"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "de9edded87b8",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió de Cultura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "8a0c71601e66",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió de Transició Ecològica"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "15228f220eb0",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió de la Infància"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "8323250b4c17",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Acte de lliurament de la Medalla d'Honor del Parlament de Catalunya, en la categoria d'or, a Pere Portabella, Pilarín Bayés, l'Associació Catalana de Persones Ex-preses Polítiques del Franquisme, l'Associació Pro-Memòria als Immolats per la Llibertat a Catalunya i el Centre Excursionista de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "b2857baa0433",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Ponència: Proposta per a presentar a la Mesa del Congrés dels Diputats la Proposició de llei de modificació del Reial decret legislatiu 8/2015, pel qual s'aprova el text refós de la Llei general de la Seguretat Social"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "a69248b24fe3",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió de Justícia i Qualitat Democràtica"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "68a6cd304865",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió de Salut"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "6c7c116587e1",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió d'Unió Europea i Acció Exterior"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "af6f7722126b",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita les obres per renovar íntegrament la via del Funicular de Gelida"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "a6ac95fd2b24",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista Oriol Paulo, director de 'En nombre de otro'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "6f9a2cf2fa3b",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb els impulsors d'una Zona d'Especialització Industrial del Metall a la Vall del Ges"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "610190f5e3fd",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb l'Ajuntament de Riudecanyes sobre la climatització de l'escola amb recursos dels Fons Nuclears"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "b400cc745260",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "La consellera de Territori, Sílvia Paneque, signa un protocol d'intencions amb l'Ajuntament per impulsar un pla de regeneració urbana"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "1ff72474299a",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "El president de la Generalitat, Salvador Illa, participa en una trobada empresarial organitzada per la Cambra de Comerç de Barcelona (hora catalana) Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "161c28f26edf",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "El president de la Generalitat, Salvador Illa, es reuneix amb l'emrpsa Salesforce (hora catalana)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "79b7d133e7b9",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "El Gran Teatre del Liceu presenta la versió d’El trencanous del Ballet de Karlsruhe."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "425b5f8c397b",
+  "fuente": "acn",
+  "fecha": "2026-12-07",
+  "hora": "23:59",
+  "persona": "",
+  "titulo": "La seu de l'ONU acull el concert ‘Music in the Service of Peace: Pau Casals and the United Nations’ (hora catalana)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T06:05:52+00:00",
+  "id": "0315f909174a",
+  "fuente": "pp",
+  "fecha": "2026-12-06",
+  "hora": "20:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, asiste a la festividad de El Vítor, declarada de Interés Turístico Nacional."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-06T21:44:34+00:00",
   "id": "401ee37765a2",
   "fuente": "infobae_efe",
@@ -4706,353 +5046,5 @@
   "hora": "12:10",
   "persona": "",
   "titulo": "Conferència de premsa del grup d'ERC amb la Plataforma d'Usuaris Avant Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "eb759a9a9386",
-  "fuente": "parlament",
-  "fecha": "2026-12-02",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Minut de silenci en record de la darrera víctima de violència masclista"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "91f505d9b68e",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Jordi Valls participa en la inauguració del Tech Spirit Barcelona 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "fa0c861bc189",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Sessió extraordinària de la Comissió de Presidència, Seguretat i Règim Interior"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "46e6777d6fb3",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Jaume Collboni inaugura el nou vestíbul que connecta el metro de Glòries amb el Disseny Hub Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "9fc94f5ce653",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-02",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Museu Frederic Marès inaugura l’exposició ‘Subirachs sacre’, una de les cites destacades de l’Any Josep Maria Subirachs"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "ad0a5962786d",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-02",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Carmen Zapata participa en la presentació del llibre ‘Les mil i una rumbes’"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "4a7773bf70ac",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Laia Bonet participa en la presentació de ‘Ciutat Bohigas’"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T15:04:44+00:00",
-  "id": "2b19f7578f06",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "13:45",
-  "persona": "",
-  "titulo": "L’alcalde participa al Fòrum Futur Municipal"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-01T11:17:46+00:00",
-  "id": "d7aa8bc88502",
-  "fuente": "parlament",
-  "fecha": "2026-12-01",
-  "hora": "11:40",
-  "persona": "",
-  "titulo": "Conferència de premsa del grup de Junts per valorar l'actualitat política",
-  "antes": {
-   "hora": "12:20",
-   "lugar": "Sala de conferències de premsa, Emissió en directe"
-  },
-  "despues": {
-   "hora": "11:40",
-   "lugar": "Sala de conferències de premsa, Emissió en directe"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T11:17:46+00:00",
-  "id": "8eb091ca2d0a",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-02",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Presentació d’un nou equipament d’atenció a la infància a Ciutat Vella"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T11:17:46+00:00",
-  "id": "b5b060b766e4",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "Barcelona desplega el Tapís Memorial de la Sida des del balcó de l’Ajuntament"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T11:17:46+00:00",
-  "id": "c7a7181d14c1",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-01",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Atenció a mitjans de l’alcalde de Barcelona Jaume Collboni"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "79799d708864",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "09:30",
-  "persona": "Salvador Illa",
-  "titulo": "Reunió del Consell Executiu."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "c04ed80ca257",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "15:00",
-  "persona": "Salvador Illa",
-  "titulo": "Ple del Parlament."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "b0de9c7b6fdf",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "08:15",
-  "persona": "Olga Pané",
-  "titulo": "Els consellers Pané, Moreno i Menor assisteixen a la commemoració del Dia Mundial de la Sida."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "3b608c412cb7",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "12:30",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix a la presentació de les Cupra FIP Finals Tarragona de pàdel."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "9c1d5dd98da8",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "12:30",
-  "persona": "Miquel Sàmper",
-  "titulo": "El conseller Sàmper inaugura a Mataró el II Congrés Català del Treball."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "69f22a196976",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "13:45",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig presideix la 32a Trobada CEDAC i el lliurament de la Creu de Sant Miquel."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "23ede0b85c2f",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "14:15",
-  "persona": "Albert Dalmau",
-  "titulo": "El conseller Dalmau clou el Fòrum Futur Municipal de La Vanguardia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "23d6ab70a62f",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "18:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler presideix la Jornada de cloenda del Projecte 'EXILIS 1936 - 1946'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "632d77413279",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch assisteix al fòrum de La Vanguardia 'Andorra, un país davant del repte europeu'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "36e86df31b94",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Miquel Sàmper",
-  "titulo": "El conseller Sàmper participa en la festivitat de Sant Eloi, patró del sector del metall."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "1b142e749866",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "19:00",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero participa en la II Edició dels Premis ICF Empenta."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "efe4ada6f5b7",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "20:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a la presentació de l'estrena de la restauració de la pel·lícula 'Gaudí'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "6a81e3caf593",
-  "fuente": "generalitat",
-  "fecha": "2026-11-30",
-  "hora": "12:00",
-  "persona": "Habitatge i Transició Ecològica",
-  "titulo": "La consellera i portaveu Paneque informa dels acords del Govern."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "1c69a6978356",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN visita el primer dia de tancament de l'església de Sant Climent de Taüll per obres"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "1a1d1059976f",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "Acte institucional del Dia Mundial de la Sida"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "1f1bdd3acfe6",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació de l’exposició \"Deconstruir el Franquisme. Símbols de la dictadura a Tarragona\""
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "2343112c9d97",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L'alcaldessa de Santa Coloma de Gramenet, Mireia González, explica en roda de premsa nous avenços amb relació al desenvolupament del PERI Santa Coloma Vella II"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "3d820cb4d73d",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "10:20",
-  "persona": "",
-  "titulo": "Roda de premsa del PSC per a valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "f54017b39ca6",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Presentació del nou servei de bus urbà de Vic"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "444fd4b933e0",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Posicionament d’Òmnium Cultural davant dels resultats electorals del 29N"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "ec37abb56ae3",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Atenció a mitjans del candidat de BComú a les eleccions municipals, Gerard Pisarello"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T07:12:13+00:00",
-  "id": "0d821b6405b4",
-  "fuente": "acn",
-  "fecha": "2026-12-01",
-  "hora": "10:40",
-  "persona": "",
-  "titulo": "Roda de premsa de la CUP per a valorar l'actualitat política"
  }
 ]
