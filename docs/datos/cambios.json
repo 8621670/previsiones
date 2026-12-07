@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-07T14:26:18+00:00",
+  "id": "1fecce96801f",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió d'Afers Institucionals"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T14:26:18+00:00",
+  "id": "f3b26e218246",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Maria Eugènia Gay inaugura la jornada dels 15 anys de l’Estratègia  BCN Antirumors"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T14:26:18+00:00",
+  "id": "0a2b6e8fb5fe",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Sonia Fuertes visita el Servei Diürn Poble-Sec per a persones sense llar"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T14:26:18+00:00",
+  "id": "fd8da15a380f",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "David Escudé participa en la presentació del llibre ‘Vint-i-nou xemeneies i una torre del Poblenou’ d’Isi Cervantes"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-07T11:54:18+00:00",
   "id": "a702e84fcef5",
   "fuente": "parlament",
@@ -5006,45 +5046,5 @@
   "hora": "11:15",
   "persona": "",
   "titulo": "Inauguración de la tercera edición del festival de literatura y arte jondo FlamencoLee. C/Madre de Dios, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "46e83c5d879f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El actor José María Pou presenta ‘Gigante’ que se pondrá en escena del 2 al 8 de diciembre. Teatro Olympia (C/ San Vicente, 44)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "e7d60f67d352",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La reina asiste al homenaje al guionista Rafael Azcona en el Festival de Cine Ópera Prima. Cine Moncayo (Avd. del Barrio, 36)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "67c1b01a2d89",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El Centro Pompidou presenta la exposición 'A ras de suelo. La infancia en un siglo de fotografía', que incluye obras de Henri Cartier-Bresson, Sabine Weiss, Diane Arbus o Christian Boltanski. Pasaje del Dr. Carrillo Casaux"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "c457090fe5ea",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "La obra 'Los chicos del Coro, el Musical', se presenta unas horas antes de su estreno. Teatre Apolo"
  }
 ]
