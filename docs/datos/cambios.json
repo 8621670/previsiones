@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-07T10:11:27+00:00",
+  "id": "a2830df5e4c2",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Sara Belbeixa participa en la inauguració del projecte «Rexcatering» a Nou Barris"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-07T10:11:27+00:00",
+  "id": "c8344bae7e62",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-07T08:38:44+00:00",
   "id": "c8344bae7e62",
   "fuente": "ajbcn",
@@ -5020,26 +5040,6 @@
  {
   "tipo": "baja",
   "momento": "2026-12-01T21:03:31+00:00",
-  "id": "1fc83a4bef5f",
-  "fuente": "parlament",
-  "fecha": "2026-12-02",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb entitats memorialistes després del debat i la votació finals del Projecte de llei de memòria democràtica de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T18:54:16+00:00",
-  "id": "e7756fc272f4",
-  "fuente": "parlament",
-  "fecha": "2026-12-02",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Ple del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T18:54:16+00:00",
   "id": "1fc83a4bef5f",
   "fuente": "parlament",
   "fecha": "2026-12-02",
