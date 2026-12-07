@@ -1,6 +1,226 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "dacf71f333c8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "13:00",
+  "persona": "Margarita Robles",
+  "titulo": "Visita la Brigada Paracaidista Almogávares VI con motivo de los actos de celebración del día de su Patrona, en Paracuellos del Jarama (Madrid)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "8424f8d5a9b9",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": null,
+  "persona": "Mónica García",
+  "titulo": "Asiste al Consejo de Empleo, Política Social, Sanidad y Consumidores (EPSCO), en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "a04ffa19c6f1",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "08:30",
+  "persona": "Mónica García",
+  "titulo": "Participa en el desayuno de trabajo organizado por la delegación danesa sobre las implicaciones de la política estadounidense de Nación Más Favorecida, Most-Favoured-Nation (MFN), en el acceso a los medicamentos y en el debate sobre posibles respuestas coordinadas a nivel europeo, en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "b4a46de883bf",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "09:30",
+  "persona": "Mónica García",
+  "titulo": "Atiende a los medios de comunicación a su llegada al Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "4802f1020be4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "10:00",
+  "persona": "Mónica García",
+  "titulo": "Interviene en el debate sobre el reglamento para simplificar las normas aplicables a los productos sanitarios y a los productos sanitarios para el diagnóstico in vitro, en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "92eeeb4c72e4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "11:50",
+  "persona": "Mónica García",
+  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de la República Checa, Adam Vojtěch."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "a048bff93400",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "12:30",
+  "persona": "Mónica García",
+  "titulo": "Asiste a la reunión de ministros 'Impulsar la salud de las mujeres en Europa: de las lagunas de evidencia a mejores resultados en salud', en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "702d3e932afa",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "14:10",
+  "persona": "Mónica García",
+  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Italia, Orazio Schillaci."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "f80024278b2b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "14:15",
+  "persona": "Mónica García",
+  "titulo": "Interviene en el debate sobre el reglamento de la Ley Europea de Biotecnología (Biotech Act I), en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "ce84613b1b5c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "16:00",
+  "persona": "Mónica García",
+  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Grecia, Adonis Georgiadis."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "2542a8f64236",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "16:45",
+  "persona": "Mónica García",
+  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Chipre, Neophytos Charalambides."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "85b156e78427",
+  "fuente": "moncloa",
+  "fecha": "2026-12-08",
+  "hora": "17:00",
+  "persona": "Mónica García",
+  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Bélgica, Frank Vandenbroucke."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "0e9f35ddd47f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": null,
+  "persona": "",
+  "titulo": "El Sindicato de Maquinistas Semaf ha convocado paros parciales en Ouigo en protesta por lo que consideran incumplimientos del convenio"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "3c815d524a39",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "07:00",
+  "persona": "",
+  "titulo": "Los vigilantes de los controles de seguridad del aeropuerto de Barcelona-El Prat están convocados a una nueva jornada de huelga, coincidiendo con el regreso del puente de la Constitución"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "7119b83e3dac",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Cuarta y última jornada de la 61 Durangoko Azoka, la feria del libro y el disco vasco más importante de Euskadi"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "2ac6cbd61a4d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "ING organiza un webinar para presentar sus perspectivas de 2027. Contará con la participación del economista jefe, Marieke Blom, y el director global de inversiones, Bob Homan"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "cc2ea16478a6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "11:45",
+  "persona": "",
+  "titulo": "Conmemoración castrense de la Inmaculada, patrona de la Infantería. Acuartelamiento Jaime II"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "22cefd6d93c3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Parada militar con motivo de la celebración de la Inmaculada Concepción de María, patrona del Arma de Infantería, del Cuerpo Jurídico Militar, de los Capellanes Castrenses y de España. Acuartelamiento “Millán Astray”"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "b6314c2cf24f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "La ministra de Defensa en funciones, Margarita Robles, visita la Brigada Paracaidista Almogávares VI con motivo de los actos de celebración del día de su Patrona, en Paracuellos del Jarama (Madrid)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "e607521bf06d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": null,
+  "persona": "",
+  "titulo": "El Ministerio para la Transición Ecológica y el Reto Demográfico actualiza como cada martes los datos"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "f77be39c3b85",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Acto central del Año Gaudí en la Catedral de Mallorca con la propuesta 'Amb ulls de Gaudí' para dar a conocer y poner en valor la huella artística, arquitectónica y litúrgica del arquitecto en la Seu. Catedral,Portal de la Almoina"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T20:32:48+00:00",
+  "id": "5e2a24d606d2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-08",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Concierto del cantante puertorriqueño Jay Wheeler dentro de su gira mundial “La Voz Favorita”. Roig Arena"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-07T14:26:18+00:00",
   "id": "1fecce96801f",
   "fuente": "parlament",
@@ -4826,225 +5046,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "La Audiencia Provincial de Madrid reanuda con declaraciones de testigos el juicio a un responsable de mantenimiento del Parque Warner por la supuesta adjudicación ilícita de contratos de obras y mantenimientos a empresas de familiares y allegados. C/ Santiago de Compostela, 96"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "7b16fc34dbca",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Los aspirantes a dos plazas de magistrado de la Sala de lo Social del Tribunal Supremo comparecen ante la Comisión de Calificación del Consejo General del Poder Judicial. CGPJ"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "8dbe52af7aa9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Fundación Mapfre presenta el informe informe 'Sénior Auto', que analiza qué vehículos se adaptan mejor a las necesidades de los conductores sénior en España. Paseo de Recoletos, 23"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "418fda2ead9e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La Audiencia de Barcelona notifica la sentencia del juicio a cuatro agentes de la Policía Nacional acusados de dejar tuerto debido al impacto de una pelota de goma a Roger Español en las cargas del 1-O. Hacia las 13:15 las acusaciones y las entidades que acompañan a Roger Español, como Iridia, Òmnium Cultural, la ANC y Stop Bales de Goma, valoran la sentencia. Audiencia de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "9d00120e5f07",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La ministra de Defensa, Margarita Robles, participa en la presentación del libro 'Cuando el mundo mira hacia otro lado', de Sor Lucía Caram y el periodista Juan Carlos Cruz Chellew, en el Auditorio del Banco de Sabadell. C/Serrano, 71"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "e8b41feb7855",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El Congreso del Observatorio de Violencia de Género del Poder Judicial aborda en su segunda y última jornada la violencia digital en una mesa redonda. Senado"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "3a34ec76e8cd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Agencia Espacial Europea (ESA) da a conocer la cuarta publicación de datos reportados por la misión Gaia, que entre 2013 y 2025 estuvo cartografiando el universo para crear el mapa tridimensional más grande y preciso de la Vía Láctea. Centro Europeo de Astronomía Espacial (ESAC)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "02bd60c329b8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Lilly y la Asociación Nacional de Informadores de la Salud (ANIS) presentan los primeros resultados de la encuesta 'Mirada social sobre la enfermedad de Alzheimer en España 2026'. C/ Santa Isabel, 51"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "fc7799b51f20",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La Fundación Bertelsmann presenta la 'Radiografía de la Formación Dual Universitaria 2026'. C/ O'Donell, 10"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "292903ccd2e3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La directora general de la OECC, Elena Pita, participa con distintos expertos en el foro 'Las profesiones frente a la emergencia climática y sus consecuencias' en el CONAMA 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "db2f1ca2a643",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El comité de huelga de los profesores de la educación pública no universitaria de Madrid convoca una concentración ante la Consejería de Educación. C/ Alcalá, 31"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "85a02f6ed52d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "La Sociedad Española de Médicos de Atención Primaria (SEMERGEN) presenta el documento ‘Propuestas de consenso para el impulso de la investigación clínica en Atención Primaria’. C/ Jorge Juan, 66"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "df0a5f9358b3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Gala de entrega de los premios Meninas 2026, concedidos por la Delegación del Gobierno en Madrid. Calle Miguel Ángel, 25"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "aad8287725f0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Presentación del libro 'La luz de la bienvenida', que recoge los discursos de Felipe VI y León XIV en el Palacio Real durante la visita del papa a España. Asiste el ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones, Félix Bolaños. Galería de las Colecciones Reales"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "fbd98c6de094",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Entrega de los Premios de Periodismo Francisco de Cossío en su 40 edición. Centro Cultural Miguel Delibes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "b4cbe2e32b70",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Celebración de la V Gala de los Premios Ídolo a la creación digital. A las 18:00 horas inicio de la alfombra roja. Auditori Fòrum del CCIB"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "181322c72ccc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "07:00",
-  "persona": "",
-  "titulo": "Regreso de las pinturas profanas al Monasterio de Sijena"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "83513c4c1254",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El ayuntamiento de Cartagena (Murcia) presenta un nuevo hallazgo realizado durante las excavaciones del anfiteatro romano. Anfiteatro"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "907d840cb58c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentación de la exposición 'F.G.L.: Flamenco García Lorca'. Centro Federico García Lorca"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "03903b195a34",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El escritor Arturo Pérez-Reverte anuncia la lista de galardonados de la tercera edición de los Premios Zenda. Café Varela. C/ Preciados, 37"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "bffb6266e375",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El Museo Arqueológico Nacional (MAN) inaugura la exposición ‘El Antiguo Egipto en el Museo Arqueológico Nacional: 25 años del proyecto Djehuty en Luxor’. C/ Serrano, 13"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "25c56cec2256",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Ayuntamiento de El Burgo de Ebro presenta los avances de la nueva campaña arqueológica en La Cabañeta, uno de los yacimientos de época romana republicana más relevantes de la península ibérica. Diputación"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "11afea128640",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:15",
-  "persona": "",
-  "titulo": "Inauguración de la tercera edición del festival de literatura y arte jondo FlamencoLee. C/Madre de Dios, 1"
  }
 ]
