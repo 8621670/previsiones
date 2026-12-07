@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-07T11:54:18+00:00",
+  "id": "a702e84fcef5",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "12:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència l'activista Roger Español"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-07T11:54:18+00:00",
+  "id": "6c6061715f9d",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió d'Empresa i Treball"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-07T10:11:27+00:00",
   "id": "a2830df5e4c2",
   "fuente": "ajbcn",
@@ -5026,25 +5046,5 @@
   "hora": "16:30",
   "persona": "",
   "titulo": "La obra 'Los chicos del Coro, el Musical', se presenta unas horas antes de su estreno. Teatre Apolo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "c5ce41a45072",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Los escritores Aurora Luque -Premio Nacional de Poesía-, Juan Gómez Bárcena y Brenda Navarro presentan 'Palimpsestos, historias que contar', una ficción literaria colectiva creada a partir de la reutilización de obras libres de derechos de la Biblioteca Nacional de España Digital. Biblioteca Nacional"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "1fc83a4bef5f",
-  "fuente": "parlament",
-  "fecha": "2026-12-02",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb entitats memorialistes després del debat i la votació finals del Projecte de llei de memòria democràtica de Catalunya"
  }
 ]
