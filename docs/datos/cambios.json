@@ -1,5 +1,79 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-08T10:05:10+00:00",
+  "id": "d5fbf94fdecc",
+  "fuente": "diba",
+  "fecha": "2026-12-11",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Inauguració de l’exposició 'Univers Cerdà, més enllà de l’Eixample' a Centelles",
+  "antes": {
+   "hora": "17:00",
+   "lugar": "Biblioteca Palau dels Comtes de Centelles"
+  },
+  "despues": {
+   "hora": "17:00",
+   "lugar": "Biblioteca Palau dels Comtes de Centelles"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-08T10:05:10+00:00",
+  "id": "6a0d319242ca",
+  "fuente": "diba",
+  "fecha": "2027-03-16",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 2a edició",
+  "antes": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T10:05:10+00:00",
+  "id": "e0690e051fa1",
+  "fuente": "diba",
+  "fecha": "2027-03-09",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat)"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-08T10:05:10+00:00",
+  "id": "de91fa87b118",
+  "fuente": "diba",
+  "fecha": "2027-03-02",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "De la reflexió a l'acció: Laboratori col·laboratiu per al disseny de projectes culturals des de la perspectiva de l'equitat i els drets culturals",
+  "antes": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-08T10:05:10+00:00",
+  "id": "eb1e06819f9d",
+  "fuente": "diba",
+  "fecha": "2027-03-09",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 1a edició"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-08T05:58:57+00:00",
   "id": "c6cad679b504",
@@ -4996,55 +5070,5 @@
   "hora": "19:00",
   "persona": "Margarita Robles",
   "titulo": "Participa en la presentación del libro 'Cuando el mundo mira hacia otro lado', de Sor Lucía Caram y el periodista Juan Carlos Cruz Chellew, en el Auditorio del Banco de Sabadell, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "261dc4d79ab7",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": "20:00",
-  "persona": "Arcadi España",
-  "titulo": "Asiste al acto solidario que organiza el Grupo Vectalia, en Alicante."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "53f4f8968743",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": null,
-  "persona": "Luis Planas",
-  "titulo": "Viaja a la República Italiana."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "ed8527b38cbe",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "Luis Planas",
-  "titulo": "Interviene en el 182º período de sesiones del Consejo de la FAO, en el que se presenta 'El estado mundial de la agricultura y la alimentación (SOFA 2026)', en Roma."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "701755846cc2",
-  "fuente": "parlament",
-  "fecha": "2026-12-02",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, els Comuns i la CUP-DT amb entitats de memòria democràtica després del debat i la votació finals del Projecte de llei de memòria democràtica de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "06fd0ead3643",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Jornada sobre el futuro de la UE en la que participan el expresidente del Gobierno Felipe González y los exdirigentes socialistas Joaquín Almunia y Eduardo Madina. Calle Fortuny, 53"
  }
 ]
