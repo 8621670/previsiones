@@ -1,6 +1,186 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "c6cad679b504",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "08:30",
+  "persona": "Salvador Illa",
+  "titulo": "(14.30 hora catalana) Visita a Europastry."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "2e02410b92d7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "13:15",
+  "persona": "Salvador Illa",
+  "titulo": "(19.15 hora catalana) Trobada amb Ferran Adrià."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "b21b65c7077a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "15:30",
+  "persona": "Salvador Illa",
+  "titulo": "(21.30 hora catalana) Reunió amb Joseph Stiglitz."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "b197383f0bb7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "18:45",
+  "persona": "Salvador Illa",
+  "titulo": "(00.45h hora catalana) Catalonia, the Best Gastronomy in the World."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "7527269baf3a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "09:45",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández continua el viatge institucional a Nova York."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "8e56178aa432",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "10:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez continua el viatge institucional a Hong Kong."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "16d777dde26f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "11:00",
+  "persona": "Jaume Duch",
+  "titulo": "(17:05 hora catalana) El conseller Duch es reuneix amb la secretària general adjunta i directora Executiva Adjunta d'Aliances d'UNICEF a Nova York."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "34eef7dcfd44",
+  "fuente": "generalitat",
+  "fecha": "2026-12-07",
+  "hora": "18:30",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a l'acte central de commemoració de l'Any Gaudí."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "1c0b1f484ad9",
+  "fuente": "acn",
+  "fecha": "2026-12-08",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb la URV sobre l'increment d'ús de dispositius electrònics i IA en exàmens i treballs acadèmics"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "95baeb0ffc36",
+  "fuente": "acn",
+  "fecha": "2026-12-08",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN fa balanç de l'ocupació turística del Pont de la Puríssima amb veus del sector de diferents territoris"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "971e5c1433e4",
+  "fuente": "acn",
+  "fecha": "2026-12-08",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista l'escriptora Ofèlia Carbonell amb motiu de la publicació del seu nou assaig 'L'era dels possibes'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "104ad2a2925d",
+  "fuente": "acn",
+  "fecha": "2026-12-08",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Cobertura de la vaga als filtres de seguretat de l'aeroport del Prat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "348e6c863472",
+  "fuente": "acn",
+  "fecha": "2026-12-08",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "L'ACN fa balanç del Saló del Manga"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "84d5fc96785f",
+  "fuente": "acn",
+  "fecha": "2026-12-08",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "El president de la Generalitat, Salvador Illa, visita la planta d’Europastry a Nova York (hora catalana)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "03f016d05017",
+  "fuente": "acn",
+  "fecha": "2026-12-08",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Minut de silenci pel feminicidi d'una dona al barri del Gornal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "0cddda038d8b",
+  "fuente": "pp",
+  "fecha": "2026-12-07",
+  "hora": "10:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en las actividades con motivo de la festividad de la Inmaculada Concepción."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "6f1b6757dd88",
+  "fuente": "pp",
+  "fecha": "2026-12-07",
+  "hora": "12:00",
+  "persona": "Jaime de los Santos",
+  "titulo": "El vicesecretario de Educación e Igualdad, Jaime de los Santos, asiste a la Misa del día de la Inmaculada en la Parroquia de Santiago Apóstol. Posteriormente, mantiene un encuentro con afiliados y simpatizantes del PP de Villa del Prado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T05:58:57+00:00",
+  "id": "6165b2d04e95",
+  "fuente": "pp",
+  "fecha": "2026-12-07",
+  "hora": "13:30",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, y la secretaria general, Beatriz Llaneza, participan en un encuentro con afiliados en la localidad de La Felguera."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-07T20:32:48+00:00",
   "id": "dacf71f333c8",
   "fuente": "moncloa",
@@ -4866,185 +5046,5 @@
   "hora": "09:30",
   "persona": "",
   "titulo": "Jornada sobre el futuro de la UE en la que participan el expresidente del Gobierno Felipe González y los exdirigentes socialistas Joaquín Almunia y Eduardo Madina. Calle Fortuny, 53"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "033592654bc8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El presidente de Castilla-La Mancha, Emiliano García Page, presenta su libro 'Luces de emergencia'. Casa del Libro, Gran Vía, 29"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "01f328795353",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Acto de entrega de la Medalla del Parlamento de Navarra al Comité de Representantes de Personas con Discapacidad de Navarra (CERMIN), en el marco de la celebración del Día de Navarra. Parlamento de Navarra"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "d7c0805e28c4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "El ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones, Félix Bolaños, participa en el 'V Encuentro con Jóvenes: la Constitución Española de 1978', en el Complejo de la Moncloa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "6cb17e6aa8ac",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Reunión de la Comisión Ejecutiva Autonómica del PSOE de Castilla y León y posterior rueda de prensa del secretario autonómico, Carlos Martínez. Sede del PSOE"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "d42fb143acdd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica las cifras de entradas de turistas extranjeros y gasto asociado de octubre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "05f10591e60e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Los Ministerios de Trabajo e Inclusión publican los datos de paro registrado y afiliación a la Seguridad Social relativos al mes de noviembre. (Rueda de prensa de los secretarios de Estado de Trabajo, Joaquín Pérez Rey, y Seguridad Social y Pensiones, Borja Suárez, a las 10:00h.)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "62f236ced64d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El congreso Tech Spirit Barcelona reúne en su séptima edición a voces del ecosistema tecnológico de empresas como Nvidia, ElevenLabs y Qilimanjaro Quantum Tech. Llotja de Mar"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "b21751356aeb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Asepeyo y Fundación CNAE presentan los datos del 'SINISObservatorio de la siniestralidad laboral'. Avenida Juan Pablo II, 54"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "ebb00d8ccc26",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Prosigue en la Audiencia Nacional el juicio contra la antigua cúpula de Duro Felguera y expolíticos de Venezuela por una trama de corrupción en ese país.C/ García Gutiérrez s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "1bf90c1aaff8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Consejo General de Economistas de España (CGE), a través de su Registro de Economistas Forenses (REFOR-CGE), presenta la décima edición del Atlas Concursal 2026, que analiza la evolución de las insolvencias y la actividad concursal en España, tanto a nivel nacional como autonómico, y en el contexto internacional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "6b0a75abd3f6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Asociación de Promotores Inmobiliarios de Madrid (Asprima) presenta el informe 'Ley 2/2026: aplicación municipal e impacto en la oferta de vivienda protegida'. C/ Diego de León, 50"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "397db84a703d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El presidente de la asociación de defensa del efectivo, Denaria, Javier Rupérez, y el presidente de GAD3, Narciso Michavila, presentan el VI Barómetro sobre la necesidad de permanencia del dinero en efectivo. C/ Almagro, 46"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "78f4abd4b7ae",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Acto de clausura del 50 aniversario de la planta siderúrgica de Sagunto de ArcelorMittal. Puerto de Sagunto"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "4760d79319aa",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La alcaldesa de Benetússer, Eva Sanz (09:30 h.), y el alcalde de Alfafar, Juan Ramón Adsuara (11:30 h.), declaran como testigos ante la jueza que instruye la causa pena por la gestión de la dana de 2024. Juzgados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "51011f986a52",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia de Barcelona juzga al encargado de la coral de una iglesia de la capital catalana acusado de agredir sexualmente a una menor. Audiencia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "ac7a8fea6eb1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Provincial de Madrid juzga a un acusado de intentar matar a un hombre al atropellarle con su coche durante una pelea por una discusión de tráfico en 2024 en Alcobendas. C/ Santiago de Compostela, 96"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "fc83951b5a0e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Provincial de Madrid comienza el juicio a una cuidadora acusada de estafar a una anciana de 91 años con deterioro cognitivo grave a la que atendía tras intentar casarse con ella, hacerse nombrar heredera universal y controlar sus cuentas bancarias. C/ Santiago de Compostela, 96"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "1998193fcf42",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Provincial de Madrid reanuda con declaraciones de testigos el juicio a un responsable de mantenimiento del Parque Warner por la supuesta adjudicación ilícita de contratos de obras y mantenimientos a empresas de familiares y allegados. C/ Santiago de Compostela, 96"
  }
 ]
