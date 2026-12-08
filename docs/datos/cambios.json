@@ -1,5 +1,155 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "8c0828eb2971",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "09:30",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "8849db33af67",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": null,
+  "persona": "Margarita Robles",
+  "titulo": "Viaja a la República Francesa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "0397d49f972b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "Margarita Robles",
+  "titulo": "Asiste a la 21ª reunión ministerial de la Iniciativa 5+5 Defensa, bajo presidencia francesa, en París."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "fba712c015f9",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "10:30",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Asiste a los premios de la Fundación Víctimas del Terrorismo, que preside S.M. el Rey en el Auditorio de la Mutua Madrileña, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "5f4117c39ca2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "18:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Realiza una visita institucional al Ayuntamiento de Zamora."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "6b9416b3baeb",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "19:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Visita la Feria de Artesanía, en Zamora."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "33d24638d331",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "21:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Participa en la cena de bienvenida de los Premios Nacionales de Artesanía, en el Casino de Zamora."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "b53e6a27a3d9",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "12:30",
+  "persona": "Luis Planas",
+  "titulo": "Asiste al acto de inauguración y a la entrega de premios de la Gala EVOOLEUM, en el Espacio Rastro Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "998fd775ee81",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "18:00",
+  "persona": "Luis Planas",
+  "titulo": "Preside, por videoconferencia, los Consejos Consultivos de Política Agrícola y Política Pesquera para Asuntos Comunitarios."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "dca5c92a1b8a",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "08:30",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Preside la reunión del Comité Especializado de Situación sobre Ceuta, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "94956ee94058",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "12:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Preside la sesión constitutiva del Consejo Rector del Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA), en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "5d7d587e9f03",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "12:30",
+  "persona": "Mónica García",
+  "titulo": "Participa en la rueda de prensa de presentación de la Encuesta Sobre Alcohol y otras Drogas en España (EDADES) en la Delegación del Gobierno para el Plan Nacional sobre Drogas, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "f2969008acb1",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "Mónica García",
+  "titulo": "Es entrevistada en Radio 5, de RNE."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "b0686ccd8e48",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": null,
+  "persona": "Sira Rego",
+  "titulo": "Viaja a la República Francesa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-08T20:03:47+00:00",
+  "id": "a08ac6f7f67c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-09",
+  "hora": "20:00",
+  "persona": "Sira Rego",
+  "titulo": "Interviene en la mesa redonda 'Manteniendo viva la memoria del internacionalismo', en el marco del evento 'Brigadas internacionales. Comprometerse por la libertad', en París."
+ },
+ {
   "tipo": "recuperacion",
   "momento": "2026-12-08T15:59:53+00:00",
   "id": "c8344bae7e62",
@@ -4920,155 +5070,5 @@
   "hora": "11:00",
   "persona": "Paco Núñez",
   "titulo": "El presidente del PP-CLM, Paco Núñez, atiende a los medios de comunicación tras mantener una reunión de trabajo con el equipo encargado de redactar las enmiendas a los presupuestos de la Junta."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "f5b87a382ca2",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "11:00",
-  "persona": "Sergio Sayas",
-  "titulo": "El presidente del PP de Navarra, Sergio Sayas, ofrece una rueda de prensa para valorar resultados electorales."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "463b6451d54d",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "11:20",
-  "persona": "Borja Sémper",
-  "titulo": "El portavoz nacional del PP y vicesecretario de Cultura y Deporte, Borja Sémper, es entrevistado en el programa Espejo Público de Antena 3."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "cd2e8f406ce8",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Borja Sémper es entrevistado en el programa En boca de todos de Cuatro."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "1171dd275de9",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "Alicia García",
-  "titulo": "La portavoz del GPP en el Senado, Alicia García, asiste a la Junta Directiva Autonómica del PP de Castilla y León."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "55bc20bdf68d",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "12:00",
-  "persona": "Javier De Andrés",
-  "titulo": "El presidente del PP Vasco, Javier De Andrés, comparece ante los medios tras la reunión de la junta directiva regional que analiza los resultados del 29N en el P. Vasco."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "6e7c446ab02d",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "12:30",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, visita el Museo Tiflológico de la ONCE junto a la Coordinadora de Política Social, Familias y Tercer Sector, Paula Gómez-Angulo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "3255ee672074",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Sayas preside la reunión de la Comisión Gestora del PP de Navarra."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "da9e571855ee",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "13:30",
-  "persona": "Miguel Tellado",
-  "titulo": "El secretario general del Partido Popular, Miguel Tellado, es entrevistado en el programa 120 Minutos de Telemadrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "d327c50e606e",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "17:00",
-  "persona": "Manuel Domínguez",
-  "titulo": "El presidente del PP de Canarias, Manuel Domínguez, preside la reunión de la Junta Directiva Autonómica. Previamente atenderá a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "dcda0f34b376",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "17:15",
-  "persona": "",
-  "titulo": "Sémper es entrevistado en el programa En casa de Herrero de esRadio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T07:10:04+00:00",
-  "id": "bb515a4eafba",
-  "fuente": "pp",
-  "fecha": "2026-12-01",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Cuca Gamarra asiste al acto de presentación del libro, realizado en coordinación con la Casa de Su Majestad el Rey, ‘La luz de la bienvenida. Testimonios del recibimiento al Papa León XIV en el Palacio Real de Madrid’."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "ac99ba94ef2e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "José Manuel Albares",
-  "titulo": "Participa en la reunión ministerial del Consejo Atlántico del Norte, a nivel de ministros de Asuntos Exteriores, en la sede de la OTAN, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "2f2ec1d2ef88",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": "19:00",
-  "persona": "José Manuel Albares",
-  "titulo": "Participa en la cena de trabajo de jefes de delegación en la reunión ministerial de la Organización para la Seguridad y la Cooperación en Europa (OSCE), en Lugano (Suiza)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "be63a0254bf7",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": "12:30",
-  "persona": "Félix Bolaños",
-  "titulo": "Participa en el 'V Encuentro con Jóvenes: la Constitución Española de 1978', en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "be977039ed38",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": "18:30",
-  "persona": "Félix Bolaños",
-  "titulo": "Asiste a la presentación del libro 'La luz de la bienvenida', en la Galería de las Colecciones Reales, en Madrid."
  }
 ]
