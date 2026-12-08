@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "recuperacion",
+  "momento": "2026-12-08T15:59:53+00:00",
+  "id": "c8344bae7e62",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-08T10:05:10+00:00",
   "id": "d5fbf94fdecc",
@@ -5060,15 +5070,5 @@
   "hora": "18:30",
   "persona": "Félix Bolaños",
   "titulo": "Asiste a la presentación del libro 'La luz de la bienvenida', en la Galería de las Colecciones Reales, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-01T21:03:31+00:00",
-  "id": "2bd0962ac3d4",
-  "fuente": "moncloa",
-  "fecha": "2026-12-02",
-  "hora": "19:00",
-  "persona": "Margarita Robles",
-  "titulo": "Participa en la presentación del libro 'Cuando el mundo mira hacia otro lado', de Sor Lucía Caram y el periodista Juan Carlos Cruz Chellew, en el Auditorio del Banco de Sabadell, en Madrid."
  }
 ]
