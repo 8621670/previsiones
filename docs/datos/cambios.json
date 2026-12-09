@@ -1,5 +1,53 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-09T18:10:48+00:00",
+  "id": "c847dcf777ba",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació de l'informe \"Anàlisi de la desinformació política 2025-2026: verificació dels discursos dels grups del Parlament de Catalunya i del Govern\", de Verificat",
+  "antes": {
+   "hora": "11:00",
+   "lugar": "Sala 10"
+  },
+  "despues": {
+   "hora": "11:00",
+   "lugar": "Sala 10, Emissió en directe"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T18:10:48+00:00",
+  "id": "f7994fc89579",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i amb Entrepobles sobre la protecció i l'enfortiment de les persones defensores dels drets humans"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T18:10:48+00:00",
+  "id": "ad5aa637d3a1",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-10",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Maria Eugènia Gay presideix l’acte del dia internacional dels drets humans"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-09T18:10:48+00:00",
+  "id": "c60a7dea20e4",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i Entrepobles sobre la protecció i l'enfortiment de les defensores dels drets humans"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-09T16:33:36+00:00",
   "id": "235794626ee4",
@@ -5030,45 +5078,5 @@
   "hora": "13:00",
   "persona": "Ernest Urtasun",
   "titulo": "Anuncia oficialmente la ciudad española elegida Capital Europea de la Cultura 2031, que disputan las ciudades de Cáceres, Granada, Las Palmas de Gran Canaria y Oviedo, en el Auditorio del Museo Arqueológico Nacional, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "91841980b335",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "10:30",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a S.M. la Reina, que preside la reunión del Consejo Rector del Real Patronato sobre Discapacidad y los Premios Nacionales de Discapacidad Reina Letizia, en la Academia de las Artes y las Ciencias Cinematográficas de España, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "68863de259fa",
-  "fuente": "parlament",
-  "fecha": "2026-12-03",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Ple del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "97f850838400",
-  "fuente": "parlament",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Les secretàries tercera i quarta de la Mesa, Rosa Maria Ibarra i Judit Alcalá, assisteixen a l'acte de lliurament de la Medalla d'Or de la Generalitat a Isidre Fainé"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "b462be8ddf81",
-  "fuente": "parlament",
-  "fecha": "2026-12-03",
-  "hora": "19:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a l'acte de commemoració del cinquantè aniversari del Patronat de Turisme Costa Brava Girona"
  }
 ]
