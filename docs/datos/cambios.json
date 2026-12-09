@@ -1,5 +1,175 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "bf59553886bc",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "15:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en la reunión del Eurogrupo en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "d52921ff499e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "11:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Participa en el Consejo de Energía de la Unión Europea, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "480857def194",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": null,
+  "persona": "José Manuel Albares",
+  "titulo": "Viaja a la República Italiana."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "5db316100ddc",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "17:30",
+  "persona": "José Manuel Albares",
+  "titulo": "Interviene en el panel 'Prospects of Europe', en la cumbre de 'Le Grand Continent Summit', en el Valle de Aosta (Italia)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "05ee05dd84c2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "11:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "ed53dfe7aa87",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "11:45",
+  "persona": "Margarita Robles",
+  "titulo": "Visita el Arsenal de Cartagena (Murcia)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "f0292cf2787c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "13:30",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene un encuentro con alumnos de 4º curso de la Academia General del Aire, en la Base Aérea de San Javier (Murcia)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "a12b9caf1198",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "11:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Interviene en el acto de entrega de los XIX Premios Nacionales de Artesanía, en el Teatro Principal de Zamora."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "b665138ecc54",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "10:00",
+  "persona": "Luis Planas",
+  "titulo": "Mantiene un encuentro con representantes del sector pesquero, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "43e0494e4bf6",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "12:00",
+  "persona": "Luis Planas",
+  "titulo": "Se reúne con la junta rectora de la Sociedad Cooperativa Andaluza Santísimo Cristo de la Misericordia, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "d276d0742408",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "12:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Participa en la presentación del documental 'La retirada', dirigido por Tian Riba y Oriol Bosch, con la participación del programa '50 años de España en Libertad', en Cárcel Modelo de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "3d84f6971f50",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "19:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Asiste al estreno del documental 'La retirada', en los Cines Aribau (MOOBY Aribau) de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "8936c272b8f0",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "10:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Preside la reunión del pleno del Consejo Jacobeo, en Oviedo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "dcbaa2ccf78a",
+  "fuente": "moncloa",
+  "fecha": "2026-12-10",
+  "hora": "22:00",
+  "persona": "Óscar López",
+  "titulo": "Es entrevistado en el programa 'La última hora', de La Séptima."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "5ee8ae619026",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-10",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "L’alcalde explica noves mesures d’escut social a Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "3c84c53135ef",
+  "fuente": "psoe_cef",
+  "fecha": "2026-12-10",
+  "hora": "08:45",
+  "persona": "Francina Armengol",
+  "titulo": "La presidenta de la Gestora, Francina Armengol, es entrevistada en el Hoy por Hoy de la Cadena SER"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T20:09:11+00:00",
+  "id": "b97593a63632",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-10",
+  "hora": "12:30",
+  "persona": "Salvador Vidal Varela",
+  "titulo": "El senador por León, Salvador Vidal Varela, asiste al acto de Juramento de Fidelidad a la Bandera de los Caballeros y Damas Alumnos (CC./DD.), con ocasión de la celebración de la festividad de Ntra. Sra. de Loreto, patrona del Ejército del Aire y del Espacio (Aeródromo Militar de La Virgen del Camino). Valverde de la Virgen (León)"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-09T18:10:48+00:00",
   "id": "c847dcf777ba",
@@ -4908,175 +5078,5 @@
   "hora": "19:00",
   "persona": "Alfonso Rueda",
   "titulo": "El presidente del PPdeG, Alfonso Rueda, junto a la secretaria general del PPdeG, Paula Prado, encabeza la Junta Directiva del Partido Popular de Galicia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-03T07:22:48+00:00",
-  "id": "70226be65782",
-  "fuente": "pp",
-  "fecha": "2026-12-02",
-  "hora": "19:30",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la inauguración de la Exposición sobre Ramón de Campoamor, junto a la alcaldesa de Navia, Ana Isabel Fernández."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-03T07:22:48+00:00",
-  "id": "fd7d14f8ff66",
-  "fuente": "pp",
-  "fecha": "2026-12-02",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Ignacio Dancausa asiste a la inauguración del tradicional Nacimiento de Navidad auspiciado por la delegación del PP en el Parlamento Europeo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "df7c5ddafdad",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "16:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Se reúne con el Comité de Expertos en materia ferroviaria, en la sede del Ministerio de Transportes y Movilidad Sostenible."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "867d8d108ff9",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "18:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Clausura el Congreso Nacional del Medio Ambiente (CONAMA 2026), en el Centro de Convenciones Norte de IFEMA Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "063c3cdc8e2f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "10:30",
-  "persona": "Félix Bolaños",
-  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "975d4eb00deb",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "10:45",
-  "persona": "Margarita Robles",
-  "titulo": "Visita la Brigada Acorazada Guadarrama XII en la base Militar 'El Goloso', en Madrid, y mantiene una videconferencia con el contingente desplegado en Letonia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "6f59d4972bc2",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside la inauguración de la exposición temporal 'De duque a rey. El primer viaje de Carlos', en el Museo Naval de Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "133416762178",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "09:00",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Asiste al Consejo de Justicia y Asuntos de Interior (JAI) del Consejo Europeo en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "776e3a13789b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Participa en la clausura del 50 aniversario del Patronat de Turisme Costa Brava Girona, en el marco de la Fira de Girona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "4bba85121a53",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": null,
-  "persona": "Luis Planas",
-  "titulo": "Continúa viaje en la República Italiana."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "e835f6322c42",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "12:15",
-  "persona": "Luis Planas",
-  "titulo": "Participa en el 182º período de sesiones del Consejo de la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO), en Roma."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "7ea2ac385282",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "12:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Acompaña a S.M. el Rey, que interviene en la sesión plenaria del Comité Europeo de las Regiones, en la sede del Parlamento Europeo, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "caacf70b3f4a",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "13:00",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Acompaña a S.M. el Rey en su encuentro con la delegación oficial española en el Comité Europeo de las Regiones, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "338697c1c57c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "13:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Acompaña a S.M. el Rey en su encuentro con la presidenta del Parlamento Europeo, Roberta Metsola, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "6fcc3e6d8923",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "15:15",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Acompaña a S.M. el Rey en su encuentro con el personal español en el Comité Europeo de las Regiones, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "ab5bb74412d8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "15:45",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Acompaña a S.M. el Rey en su encuentro con la presidenta del Comité Europeo de las Regiones, Kata Tüttő, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "685e90da2d49",
-  "fuente": "moncloa",
-  "fecha": "2026-12-03",
-  "hora": "13:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Anuncia oficialmente la ciudad española elegida Capital Europea de la Cultura 2031, que disputan las ciudades de Cáceres, Granada, Las Palmas de Gran Canaria y Oviedo, en el Auditorio del Museo Arqueológico Nacional, en Madrid."
  }
 ]
