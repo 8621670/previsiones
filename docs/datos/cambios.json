@@ -1,6 +1,36 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-09T10:44:00+00:00",
+  "id": "db4e3b2384ff",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Sara Belbeida participa en la inauguració del projecte «Rexcatering» a Nou Barris"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-09T10:44:00+00:00",
+  "id": "c8344bae7e62",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-09T10:44:00+00:00",
+  "id": "a2830df5e4c2",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Sara Belbeixa participa en la inauguració del projecte «Rexcatering» a Nou Barris"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-09T09:06:32+00:00",
   "id": "91dddc6e4c77",
   "fuente": "parlament",
@@ -5040,35 +5070,5 @@
   "hora": null,
   "persona": "",
   "titulo": "El presidente de la Fundación La Caixa y CriteriaCaixa, Isidro Fainé, recibe la Medalla de Oro de la Generalitat en una ceremonia con el presidente de la Generalitat, Salvador Illa. Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "828f5921ced8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El presidente de la Confederación Nacional de la Construcción (CNC), Pedro Fernández Alén, interviene en un desayuno informativo organizado por Fórum Europa. Será presentado por el presidente de la CEOE, Antonio Garamendi. The Palace Hotel Madrid (Plaza de las Cortes, nº7)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "4ff8b44ce13c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Encuentro con la prensa organizado por la Mesa del Turismo de España para valorar el año 2026 y avanzar previsiones de 2027 en el contexto del inicio de una nueva legislatura de Gobierno. Hotel Ilunión Pío XII (Avda. Pío XII, 77)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "ca8654bcc2b0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Prosigue en la Audiencia Nacional el juicio contra la antigua cúpula de Duro Felguera y expolíticos de Venezuela por una trama de corrupción en ese país.C/ García Gutiérrez s/n"
  }
 ]
