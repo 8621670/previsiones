@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-09T09:06:32+00:00",
+  "id": "91dddc6e4c77",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "12:00",
+  "persona": "Pilar Castillejo",
+  "titulo": "Conferència de premsa de la presidenta del grup de la CUP-DT, Pilar Castillejo, per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T09:06:32+00:00",
+  "id": "77013f4362a9",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "12:20",
+  "persona": "",
+  "titulo": "Conferència de premsa del portaveu del grup dels Comuns, David Cid, per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T09:06:32+00:00",
+  "id": "31e1776f1ba4",
+  "fuente": "parlament",
+  "fecha": "2026-12-09",
+  "hora": "12:40",
+  "persona": "",
+  "titulo": "Conferència de premsa del portaveu del grup de Vox, Joan Garriga, per valorar l'actualitat política"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-09T09:06:32+00:00",
+  "id": "f3b26e218246",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Maria Eugènia Gay inaugura la jornada dels 15 anys de l’Estratègia  BCN Antirumors"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-09T06:36:41+00:00",
   "id": "6520cb635bc0",
   "fuente": "generalitat",
@@ -5030,45 +5070,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "Prosigue en la Audiencia Nacional el juicio contra la antigua cúpula de Duro Felguera y expolíticos de Venezuela por una trama de corrupción en ese país.C/ García Gutiérrez s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "fa1ce3aede5f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El juez de la Audiencia Nacional Santiago Pedraz ha citado al empresario Claudio Rivas, socio de Víctor de Aldama, en la causa que investiga un presunto fraude de al menos 182,5 millones de euros en el sector de los hidrocarburos. C/ García Gutierrez s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "ca810a1c4f17",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El presidente de la CNMC, Juan José Ganuza, inaugura la jornada 'Infraestructura de recarga para vehículos eléctricos: competencia para acelerar la transición energética'. CNMC (C/Alcalá, 47)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "cb75957642ff",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El director de BBVA Research y Economista Jefe de Grupo BBVA, Jorge Sicilia, y el responsable de Análisis Económico de BBVA Research, Rafael Doménech, presentan en rueda de prensa una nueva edición del informe 'Situación España'. Ciudad BBVA"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "768417675350",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El Banco de España publica el Informe de estabilidad financiera de otoño. C/Alcalá, 48"
  }
 ]
