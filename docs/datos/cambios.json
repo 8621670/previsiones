@@ -1,5 +1,25 @@
 [
  {
+  "tipo": "baja",
+  "momento": "2026-12-09T14:49:56+00:00",
+  "id": "9815517e867b",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Jordi Valls obre el Congrés ChipNation 2026, el IV Congrés Nacional de la Indústria dels Semiconductors"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-09T14:49:56+00:00",
+  "id": "db4e3b2384ff",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Sara Belbeida participa en la inauguració del projecte «Rexcatering» a Nou Barris"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-09T12:31:59+00:00",
   "id": "c847dcf777ba",
@@ -5050,25 +5070,5 @@
   "hora": "10:45",
   "persona": "",
   "titulo": "Presentación de la 46 oleada del Barómetro del Real Instituto Elcano (BRIE) sobre política exterior y relaciones internacionales. C/Príncipe de Vergara, 51"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "77e5b908f443",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Acto de inauguración de ocho tondos dedicados a diputadas de la II República. Congreso de los Diputados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "96c7c0307580",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Entrega de la Medalla de Oro de Navarra al filósofo Daniel Innerarity en el acto central del Día de Navarra que preside la presidenta María Chivite. INAP"
  }
 ]
