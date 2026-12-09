@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-09T12:31:59+00:00",
+  "id": "c847dcf777ba",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació de l'informe «Anàlisi de la desinformació política 2025-2026: verificació dels discursos dels grups del Parlament de Catalunya i del Govern», de Verificat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T12:31:59+00:00",
+  "id": "c60a7dea20e4",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i Entrepobles sobre la protecció i l'enfortiment de les defensores dels drets humans"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-09T12:31:59+00:00",
+  "id": "0e8d16735874",
+  "fuente": "parlament",
+  "fecha": "2026-12-12",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Recepció institucional a Carles Puigdemont, 130è president de la Generalitat de Catalunya i diputat al Parlament"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-09T12:31:59+00:00",
+  "id": "0a2b6e8fb5fe",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-09",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Sonia Fuertes visita el Servei Diürn Poble-Sec per a persones sense llar"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-09T10:44:00+00:00",
   "id": "db4e3b2384ff",
   "fuente": "ajbcn",
@@ -5030,45 +5070,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "Entrega de la Medalla de Oro de Navarra al filósofo Daniel Innerarity en el acto central del Día de Navarra que preside la presidenta María Chivite. INAP"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "6b3f1f642725",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "El lehendakari, Imanol Pradales, preside el acto institucional con motivo del Día Internacional del Euskera. Ajuria Enea"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "f86e23005cef",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Reunión ordinaria del consell nacional de ERC, tras las elecciones generales del pasado domingo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "92b7b07cfdba",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco, participa en el coloquio 'Conversaciones institucionales' con el expresidente del Gobierno José María Aznar . Teatro Principal María Luisa Ponte (C/ Doctrina, s/n)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "dc2bbeec277e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": null,
-  "persona": "",
-  "titulo": "El presidente de la Fundación La Caixa y CriteriaCaixa, Isidro Fainé, recibe la Medalla de Oro de la Generalitat en una ceremonia con el presidente de la Generalitat, Salvador Illa. Palau de la Generalitat"
  }
 ]
