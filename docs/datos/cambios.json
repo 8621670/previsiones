@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-09T16:33:36+00:00",
+  "id": "235794626ee4",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Jornada dedicada al reconeixement, la defensa i la protecció de les persones defensores dels drets humans"
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-09T14:49:56+00:00",
   "id": "9815517e867b",
@@ -5060,15 +5070,5 @@
   "hora": "19:30",
   "persona": "Josep Rull",
   "titulo": "El president, Josep Rull, assisteix a l'acte de commemoració del cinquantè aniversari del Patronat de Turisme Costa Brava Girona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-02T21:02:20+00:00",
-  "id": "42caed9aba40",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-03",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "Presentación de la 46 oleada del Barómetro del Real Instituto Elcano (BRIE) sobre política exterior y relaciones internacionales. C/Príncipe de Vergara, 51"
  }
 ]
