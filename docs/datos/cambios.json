@@ -1,6 +1,56 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-10T18:26:25+00:00",
+  "id": "d7efba6fb96c",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "09:15",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita l'empresa Galetes Trias"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T18:26:25+00:00",
+  "id": "164536bae2bf",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita Comexi Group"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T18:26:25+00:00",
+  "id": "ed69245e46c9",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "16:15",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita les instal·lacions del Grup Padrosa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T18:26:25+00:00",
+  "id": "b945604b58b9",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "17:45",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita el Museu de la Tècnica de l'Empordà"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T18:26:25+00:00",
+  "id": "f32a589e970e",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "19:10",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita l'Ajuntament de Llers"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T16:38:12+00:00",
   "id": "f23be3d59e92",
   "fuente": "ajbcn",
@@ -5004,55 +5054,5 @@
   "hora": "10:35",
   "persona": "",
   "titulo": "Acte de col·locació de la primera pedra del nou equipament de l'Institut Escola Cal Maiol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "70098fcf3a0a",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació del viver d'empreses que s'instal·larà a l'Aeroport de Lleida-Alguaire"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "5081632f5754",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació de la programació de Nadal a Barcelona 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "d427934f7643",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "L'Associació de Micropobles de Catalunya presenta el 'Manifest per uns serveis bàsics dignes als municipis rurals'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "5c5c467ba4c1",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "L'ACN visita l'inici de la temporada d'esquí a l'estació de Boí Taüll"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "6608cdc880db",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "11:35",
-  "persona": "",
-  "titulo": "La consellera de Recerca i Universitats, Núria Montserrat, presenta el projecte del futur edifici Montilivi Central de la UdG"
  }
 ]
