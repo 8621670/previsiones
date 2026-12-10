@@ -1,6 +1,66 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-10T12:33:24+00:00",
+  "id": "237165f3aa51",
+  "fuente": "parlament",
+  "fecha": "2026-12-12",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Recepció institucional a Carles Puigdemont, cent trentè president de la Generalitat i diputat al Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T12:33:24+00:00",
+  "id": "0c9f78784115",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "09:15",
+  "persona": "",
+  "titulo": "Jordi Valls participa en la presentació dels sis projectes guanyadors del repte d’innovació La Ciutat Proactiva"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T12:33:24+00:00",
+  "id": "69d61cf6219d",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Sara Belbeida participa en l’acte d’inauguració de les pistes esportives i entorns remodelats de l’Institut Ferran Tallada"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T12:33:24+00:00",
+  "id": "51f19f9d9110",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "Sara Belbeida participa en la cloenda de l’exposició «10 anys de Pla de Barris»"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T12:33:24+00:00",
+  "id": "d3e8bb6ed8ef",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Jaume Collboni visita el pessebre del pati de carruatges de l’Ajuntament"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-10T12:33:24+00:00",
+  "id": "0e8d16735874",
+  "fuente": "parlament",
+  "fecha": "2026-12-12",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Recepció institucional a Carles Puigdemont, 130è president de la Generalitat de Catalunya i diputat al Parlament"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T09:09:30+00:00",
   "id": "f5605f2afe01",
   "fuente": "generalitat",
@@ -4994,65 +5054,5 @@
   "hora": "09:20",
   "persona": "Ester Muñoz",
   "titulo": "La portavoz del GPP en el Congreso, Ester Muñoz, es entrevistada en el programa Espejo Público en Antena 3."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "1cf20ab31c13",
-  "fuente": "pp",
-  "fecha": "2026-12-03",
-  "hora": "09:30",
-  "persona": "Javier De Andrés",
-  "titulo": "El presidente del PP del P. Vasco, Javier De Andrés, defiende la enmienda a la totalidad a los presupuestos del Gobierno Vasco para 2027."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "7a542f30afba",
-  "fuente": "pp",
-  "fecha": "2026-12-03",
-  "hora": "11:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en el acto institucional con motivo del Día de la Constitución."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "fe6bb53b6168",
-  "fuente": "pp",
-  "fecha": "2026-12-03",
-  "hora": "12:00",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias y portavoz parlamentario, Álvaro Queipo, asiste al acto institucional del Día de la Constitución de la Junta General del Principado"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "8e11d37b7b5c",
-  "fuente": "pp",
-  "fecha": "2026-12-03",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Núñez, junto al alcalde de Ciudad Real, Francisco Cañizares, atienden a los medios de comunicación."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "9c0de49cfc98",
-  "fuente": "pp",
-  "fecha": "2026-12-03",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Queipo preside la reunión de la Junta Directiva del PP de Asturias."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "1d905aa29950",
-  "fuente": "pp",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Núñez, junto al alcalde de la ciudad, Miguel Ángel Ruiz, participan en el acto del encendido de la iluminación de Navidad."
  }
 ]
