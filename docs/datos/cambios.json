@@ -1,6 +1,56 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-10T09:09:30+00:00",
+  "id": "f5605f2afe01",
+  "fuente": "generalitat",
+  "fecha": "2026-12-09",
+  "hora": "08:00",
+  "persona": "Salvador Illa",
+  "titulo": "(14.00 hora catalana) Trobada amb empresaris del sector de les ciències de la vida."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T09:09:30+00:00",
+  "id": "303e5067ab2b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-09",
+  "hora": "09:30",
+  "persona": "Salvador Illa",
+  "titulo": "(15.30 hora catalana) Reunió amb el vicerector del MIT."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T09:09:30+00:00",
+  "id": "fbd6688327a1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-09",
+  "hora": "10:30",
+  "persona": "Salvador Illa",
+  "titulo": "(16.30 hora catalana) Reunió amb el MIT Media Lab."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T09:09:30+00:00",
+  "id": "626306627baf",
+  "fuente": "generalitat",
+  "fecha": "2026-12-09",
+  "hora": "14:00",
+  "persona": "Salvador Illa",
+  "titulo": "(20.00 hora catalana) Reunió amb el degà de la Harvard Business School."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T09:09:30+00:00",
+  "id": "86eb1fc304e9",
+  "fuente": "generalitat",
+  "fecha": "2026-12-09",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "(23.00 hora catalana) Reunió amb el Harvard Institute for Quantitative Social Science ."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T06:45:51+00:00",
   "id": "bf03c4344c93",
   "fuente": "generalitat",
@@ -5004,55 +5054,5 @@
   "hora": "19:00",
   "persona": "",
   "titulo": "Núñez, junto al alcalde de la ciudad, Miguel Ángel Ruiz, participan en el acto del encendido de la iluminación de Navidad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-03T22:38:39+00:00",
-  "id": "e181434c87bd",
-  "fuente": "moncloa",
-  "fecha": "2026-12-04",
-  "hora": "06:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Asiste a la reunión del comité de crisis del operativo de recepción, amarre y recuperación del buque naufragado Med EMRE, en la Torre de Salvamento Marítimo en el Puerto de Cartagena (Murcia)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-03T22:38:39+00:00",
-  "id": "f6d2a8ca6189",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-04",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El Parlamento Vasco debate y vota las cuatro enmiendas a la totalidad de la oposición al proyecto de ley de los presupuestos autonómicos de 2027. Parlamento Vasco"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-03T22:38:39+00:00",
-  "id": "086296afdf20",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-04",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Reunión de la Ejecutiva Federal del PSOE para continuar con el proceso de aprobación de la gestora del partido. Ferraz, 70"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-03T22:38:39+00:00",
-  "id": "92c50cc9f027",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-04",
-  "hora": "10:15",
-  "persona": "",
-  "titulo": "Felipe VI recibe en audiencias a la Asociación industrial para el impulso de datos y la inteligencia artificial en España, a la Asamblea del Consejo General de los Colegios Oficiales de Farmacéuticos de España y a los presidentes de los consejos generales y colegios profesionales asociados a Unión Profesional. Palacio de la Zarzuela"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-03T22:38:39+00:00",
-  "id": "6debec449e3a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Acto con motivo del Día de la Constitución organizado por la Comunidad de Madrid. Real Casa de Correos. Puerta del Sol, 7"
  }
 ]
