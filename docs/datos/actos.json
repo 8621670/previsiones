@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09T21:57:53+00:00",
- "total": 1819,
+ "generado": "2026-12-10T06:45:51+00:00",
+ "total": 1874,
  "actos": [
   {
    "fuente": "diba",
@@ -33088,7 +33088,7 @@
    "id": "6b9002aa34e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33110,7 +33110,7 @@
    "id": "c7e638f2f83b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -33129,7 +33129,7 @@
    "id": "dca5c92a1b8a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33151,7 +33151,7 @@
    "id": "3466215a61e7",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33173,7 +33173,7 @@
    "id": "81ab0e833dc2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33195,7 +33195,7 @@
    "id": "6c343ef4c2e4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33217,7 +33217,26 @@
    "id": "a79ce7d157e2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Ester Muñoz",
+   "cargo": "La portavoz del Grupo Parlamentario Popular en el Congreso",
+   "fecha": "2026-12-09",
+   "titulo": "La portavoz del Grupo Parlamentario Popular en el Congreso, Ester Muñoz, es entrevistada en el programa Herrera en Cope en la cadena COPE.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "09:10",
+   "lugar": null,
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "9de6c0cb8e07",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -33238,7 +33257,7 @@
    "id": "8c0828eb2971",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -33260,7 +33279,7 @@
    "id": "1f941450c288",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33282,7 +33301,28 @@
    "id": "a69cdf7fe494",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Raúl Moreno Montaña",
+   "cargo": "El conseller de Drets Socials i Inclusió",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Moreno assisteix a la III Trobada anual d'entitats membres de la Fundació iSocial.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "09:30",
+   "lugar": "Escola Superior de Comerç Internacional de la Universitat Pompeu Fabra, ESCI-UPF (pg. de Pujades, 1)., Barcelona",
+   "notas": [
+    "El conseller de Drets Socials i Inclusió, Raúl Moreno Montaña, assistirà a la III Trobada anual d'entitats membres de la Fundació iSocial."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "bf03c4344c93",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33304,7 +33344,7 @@
    "id": "daa60d332b23",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33326,7 +33366,7 @@
    "id": "0631ea1a4947",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33348,7 +33388,7 @@
    "id": "c0d58b3d24d3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33370,7 +33410,28 @@
    "id": "9d7050373836",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Eva Menor Cantador",
+   "cargo": "La consellera d'Igualtat i Feminisme",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Menor inaugura la jornada 'Salut mental i drets humans: l'impacte de les discriminacions'.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "09:30",
+   "lugar": "Palau de la Generalitat de Catalunya. Auditori (pl. de Sant Jaume, 4)., Barcelona",
+   "notas": [
+    "La consellera d'Igualtat i Feminisme, Eva Menor Cantador, donarà la benvinguda institucional a la jornada Salut mental i drets humans: l'impacte de les discriminacions , en el marc del cicle Salut mental, una mirada compartida . L'acompanyaran la secretària d'Igualtat de Drets i No-discriminació del"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "783a4c988869",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33392,7 +33453,7 @@
    "id": "08b4312e3570",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -33411,7 +33472,7 @@
    "id": "a7b4773fabbc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33433,7 +33494,7 @@
    "id": "58ff5247b681",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -33457,6 +33518,27 @@
    "visto_ultima_vez": "2026-12-09T06:36:41+00:00"
   },
   {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Albert Dalmau",
+   "cargo": "El conseller de la Presidència",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Dalmau fa una visita institucional a Girona i a Camprodon.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "09:45",
+   "lugar": null,
+   "notas": [
+    "El conseller de la Presidència, Albert Dalmau, farà una visita institucional a Girona i Camprodon. El delegat territorial del Govern a Girona, Xavier Guitart, i la secretària de Governs Locals, Núria Ventura, l'acompanyaran."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "01d87d2a3ec7",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
    "fuente": "infobae_efe",
    "organismo": "Agencia EFE",
    "persona": "",
@@ -33476,7 +33558,7 @@
    "id": "7a22e7c9adb5",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33498,7 +33580,7 @@
    "id": "fae7c1079ebc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33520,7 +33602,7 @@
    "id": "b42888c52f8a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -33561,7 +33643,7 @@
    "id": "7fcbdbb77788",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33583,7 +33665,7 @@
    "id": "1607f2456e7a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33605,7 +33687,30 @@
    "id": "14cebbdf4763",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Olga Pané Mena",
+   "cargo": "La consellera de Salut",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Pané compareix davant de la Comissió de Salut.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "10:00",
+   "lugar": "Parlament de Catalunya (Parc de la Ciutadella, s/n)., Barcelona",
+   "notas": [
+    "La consellera de Salut, Olga Pané Mena, compareixerà davant de la Comissió de Salut del Parlament de Catalunya."
+   ],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "305bb351e6eb",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -33628,7 +33733,7 @@
    "id": "609831641c34",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -33651,7 +33756,7 @@
    "id": "ce78d5fd0176",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -33674,7 +33779,28 @@
    "id": "20d13faf9764",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Òscar Ordeig i Molist",
+   "cargo": "El conseller d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Ordeig assisteix a la posada de la primera pedra de la nova planta NIPRO.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "10:15",
+   "lugar": "C. de Jaume Aldabó Sans, 15., Lleida",
+   "notas": [
+    "El conseller d'Agricultura, Ramaderia, Pesca i Alimentació, Òscar Ordeig i Molist, assistirà a la posada de la primera pedra de de la nova planta NIPRO (PROJECT ZENITH). La delegada del Govern a Lleida, Núria Gil, hi anirà."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c28170178277",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -33696,6 +33822,27 @@
    "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
   },
   {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Raúl Moreno Montaña",
+   "cargo": "El conseller de Drets Socials i Inclusió",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Moreno assisteix a l'Assemblea General de La Unió.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "10:30",
+   "lugar": "La Unió (c. de València, 333)., Barcelona",
+   "notas": [
+    "El conseller de Drets Socials i Inclusió, Raúl Moreno Montaña, assistirà a l'assemblea general de La Unió. L'acompanyarà la directora general d'Acreditació i Provisió de Serveis, Laia Travesset Solé."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "785c3983c7fd",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
    "fuente": "infobae_efe",
    "organismo": "Agencia EFE",
    "persona": "",
@@ -33715,7 +33862,7 @@
    "id": "21c41f59fa84",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -33734,7 +33881,30 @@
    "id": "fba712c015f9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Eva Menor Cantador",
+   "cargo": "La consellera d'Igualtat i Feminisme",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Menor participa en Comissió Nacional per a una intervenció coordinada contra les Violències Masclistes (CNVM).",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "10:30",
+   "lugar": "Palau de Pedralbes (c. de Jordi Girona, 22)., Barcelona",
+   "notas": [
+    "La consellera d'Igualtat i Feminisme, Eva Menor Cantador, presentarà el Pacte Català contra les Violències Masclistes 2026-2030 a la Comissió Nacional per a una intervenció coordinada contra les Violències Masclistes (CNVM) . La secretària de Feminisme del departament d'Igualtat i Feminisme, Olga Ji"
+   ],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "72891354cf77",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -33755,7 +33925,7 @@
    "id": "2587ec0461ce",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33777,7 +33947,7 @@
    "id": "a8677cd0ce6c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33799,7 +33969,7 @@
    "id": "91d355d573fd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -33823,6 +33993,27 @@
    "visto_ultima_vez": "2026-12-09T09:06:32+00:00"
   },
   {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Alícia Romero",
+   "cargo": "La consellera d'Economia i Finances",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Romero continua el seu viatge institucional a Brussel·les .",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "11:00",
+   "lugar": null,
+   "notas": [
+    "La consellera d'Economia i Finances, Alícia Romero, continuarà el seu viatge institucional a Brussel·les, on mantindrà trobades amb el director de Control General i Execució d'Ajudes Estatals de la Direcció General de Competència de la CE, Koen Van de Casteele, i amb el director general del Grup de "
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "f4a6956b5732",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
    "fuente": "infobae_efe",
    "organismo": "Agencia EFE",
    "persona": "",
@@ -33842,7 +34033,7 @@
    "id": "1cb92a508e3b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -33904,7 +34095,7 @@
    "id": "ed784aad5bfc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33926,7 +34117,7 @@
    "id": "f3fb90f72f64",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33948,7 +34139,7 @@
    "id": "8f88c7ef37b9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33970,7 +34161,68 @@
    "id": "9cb4eaf7cd86",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Álvaro Queipo",
+   "cargo": "El presidente del PP de Asturias",
+   "fecha": "2026-12-09",
+   "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a las celebraciones de la patrona de Oviedo, Santa Eulalia, junto al alcalde de la ciudad, Alfredo Canteli.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "11:00",
+   "lugar": "Oviedo",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "cc9ecc20b753",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Núria Montserrat",
+   "cargo": "La consellera de Recerca i Universitats",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Montserrat viatja a Boston en una visita institucional.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "11:30",
+   "lugar": null,
+   "notas": [
+    "La consellera de Recerca i Universitats, Núria Montserrat, manté diverses reunions de treball en el seu viatge institucional a Boston (Massachusetts, Estats Units)."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "17a11f7679dd",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Raúl Moreno",
+   "cargo": "El conseller de Drets Socials i Inclusió",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Moreno participa en la presentació del nou model i imatge del Carnet Jove.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "12:00",
+   "lugar": "Alberg Xanascat Barcelona (pg. de la Mare de Déu del Coll, 41-51)., Barcelona",
+   "notas": [
+    "El conseller de Drets Socials i Inclusió, Raúl Moreno, participarà en la roda de premsa de presentació del nou model del Carnet Jove, que passa a ser un servei públic universal i gratuït per als joves de 12 a 30 anys, i de la seva nova imatge, amb motiu del 40è aniversari del programa. A l'acte tamb"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "20feb28b4238",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -33992,7 +34244,7 @@
    "id": "461f33fe7778",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34014,7 +34266,7 @@
    "id": "ddf7e76bedce",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34036,7 +34288,7 @@
    "id": "c683a83738fd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34058,7 +34310,7 @@
    "id": "f8062e185a7e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34080,7 +34332,47 @@
    "id": "b2222d1dc13a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-09",
+   "titulo": "Álvaro Queipo participa en la Junta de Portavoces de la Junta General del Principado de Asturias.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "12:00",
+   "lugar": "Oviedo",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b941943404d0",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Esther Niubó",
+   "cargo": "La consellera d'Educació i Formació Professional",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Niubó clou la presentació sobre les recomanacions de l'ús de la IA en l'entorn educatiu.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "12:00",
+   "lugar": "Pl. dels Àngels, 1., Barcelona",
+   "notas": [
+    "La consellera d'Educació i Formació Professional, Esther Niubó, clourà l'acte de presentació sobre les recomanacions de l'ús de la IA en l'entorn educatiu."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "9f18117a0fe7",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34099,7 +34391,26 @@
    "id": "91dddc6e4c77",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T09:06:32+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Alejandro Fernández",
+   "cargo": "El presidente del PP de Cataluña",
+   "fecha": "2026-12-09",
+   "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, participa en la entrega de los Premios Catalejo.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "12:00",
+   "lugar": "Salou",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b1940ed01077",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34120,7 +34431,7 @@
    "id": "a1c7adfa3405",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34142,7 +34453,7 @@
    "id": "5df656ab32c5",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -34161,7 +34472,7 @@
    "id": "94956ee94058",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -34199,7 +34510,7 @@
    "id": "77013f4362a9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T09:06:32+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -34296,7 +34607,7 @@
    "id": "a702e84fcef5",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T11:54:18+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34318,7 +34629,7 @@
    "id": "a1bb82ce6e70",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34340,7 +34651,7 @@
    "id": "74d6e4d62d51",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34362,7 +34673,7 @@
    "id": "efd3a477c401",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34384,7 +34695,7 @@
    "id": "b52d749ee999",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -34405,7 +34716,7 @@
    "id": "5d7d587e9f03",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -34424,7 +34735,7 @@
    "id": "b53e6a27a3d9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34446,7 +34757,7 @@
    "id": "14038b8099e5",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -34484,7 +34795,26 @@
    "id": "31e1776f1ba4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T09:06:32+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-09",
+   "titulo": "Álvaro Queipo asiste a los actos institucionales de la celebración de Santa Eulalia de Mérida, patrona de la ciudad y la Policía Local.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "12:45",
+   "lugar": "Oviedo",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "eb7979ed8429",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34503,7 +34833,30 @@
    "id": "a61e8c11d667",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Sílvia Paneque",
+   "cargo": "La consellera de Territori, Habitatge i Transició Ecològica",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Paneque signa el conveni d'adjudicació del nou servei de protecció integral en l'àmbit de l'habitatge .",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "14:00",
+   "lugar": "Agència de l'Habitatge de Catalunya (c. de la Diputació, 92)., Barcelona",
+   "notas": [
+    "La consellera de Territori, Habitatge i Transició Ecològica, Sílvia Paneque, signarà el conveni d'adjudicació del Servei de Protecció i Estabilitat Residencial (SPER)."
+   ],
+   "temas": [],
+   "personas_vigiladas": [
+    "Sílvia Paneque"
+   ],
+   "relevante": true,
+   "id": "6f7e2d2f4fae",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -34543,7 +34896,7 @@
    "id": "f2969008acb1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -34604,7 +34957,7 @@
    "id": "0397d49f972b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34627,7 +34980,7 @@
    "id": "de9edded87b8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34650,7 +35003,7 @@
    "id": "15228f220eb0",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34673,7 +35026,7 @@
    "id": "8a0c71601e66",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34696,7 +35049,89 @@
    "id": "5e12653e08da",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Vila visita Perpinyà.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "15:30",
+   "lugar": null,
+   "notas": [
+    "El conseller de Política Lingüística, F. Xavier Vila, visitarà Perpinyà."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "0d1121529e27",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Òscar Ordeig i Molist",
+   "cargo": "El conseller d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Ordeig assisteix a la cloenda del dinar amb motiu de la XVI edició dels Premis Pronosporc.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "15:45",
+   "lugar": "Palau de Congressos la Llotja (av. de Tortosa, 6-8)., Lleida",
+   "notas": [
+    "El conseller d'Agricultura, Ramaderia, Pesca i Alimentació, Òscar Ordeig i Molist, assistirà a la cloenda del dinar amb motiu de la XVI edició dels Premis Pronosporc."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "81a800b51d94",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Paco Núñez",
+   "cargo": "El presidente del PP-CLM",
+   "fecha": "2026-12-09",
+   "titulo": "El presidente del PP-CLM, Paco Núñez, interviene en el Debate sobre el Estado de la Región.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "16:00",
+   "lugar": "Toledo",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2ca3dc6fa3af",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Ramon Espadaler",
+   "cargo": "El conseller de Justícia i Qualitat Democràtica",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Espadaler assisteix a la cerimònia de jura o promesa i Imposició de toga als nous col·legiats del Col·legi de Graduats Socials.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "16:00",
+   "lugar": "Tribunal Superior de Justícia de Catalunya TSJC (pg. de Lluís Companys, 14)., Barcelona",
+   "notas": [
+    "El conseller de Justícia i Qualitat Democràtica, Ramon Espadaler, assistirà a la cerimònia de jura o promesa i imposició de toga als nous col·legiats i col·legiades del Col·legi Oficial de Graduats Socials de Barcelona, Girona i Lleida. Per part del Departament, també hi assistiran la secretària gen"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "8670ec50a579",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -34718,6 +35153,69 @@
    "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
   },
   {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Eva Menor Cantador",
+   "cargo": "La consellera d'Igualtat i Feminisme",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Menor inaugura el 18è aniversari de l'Observatori contra l'LGTBI-fòbia.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "16:35",
+   "lugar": "Auditori del Centre LGTBI de Barcelona (c. del Compte Borell, 22)., Barcelona",
+   "notas": [
+    "La consellera d'Igualtat i Feminisme, Eva Menor Cantador, donarà la benvinguda institucional a l'acte del 18è aniversari de l'Observatori contra l'LGTBI-fòbia."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d331102f7095",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Núria Parlon",
+   "cargo": "La consellera d'Interior i Seguretat Pública",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Parlon participa en l'acte de nomenament dels nous sergents i sergentes del Cos de Mossos d'Esquadra.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "17:45",
+   "lugar": "Complex Central Egara (av. de la Pau, 120)., Sabadell",
+   "notas": [
+    "La consellera d'Interior i Seguretat Pública, Núria Parlon, participarà en l'acte de nomenament dels nous sergents i sergentes del Cos de Mossos d'Esquadra."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c71fb7dcc4dd",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Òscar Ordeig i Molist",
+   "cargo": "El conseller d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Ordeig participa en el segon acte de la gira territorial de la futura Llei de l'Alimentació de Catalunya.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "17:45",
+   "lugar": "Vinseum. Museu de les Cultures del Vi de Catalunya., Vilafranca del Penedès",
+   "notas": [
+    "El conseller d'Agricultura, Ramaderia, Pesca i Alimentació, Òscar Ordeig i Molist, participarà en el segon acte de la gira territorial de la futura Llei de l'Alimentació de Catalunya, centrat en la sostenibilitat. Uns minuts abans de començar l'acte, a les 18h, hi haurà una atenció als mitjans. El d"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4bfeacbb7c2d",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
    "fuente": "moncloa",
    "organismo": "Gobierno de España",
    "persona": "Jordi Hereu",
@@ -34734,7 +35232,7 @@
    "id": "5f4117c39ca2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -34753,7 +35251,7 @@
    "id": "998fd775ee81",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -34772,7 +35270,7 @@
    "id": "8323250b4c17",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34794,7 +35292,28 @@
    "id": "894400248887",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Ramon Espadaler",
+   "cargo": "El conseller de Justícia i Qualitat Democràtica",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Espadaler inaugura l'exposició 'Així és la guerra… Diaris personals de combatents (1936-1939)'.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "18:00",
+   "lugar": "Museu d'Història de Catalunya (pl. de Pau Vila, 3)., Barcelona",
+   "notas": [
+    "El conseller de Justícia i Qualitat Democràtica, Ramon Espadaler, inaugurarà l'exposició Així és la guerra… Diaris personals de combatents (1936-1939) , organitzada pel Museu d'Història de Catalunya i el Memorial Democràtic, en el marc de la commemoració del 90è aniversari de l'inici de la Guerra Ci"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "badd2241b402",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34816,7 +35335,7 @@
    "id": "1238d9e50213",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -34838,7 +35357,7 @@
    "id": "e6986b4c4f77",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -34900,7 +35419,7 @@
    "id": "bbbc2f1a4790",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -34941,7 +35460,45 @@
    "id": "608b7d8550c0",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Alicia García",
+   "cargo": "La portavoz del GPP en el Senado",
+   "fecha": "2026-12-09",
+   "titulo": "La portavoz del GPP en el Senado, Alicia García, asiste a la entrega de los II Premios Freedom Fighters 2026.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "19:00",
+   "lugar": "Madrid",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "768c6b3e788d",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Cuca Gamarra",
+   "cargo": "La vicesecretaria de Regeneración Institucional",
+   "fecha": "2026-12-09",
+   "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, asiste a la entrega de los XXVIII Premios de Derechos Humanos ‘Carlos Carnicer’ de la Abogacía.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "19:00",
+   "lugar": "Madrid",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ff6125cf81da",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -34960,7 +35517,70 @@
    "id": "6b9416b3baeb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Raúl Moreno Montaña",
+   "cargo": "El conseller de Drets Socials i Inclusió",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Moreno assisteix a la gala dels 40 anys del Carnet Jove.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "19:30",
+   "lugar": "Teatre Coliseum (Gran Via de les Corts Catalanes, 595)., Barcelona",
+   "notas": [
+    "El conseller de Drets Socials i Inclusió, Raúl Moreno Montaña, assistirà a la gala de celebració dels 40 anys del Carnet Jove. L'acompanyaran la secretària de Cicles de Vida i Ciutadania, Teresa Llorens Carbonell; la directora general de Joventut, Clara Quirante Soriano, i el director general de l'A"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "08408d1ddd01",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Eva Menor Cantador",
+   "cargo": "La consellera d'Igualtat i Feminisme",
+   "fecha": "2026-12-09",
+   "titulo": "La consellera Menor assisteix al Concert de Nadal dels cònsols del 'Grupo de Visegrado' a Barcelona.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "20:00",
+   "lugar": "Basílica de Santa Maria del Mar (pl. de Santa Maria, 1)., Barcelona",
+   "notas": [
+    "La consellera d'Igualtat i Feminisme, Eva Menor Cantador, assistirà al Concert de Nadal dels cònsols del Grupo de Visegrado a Barcelona."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "dcc74d51048a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Ramon Espadaler",
+   "cargo": "El conseller de Justícia i Qualitat Democràtica",
+   "fecha": "2026-12-09",
+   "titulo": "El conseller Espadaler assisteix a la preestrena del documental 'La retirada'.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "20:00",
+   "lugar": "Cinemes Aribau (c. d'Aribau, 8-10)., Barcelona",
+   "notas": [
+    "El conseller de Justícia i Qualitat Democràtica, Ramon Espadaler, assistirà a la preestrena del documental La retirada , una producció que recupera la memòria de l'exili republicà a través de la història familiar de l'actor i exfutbolista francès Éric Cantona i dels seus germans, Jean-Marie i Joël."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "1a2d3542b78e",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -34981,7 +35601,26 @@
    "id": "a08ac6f7f67c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-09",
+   "titulo": "Alejandro Fernández interviene en la cena de Navidad del PP de Barcelona.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "21:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "40efa9cde267",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -35000,7 +35639,26 @@
    "id": "33d24638d331",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Borja Sémper",
+   "cargo": "El portavoz nacional y vicesecretario de Cultura y Deporte",
+   "fecha": "2026-12-09",
+   "titulo": "El portavoz nacional y vicesecretario de Cultura y Deporte, Borja Sémper, es entrevistado en el programa La Brújula de Onda Cero.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "22:15",
+   "lugar": null,
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "18be3bc43419",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "acn",
@@ -35038,7 +35696,7 @@
    "id": "8849db33af67",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -35057,7 +35715,7 @@
    "id": "b0686ccd8e48",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T20:03:47+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -35079,7 +35737,7 @@
    "id": "472203cb1be1",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -35100,7 +35758,7 @@
    "id": "e4504c9e7cf8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35122,7 +35780,7 @@
    "id": "28c40567f52b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T21:50:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35142,9 +35800,47 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "5d55b0e1787f",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "L'Ajuntament d'Igualada i Salut expliquen a l'ACN el desplegament de la prescripció esportiva a l'Anoia",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "Igualada",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4c3c6bb93591",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "L'ACN analitza els assistents a la recepció del Parlament a l'expresident Carles Puigdemont",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "05:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "3631b9da2c01",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "psoe_cef",
@@ -35163,9 +35859,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "3c84c53135ef",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T20:09:11+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -35182,9 +35878,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "1b1c66ea4d20",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -35206,7 +35902,7 @@
    "id": "e6cc38b2dff3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35226,9 +35922,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "440a0a8bb5eb",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -35247,7 +35943,7 @@
    "id": "b2857baa0433",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35267,9 +35963,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "f0c51bb84d65",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35289,9 +35985,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "9b52dd59d555",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35313,9 +36009,9 @@
    "personas_vigiladas": [],
    "relevante": true,
    "id": "4de631509951",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35334,9 +36030,47 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "c9b3d58badf3",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Els majoristes d’aliments frescos de Mercabarna informen de les previsions de venda i tendències de cara a Nadal",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b885864a93a8",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "El Col·legi d’Economistes de Catalunya presentarà en roda de premsa els resultats de l'Enquesta de Situació Econòmica – Tardor 2026",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "3c3c0f883c45",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -35360,7 +36094,26 @@
    "id": "22bf86aaeaf9",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "L'Associació de Càmpings de Girona presenta l'estudi del sector i accions de promoció",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:00",
+   "lugar": "Girona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "5286d85f4d53",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35380,9 +36133,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "a30364d639ce",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35402,9 +36155,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "de2b407a2659",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35424,9 +36177,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "3a395c123671",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -35448,7 +36201,7 @@
    "id": "8936c272b8f0",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35468,9 +36221,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "ba782480581f",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Presentació del projecte del gran parc de ciutat",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:00",
+   "lugar": "Reus",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4f42093d063f",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35490,9 +36262,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "dbdedcb99bdc",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -35515,7 +36287,7 @@
    "id": "1fecce96801f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T14:26:18+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -35538,7 +36310,7 @@
    "id": "a69248b24fe3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -35561,7 +36333,28 @@
    "id": "68a6cd304865",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Presentació de la ruta nova ruta 'La petjada de l'aigua a Tarragona'",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:00",
+   "lugar": "Tarragona",
+   "notas": [],
+   "temas": [
+    "agua"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "bdbd0a8bf997",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35581,9 +36374,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "999c01b13e02",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -35604,7 +36397,26 @@
    "id": "b665138ecc54",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "ACAVE presenta les previsions de viatges pel Nadal i Cap d’Any i una valoració de l’any 2026",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "0ecbcb696a25",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -35628,7 +36440,26 @@
    "id": "7cf1135b328c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Roda de premsa a Mercolleida amb motiu de la XVI edició dels premis PRONOSPORC",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:30",
+   "lugar": "Lleida",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "dda697a7f675",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35648,9 +36479,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "26266b542cea",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35670,9 +36501,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "e3544418ee0a",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35692,9 +36523,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "fc126fb3c263",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35714,9 +36545,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "f63f415afb6e",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35736,9 +36567,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "d8b252507cc5",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -35757,7 +36588,7 @@
    "id": "05ee05dd84c2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35777,9 +36608,66 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "5eaa60b689e4",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Enquesta de satisfacció ciutadana sobre la gestió del govern municipal de Badalona 2026",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Badalona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "7e8231349e78",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Presentació de l’estudi de Verificat d’anàlisi dels discursos polítics",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ae638a38db9c",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "La Direcció General del Patrimoni Cultural i la Parròquia de Santa Maria del Mar presenten els resultats de la restauració arquitectònica culminada recentment a la façana del Fossar de les Moreres",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4d03625ca068",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -35802,7 +36690,7 @@
    "id": "d52921ff499e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -35819,9 +36707,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "8e1c39106352",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Presentació i signatura del protocol d'actuació per al reconeixement i l'impuls de l'àrea urbana de Girona",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Girona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2bd6fa64f01c",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35841,9 +36748,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "af0b40380b01",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35863,9 +36770,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "a3d189a248ab",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35887,9 +36794,9 @@
    "personas_vigiladas": [],
    "relevante": true,
    "id": "f0991c98a7c4",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35909,9 +36816,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "4890e773ef3c",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Protecció Civil organitza el simulacre anual del Plaseqta",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Reus",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "675dd7e161c8",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -35930,7 +36856,7 @@
    "id": "c847dcf777ba",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T12:31:59+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35950,9 +36876,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "45fb7da8a93a",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -35971,7 +36897,7 @@
    "id": "a12b9caf1198",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -35991,9 +36917,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "2170a6480735",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Nausicaa Bonnín i Carlos Cuevas anuncien les nominacions als XIX Premis Gaudí a La Pedrera",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b58cd59a1cd5",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36013,9 +36958,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "79cc8f9476a3",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36035,9 +36980,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "a4be8e8cef33",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36057,9 +37002,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "add041190dcb",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36078,7 +37023,7 @@
    "id": "ed53dfe7aa87",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36098,9 +37043,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "b5072cb4b991",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "La consellera Niubó clou l'acte de presentació sobre les recomanacions de l'ús de la IA en l'entorn educatiu",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "12:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4a05f3f93da1",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36120,9 +37084,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "abe8fd6adbd4",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36144,7 +37108,7 @@
    "id": "d276d0742408",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36164,9 +37128,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "64565c9fb3bf",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36186,9 +37150,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "4fa4ed196c12",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36208,9 +37172,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "ed698a7faf2f",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36230,9 +37194,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "0f73890cb363",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "L'ACN visita el carrer comercial Àngel Guimerà de Manresa després de la seva reforma integral",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "12:00",
+   "lugar": "Manresa",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2b21736680e5",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36253,7 +37236,7 @@
    "id": "43e0494e4bf6",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "psoe_senado",
@@ -36273,9 +37256,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "b97593a63632",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T20:09:11+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36295,9 +37278,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "503d2980efa1",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Presentació de 'La retirada', un documental sobre l’exili republicà, centrat en la història familiar dels avis d’Eric Cantona",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "12:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "39a540d40b79",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36317,9 +37319,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "73f1930a9066",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -36336,9 +37338,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "1256ada93496",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36358,9 +37360,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "0c5b7dc7381e",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -36381,7 +37383,7 @@
    "id": "5ee8ae619026",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36400,7 +37402,45 @@
    "id": "f0292cf2787c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "La consellera Paneque signa el conveni d'adjudicació del nou servei de protecció integral en l'àmbit de l'habitatge",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "14:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "35a69d4ba165",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "El president de la Generalitat, Salvador Illa, es reuneix amb diversos responsables de la Universitat de Harvard i el Massachusetts Institute of Technology (MIT)",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "14:00",
+   "lugar": "Boston",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "35219a827013",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36423,7 +37463,7 @@
    "id": "bf59553886bc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -36446,7 +37486,7 @@
    "id": "6c7c116587e1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T06:05:52+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -36469,7 +37509,7 @@
    "id": "6c6061715f9d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-07T11:54:18+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -36507,7 +37547,7 @@
    "id": "f7994fc89579",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T18:10:48+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36527,9 +37567,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "1d16c513adf6",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -36551,7 +37591,7 @@
    "id": "66f9a74ca12d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -36570,7 +37610,26 @@
    "id": "235794626ee4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T16:33:36+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Manifestació en rebuig a la resolució del TSJC per la retolació en castellà de l'IE El Pi Gros",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "17:00",
+   "lugar": "Sant Cebrià de Vallalta",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "df78b877f489",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36590,9 +37649,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "ba0de5787452",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36611,7 +37670,7 @@
    "id": "5db316100ddc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -36632,7 +37691,7 @@
    "id": "ad5aa637d3a1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T18:10:48+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36652,9 +37711,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "f0a0aae24d72",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36674,9 +37733,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "ee8b108cebf6",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36696,9 +37755,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "882cd7e7aa7c",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36718,9 +37777,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "0009a284e2d7",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -36742,7 +37801,7 @@
    "id": "af25e6911bce",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -36759,9 +37818,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "54adaeb78a90",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Concentració d'entitats en defensa del dret a l'habitatge per denunciar la mort de quatre joves en l'incendi d'un pis",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "19:00",
+   "lugar": "Sant Boi de Llobregat",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2641cf0eb117",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36781,9 +37859,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "b54482f4911f",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36802,7 +37880,7 @@
    "id": "3d84f6971f50",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36822,9 +37900,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "5ac7c2a41827",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-10",
+   "titulo": "Arrels fa recompte de persones que dormen al carrer a Barcelona",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "21:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d8cc843d176c",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-10T06:45:51+00:00",
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -36844,9 +37941,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "083f4f558a25",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-09T21:57:53+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36865,7 +37962,7 @@
    "id": "dcbaa2ccf78a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "moncloa",
@@ -36884,7 +37981,7 @@
    "id": "480857def194",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T20:09:11+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -36906,7 +38003,7 @@
    "id": "903ee94486e4",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -36928,7 +38025,7 @@
    "id": "d5fbf94fdecc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "parlament",
@@ -36947,7 +38044,7 @@
    "id": "0e8d16735874",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T12:31:59+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -36969,7 +38066,7 @@
    "id": "cdf3bfaba03d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -36991,7 +38088,7 @@
    "id": "4062da263ce4",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37013,7 +38110,7 @@
    "id": "1f9e52a6dc82",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37035,7 +38132,7 @@
    "id": "5829e686b5f8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37056,7 +38153,7 @@
    "id": "fb35dcda5008",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37078,7 +38175,7 @@
    "id": "cb838532ea45",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37099,7 +38196,7 @@
    "id": "f185e1433cff",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37121,7 +38218,7 @@
    "id": "2d81996c4b72",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37143,7 +38240,7 @@
    "id": "b36f6fbdeb43",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37165,7 +38262,7 @@
    "id": "10a99b6ad8ad",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37186,7 +38283,7 @@
    "id": "8ccb40b7319e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37209,7 +38306,7 @@
    "id": "5f9c8552a61d",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37231,7 +38328,7 @@
    "id": "1a986575908d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37253,7 +38350,7 @@
    "id": "c8f1974bc45a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37275,7 +38372,7 @@
    "id": "c951d825b01c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37296,7 +38393,7 @@
    "id": "70ffa89f71d6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37318,7 +38415,7 @@
    "id": "17dfb6367b7e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37339,7 +38436,7 @@
    "id": "f611514a1e22",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37360,7 +38457,7 @@
    "id": "2bbd57228af5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37381,7 +38478,7 @@
    "id": "91b7f1d382a3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37402,7 +38499,7 @@
    "id": "d9dfeb8f2f1c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37426,7 +38523,7 @@
    "id": "511dd75d308b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37447,7 +38544,7 @@
    "id": "a8bda7393f37",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37468,7 +38565,7 @@
    "id": "a20e537ed776",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37490,7 +38587,7 @@
    "id": "c778446cfdac",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37511,7 +38608,7 @@
    "id": "ea3607df529a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37532,7 +38629,7 @@
    "id": "da33307454e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37554,7 +38651,7 @@
    "id": "fb43241536f3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37575,7 +38672,7 @@
    "id": "684ddf19933b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37596,7 +38693,7 @@
    "id": "52885beeee68",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37638,7 +38735,7 @@
    "id": "dd95baf55770",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-02T11:13:45+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37659,7 +38756,7 @@
    "id": "f5f8466042a6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37681,7 +38778,7 @@
    "id": "817f3d215458",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37702,7 +38799,7 @@
    "id": "0d4900ef6ac6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37723,7 +38820,7 @@
    "id": "4020eed413ab",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37745,7 +38842,7 @@
    "id": "facf19fa896f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37766,7 +38863,7 @@
    "id": "f441a5fc66e6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37788,7 +38885,7 @@
    "id": "de91fa87b118",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37809,7 +38906,7 @@
    "id": "c1100dbed0e5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37830,7 +38927,7 @@
    "id": "f9e9bf3bffc4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37851,7 +38948,7 @@
    "id": "5ef5ee35fb5c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37872,7 +38969,7 @@
    "id": "6a734a97be5d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37893,7 +38990,7 @@
    "id": "842e717327f0",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37937,7 +39034,7 @@
    "id": "e0690e051fa1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T10:05:10+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37958,7 +39055,7 @@
    "id": "9365a42f5f96",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -37979,7 +39076,7 @@
    "id": "4e9595950ab6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -38000,7 +39097,7 @@
    "id": "9d6d67358b46",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -38022,7 +39119,7 @@
    "id": "6a0d319242ca",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -38043,7 +39140,7 @@
    "id": "bc930f285a03",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -38064,7 +39161,7 @@
    "id": "092d3d511537",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -38085,7 +39182,7 @@
    "id": "f53212390841",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   },
   {
    "fuente": "diba",
@@ -38107,7 +39204,7 @@
    "id": "0eddc5817feb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T06:36:41+00:00",
-   "visto_ultima_vez": "2026-12-09T21:57:53+00:00"
+   "visto_ultima_vez": "2026-12-10T06:45:51+00:00"
   }
  ]
 }
