@@ -1,6 +1,326 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "6b16af51f8cd",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Segunda jornada del tercer y último debate sobre el estado de la región de Castilla-La Mancha de la legislatura, en la que se debatirán y votarán las resoluciones de los grupos parlamentarios. Cortes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "93cc49a976bc",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El Congreso celebra la primera de las dos Jornadas de Puertas Abiertas"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "7c7f7dbaa88e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Fundación Gaspar Torrente, vinculada a CHA, entrega a la presidenta del Congreso, Francina Armengol, el Estatuto de Caspe en su 90 aniversario"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "93def4cc5bb5",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Reunión de la Junta Electoral Central. Congreso"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "29f99c0695af",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": null,
+  "persona": "",
+  "titulo": "LORENZO OLARTE.- El ministro de Política Territorial y Memoria Democrática, Ángel Víctor Torres, asiste al acto de entrega de la Gran Cruz de la Real y Distinguida Orden Española de Carlos III a Lorenzo Olarte, expresidente del Gobierno de Canarias, a título póstumo. Delegación del Gobierno"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "e73591bea417",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El Ministerio de Trabajo publica la estadística de siniestralidad laboral del mes de octubre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "a3629654020f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Fira de Barcelona presenta su balance de actividad durante el año 2026. Recinto Montjuïc"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "f938443f7a92",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La dirección de Ford Almussafes ha convocado a los sindicatos de la factoría valenciana a una nueva reunión para la negociación del expediente de regulación temporal de empleo para 2027. Factoría Ford"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "ba2560bc4874",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Inauguración de la sede del Centro de Fabricación Avanzada para la Automoción, el proyecto impulsado por Mercedes, Gestamp y Mondragón con el apoyo del Gobierno Vasco. Errotaurra"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "0e871bf423a7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Presentación de los principales resultados del IV Informe sobre el estado y evolución de las migraciones y la convivencia intercultural en España 2026 de CONVIVE Fundación CEPAIM. C/ de Juan de Mariana, 5"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "247d3c9cc5bb",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia Provincial de Madrid juzga a una madre y a su pareja acusados de llevarse a sus tres hijos, de entre 10 y 14 años, del centro de menores donde se encontraban ingresados. C/ Santiago de Compostela, 96"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "f566b64cd016",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Última sesión del juicio al autor del triple atropello mortal en diciembre de 2022, cuando conducía ebrio un vehículo de alta gama a más del doble de la velocidad permitida, con la declaración del acusado. Ciudad de la Justicia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "256641885f06",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La fragata Blas de Lezo regresa a su base en Ferrol tras permanecer desplegada en las últimas semanas con una de las agrupaciones navales permanentes de la OTAN. Arsenal Militar"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "e31bbafefe61",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Las fuerzas de seguridad dan detalles sobre un dispositivo contra el tráfico de cocaína en el Puerto de Barcelona. Comisaría de Travessera de les Corts, 321"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "1b4252aa94a7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La embajadora de España ante la Conferencia de Desarme, María Bassols, interviene en el encuentro organizado por el INCIPE 'El desarme en tiempos convulsos'. En línea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "5991c6a0d0d5",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El ministro de la Presidencia, Justicia y Relaciones con las Cortes, Félix Bolaños, inaugura la nueva sede de Fiscalía General del Estado. Paseo de la Castellana, 19"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "dbab3168f161",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La ministra de Defensa en funciones, Margarita Robles, preside el acto de imposición de Cruces al Mérito Militar con distintivo amarillo y blanco a miembros de la Unidad Militar de Emergencias. Base Aérea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "aa7ec7f3557a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El presidente del Consejo General de la Abogacía Española, Salvador González, informa en rueda de prensa de un asunto de interés para los abogados jóvenes. Paseo de Recoletos, 13"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "a705580f302a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Asamblea general promovida por el comité de huelga de la educación pública no universitaria de la Comunidad de Madrid. CCOO (C/Lope de Vega, 38)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "95504694b438",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La Asociación Española del Fundraising (AEFr) presenta el Perfil del donante 2026 en el marco del encuentro 'El estado del fundraising en España' sobre la captación de fondos. C/Aravaca, 22"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "f2c6c6e107d3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La reina Letizia y la reina Sofía presiden el acto organizado con motivo del 40 aniversario de FAD Juventud. Palacio Real de El Pardo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "17e02f6e6388",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El emprendedor mexicano Lucio Usobiaga mantiene un encuentro con la prensa antes de recoger el Basque Culinary World Prize 2026. Basque Culinary Center"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "20329c0583ee",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Presentación de la nueva plataforma de arte y cultura The New Renaissance, impulsada por Sarah Roselló, fundadora de Be Art. Museo Thyssen"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "378844ba3064",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El actor Ginés García Millán y Benito Rabal presentan el documental '200 vidas. Paco Rabal', sobre el padre del cineasta aguileño. Ayuntamiento"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "3f891d14909d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Presentación de una talla de la Virgen de la Concepción, atribuida a la escuela española del siglo XVIII y que se incorpora al Museo de La Rioja. C/San Agustín, 23"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "cd174aa01a14",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "El Premio Adonáis de Poesía celebra su 80 edición. Biblioteca Nacional"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "56a275daa45d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "La actriz Beatriz Arjona y el actor Pablo Gómez-Pando desvelarán las finalistas de la sexta edición de los Premios Carmen, que concede la Academia de Cine de Andalucía. Diputación Provincial de Sevilla"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "50bdaeff8cae",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El actor y dramaturgo Rafael Álvarez El Brujo pone en escena su nueva obra 'La segunda venida de Cristo o El yoga de Jesús'. Teatro de las Esquinas"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "4280b01b97d8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Cristina y Amparo Llanos, de Dover, participan en las primeras jornadas 'Mujeres y libros' para compartir su recorrido creativo desde la música hasta la literatura. Auditorio Príncipe Felipe"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "9996cf17be11",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Concierto de Love of Lesbian. Roig Arena"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "0105c2dd09b9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Concierto de Hens para presentar en directo 'Una mudanza', su tercer álbum de estudio. Roig Arena (Sala Auditorio)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T22:06:52+00:00",
+  "id": "0388a9ffd34a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-11",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "Los Gofiones y Los Sabandeños se reúnen en un concierto de Navidad organizado por le Ayuntamiento de Telde. Plaza de San Juan"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T20:24:29+00:00",
   "id": "c8a8d57dd7c8",
   "fuente": "moncloa",
@@ -4710,349 +5030,5 @@
   "hora": "12:00",
   "persona": "Juan Espadas",
   "titulo": "Juan Espadas: asiste a la recepción con motivo del Día de la Constitución (Salón de Pasos Perdidos). Congreso de los Diputados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "93533261de87",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-06",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El secretario general del Grupo Parlamentario Socialista y senador autonómico vasco, Alfonso Gil, la vicepresidenta segunda de la Mesa de la Diputación Permanente del Senado y senadora por La Rioja, Concha Andreu Rodríguez, asisten al acto de Izado solemne de la Bandera Nacional y posterior desfile (Carrera de San Jerónimo)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "f3ced80ef9a7",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-06",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "asisten a la recepción con motivo del Día de la Constitución (Salón de Pasos Perdidos). Congreso de los Diputados"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "3381ea3b5e05",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació de la programació del «Barcelona Festival de Nadal 2026»"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T10:04:28+00:00",
-  "id": "eb492d92e1e3",
-  "fuente": "parlament",
-  "fecha": "2026-12-04",
-  "hora": "09:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, es reuneix amb Carles Puigdemont, cent trentè president de la Generalitat i diputat del Parlament"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-04T10:04:28+00:00",
-  "id": "eb1e06819f9d",
-  "fuente": "diba",
-  "fecha": "2027-03-09",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 1a edició",
-  "antes": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-04T10:04:28+00:00",
-  "id": "6a0d319242ca",
-  "fuente": "diba",
-  "fecha": "2027-03-16",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 2a edició",
-  "antes": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-04T10:04:28+00:00",
-  "id": "b36f6fbdeb43",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'",
-  "antes": {
-   "hora": "10:00",
-   "lugar": "Espai Ildefons Cerdà. Can Serra, seu central de la Diputació de Barcelona (Rambla de Catalunya, 126) de Barcelona, Barcelona"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Espai Ildefons Cerdà. Can Serra, seu central de la Diputació de Barcelona (Rambla de Catalunya, 126) de Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-04T10:04:28+00:00",
-  "id": "4279eab85db7",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-04",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Laia Bonet presenta els nous paviments sostenibles del repte ‘La secció de carrer del segle XXI’"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-04T10:04:28+00:00",
-  "id": "d2ef4e51f320",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-04",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Acte de col·locació de la primera pedra del nou equipament de l’Institut Escola Cal Maiol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "78455e62e77f",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "08:30",
-  "persona": "Salvador Illa",
-  "titulo": "Taula del Pacte de Salut Mental."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "6c3d0af0bc65",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "10:50",
-  "persona": "Salvador Illa",
-  "titulo": "Dia Internacional de les Persones amb Discapacitat."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "9b28cb061daf",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "12:30",
-  "persona": "Salvador Illa",
-  "titulo": "Reobertura Museu Arqueològic de Tàrraco."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "2034ed6c6b2c",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "17:00",
-  "persona": "Salvador Illa",
-  "titulo": "Reunió del Patronat de la Muntanya de Montserrat."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "754664c829db",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "09:10",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero fa una visita institucional a Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "b9247d311a4d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "09:15",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández és entrevistada per la periodista Ariadna Oltra al programa 'Els matins' de TV3."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "0cb7f281ad02",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "09:30",
-  "persona": "Miquel Sàmper",
-  "titulo": "Els consellers Sàmper i Vila intervenen en la presentació del Pla de treball de la Comissió per a l'Impuls del Català en el Món del Treball."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "d9aaec02cd91",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "10:00",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch intervé al XVII Fòrum Euromed."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "c7e0b0063b87",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "10:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque obre la presentació del Balanç Energètic de Catalunya ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "830186511b9d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "10:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor inaugura la jornada commemorativa del 25N."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "bac77a97850b",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "10:50",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó col·loca la primera pedra de l'Institut Escola Cal Maiol."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "6f5332027ce7",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "11:30",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pane clou el III Congrés Català de Gestió Clínica i Sanitària."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "d5e2f6255aeb",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "11:35",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat presenta el projecte del futur edifici Montilivi Central de la UdG."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "19de280911d6",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "12:00",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch intervé en el lliurament del Premi Ernest Udina a la Trajectòria Europeista 2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "4820ec90c894",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "12:00",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó visita el Centre de Formació d'Adults Concepció Arenal."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "156e10449b96",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "12:30",
-  "persona": "Miquel Sàmper",
-  "titulo": "El conseller Sàmper fa una visita institucional a Lleida."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "f5366e83d0c8",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "13:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler clou la jornada 25N: Dia Internacional per a l'Eliminació de la Violència contra les Dones."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "bd5c104633cc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "13:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig visita Recuits I Formatges Nuri C.B."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "e292e605fa19",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "13:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque presenta el projecte de la variant de Sarral ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "814f326e31b7",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "15:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque presideix l'acte d'adhesió de Senan a l'Acord nacional per a l'Agenda 2030."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "4f6cec07279d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "16:15",
-  "persona": "Albert Dalmau",
-  "titulo": "El conseller Dalmau presideix la reunió de la Comissió Bilateral Generalitat - Conselh Generau d'Aran."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "11dd680f3217",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque assisteix al lliurament del II Premi Feliu Matamala."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "7e3761f3af5e",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El conseller Vila participa en el lliurament dels Premis SAGA."
  }
 ]
