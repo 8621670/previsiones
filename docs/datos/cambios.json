@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-10T16:38:12+00:00",
+  "id": "f23be3d59e92",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Laia Bonet fa balanç de Barcelona 2026, Capital Mundial de l’Arquitectura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T16:38:12+00:00",
+  "id": "0f4220394a4a",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Jaume Collboni participa a la presentació del balanç de l’exercici 2025 de Fira de Barcelona"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T14:56:02+00:00",
   "id": "2828f8372e03",
   "fuente": "parlament",
@@ -5034,25 +5054,5 @@
   "hora": "11:35",
   "persona": "",
   "titulo": "La consellera de Recerca i Universitats, Núria Montserrat, presenta el projecte del futur edifici Montilivi Central de la UdG"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "112da4715b6e",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "12:15",
-  "persona": "",
-  "titulo": "El president de l'Aragó, Jorge Azcón, visita el monestir de Santa Maria de Sixena"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "2e03c913c0a4",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "El ministre de Cultura en funcions, Ernest Urtasun, i el president de la Generalitat, Salvador Illa, participen en l'acte de reobertura del Museu Arqueològic de Tàrraco"
  }
 ]
