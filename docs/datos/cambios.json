@@ -1,6 +1,166 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "c8a8d57dd7c8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "09:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en la reunión del ECOFIN, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "6722528e6ed3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "09:30",
+  "persona": "Sara Aagesen",
+  "titulo": "Participa en el Consejo Europeo de Medio Ambiente, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "8b7ab133e046",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Inaugura la nueva sede de Fiscalía General del Estado, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "d7c339eff269",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "Margarita Robles",
+  "titulo": "Preside el acto de imposición de Cruces al Mérito Militar con distintivo Amarillo y Blanco a miembros de la Unidad Militar de Emergencias en las instalaciones del Cuartel General de la UME en la Base Aérea de Torrejón (Madrid)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "c732daca264c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Asiste al acto de entrega de la Gran Cruz de la Real y Distinguida Orden Española de Carlos III a Lorenzo Olarte, expresidente del Gobierno de Canarias, a título póstumo, en la sede de la Delegación del Gobierno en Canarias."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "3ec6fdd9cd38",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": null,
+  "persona": "Sira Rego",
+  "titulo": "Viaja a la República Federal de Alemania."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "1fcf9cd209cc",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "10:30",
+  "persona": "Sira Rego",
+  "titulo": "Interviene en un coloquio, en la Sala Europasaal del Parlamento Federal alemán, en Berlín."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "90a02e8db8c2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "13:00",
+  "persona": "Sira Rego",
+  "titulo": "Interviene en una rueda de prensa, en el Parlamento Federal alemán, en Berlín."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "1815cae74299",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, els Comuns i la CUP-DT amb el comitè d'empresa de Vicens Vives"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "4564d5cf29d9",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i amb l'Associació Entrepobles sobre la protecció i l'enfortiment de les persones defensores dels drets humans"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "945255ee2f3a",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita les instal·lacions de Comexi Group"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "eba1e8a76ffa",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "19:10",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, fa una visita institucional a l'Ajuntament de Llers"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "2828f8372e03",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb el comitè d'empresa de Vicens Vives"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "f7994fc89579",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i amb Entrepobles sobre la protecció i l'enfortiment de les persones defensores dels drets humans"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "164536bae2bf",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita Comexi Group"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-10T20:24:29+00:00",
+  "id": "f32a589e970e",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "19:10",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita l'Ajuntament de Llers"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T18:26:25+00:00",
   "id": "d7efba6fb96c",
   "fuente": "parlament",
@@ -4894,165 +5054,5 @@
   "hora": "19:00",
   "persona": "",
   "titulo": "El conseller Vila participa en el lliurament dels Premis SAGA."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "78d8a47e4b34",
-  "fuente": "generalitat",
-  "fecha": "2026-12-03",
-  "hora": "19:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix a la jornada de competició de les Cupra FIP Finals Tarragona de pàdel."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-04T08:32:05+00:00",
-  "id": "8c58a08f2599",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Jaume Collboni és entrevistat al programa «Hoy por Hoy»"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "690d77eccc07",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN publica un reportatge sobre previsions turístiques pel Pont de la Puríssima a les zones de costa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "bba6c7405cc7",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "04:30",
-  "persona": "",
-  "titulo": "L'ACN entrevista l'artista Xicu pel seu nou EP 'dius que tens fred i que tens son'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "6b8fd997e004",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "05:00",
-  "persona": "",
-  "titulo": "L'ACN visita el jaciment arqueològic de la reoberta cova del Calvari"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "5e8954156da0",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "El president de la Generalitat encapçala la 6a reunió de la Taula del Pacte Nacional de Salut Mental"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "b0bd54940076",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "L'INE publica l'estadística de preus de l'habitatge"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "4d1c4ee32665",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Vaga dels vigilants de seguretat de l’aeroport del Prat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "977ec9313d05",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "L'ACN publica un reportatge sobre previsions turístiques pel Pont de la Puríssima a les zones de muntanya de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "1819326b0e82",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "L'INE publica l'estadística d'execucions hipotecàries"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "73630d9f2b56",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Presentació del Pla de treball de la Comissió per a l'Impuls del Català en el Món del Treball en el marc del Consell del Diàleg Social"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "e3b2249816c5",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La consellera Sílvia Paneque inaugura la jornada ‘Transició energètica en evolució: diagnosi oportunitats i reptes regulatoris’ de l’ICAEN"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "fe925924cd8e",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Manifestació del col·lectiu de les VTC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "b39072fe7c4d",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "10:15",
-  "persona": "",
-  "titulo": "El conseller d'Agricultura, Òscar Ordeig, visita la confraria de Roses i valora la proposta de noves retallades dels dies de pesca"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "5682f28b80e7",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Generalitat, l'Ajuntament i la multinacional Amazon presenten el projecte per restaurar el Rec del Molí"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "66a0fb3f2153",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "10:35",
-  "persona": "",
-  "titulo": "Acte de col·locació de la primera pedra del nou equipament de l'Institut Escola Cal Maiol"
  }
 ]
