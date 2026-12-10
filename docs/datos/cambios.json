@@ -1,6 +1,36 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-10T14:56:02+00:00",
+  "id": "2828f8372e03",
+  "fuente": "parlament",
+  "fecha": "2026-12-10",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb el comitè d'empresa de Vicens Vives"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-10T14:56:02+00:00",
+  "id": "308c12eee84d",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-11",
+  "hora": "18:30",
+  "persona": "Txema Oleaga Zalvidea",
+  "titulo": "El senador por Bizkaia, Txema Oleaga Zalvidea, asiste a la XII Edición de los Premios por la Igualdad Lentxu Rubial, organizada por la Fundación Ramón Rubial (Fundación de Trabajadores de la Siderurgia Integral `Alhóndiga Municipal´, c/ Murrieta, 6-10). Barakaldo (Bizkaia)"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-10T14:56:02+00:00",
+  "id": "5ee8ae619026",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-10",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "L’alcalde explica noves mesures d’escut social a Barcelona"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T12:33:24+00:00",
   "id": "237165f3aa51",
   "fuente": "parlament",
@@ -5024,35 +5054,5 @@
   "hora": "12:30",
   "persona": "",
   "titulo": "El ministre de Cultura en funcions, Ernest Urtasun, i el president de la Generalitat, Salvador Illa, participen en l'acte de reobertura del Museu Arqueològic de Tàrraco"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "3bb4ed4a747a",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Visita de premsa al 32 MANGA Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "87455c40716b",
-  "fuente": "acn",
-  "fecha": "2026-12-04",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Reunió de la comissió bilateral entre la Generalitat i el Conselh Generau d'Aran"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T05:59:48+00:00",
-  "id": "8e8fdfaa0972",
-  "fuente": "pp",
-  "fecha": "2026-12-03",
-  "hora": "09:20",
-  "persona": "Ester Muñoz",
-  "titulo": "La portavoz del GPP en el Congreso, Ester Muñoz, es entrevistada en el programa Espejo Público en Antena 3."
  }
 ]
