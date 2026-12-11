@@ -1,6 +1,96 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "8dc621f04427",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-12",
+  "hora": "11:45",
+  "persona": "",
+  "titulo": "L’alcalde rep el guardó de Firaire d’Honor 2026 de la Fira de Santa Llúcia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "880bd30d94cb",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-12",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "Jaume Collboni participa en el dinar de Nadal de la Fundació Amics de la Gent Gran"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "c8b4eea08968",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-13",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "L’alcalde participa en la cloenda de Barcelona 2026, Capital Mundial de l’Arquitectura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "1d45335ab904",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-14",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Jaume Collboni i Carmen Zapata participen al Plenari del Consell de la Nit de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "76e8dffdcbd6",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-14",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Lliurament dels guardons pel 27è Premi Comerç de Barcelona"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "1fcf9cd209cc",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "10:30",
+  "persona": "Sira Rego",
+  "titulo": "Interviene en un coloquio, en la Sala Europasaal del Parlamento Federal alemán, en Berlín."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "90a02e8db8c2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": "13:00",
+  "persona": "Sira Rego",
+  "titulo": "Interviene en una rueda de prensa, en el Parlamento Federal alemán, en Berlín."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "51f19f9d9110",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "Sara Belbeida participa en la cloenda de l’exposició «10 anys de Pla de Barris»"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-11T16:29:00+00:00",
+  "id": "3ec6fdd9cd38",
+  "fuente": "moncloa",
+  "fecha": "2026-12-11",
+  "hora": null,
+  "persona": "Sira Rego",
+  "titulo": "Viaja a la República Federal de Alemania."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-11T14:46:24+00:00",
   "id": "9c6a68f3fc14",
   "fuente": "ajbcn",
@@ -4948,95 +5038,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "Ponència: Proposició de llei de protecció i promoció de la salut mental infantil i juvenil a Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "a61e8c11d667",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Ponència: Proposició de llei de modificació de la Llei 12/2015, de cooperatives"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "5e12653e08da",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió d'Interior i Seguretat Pública"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "de9edded87b8",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió de Cultura"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "8a0c71601e66",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió de Transició Ecològica"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "15228f220eb0",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió de la Infància"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "8323250b4c17",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Acte de lliurament de la Medalla d'Honor del Parlament de Catalunya, en la categoria d'or, a Pere Portabella, Pilarín Bayés, l'Associació Catalana de Persones Ex-preses Polítiques del Franquisme, l'Associació Pro-Memòria als Immolats per la Llibertat a Catalunya i el Centre Excursionista de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "b2857baa0433",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Ponència: Proposta per a presentar a la Mesa del Congrés dels Diputats la Proposició de llei de modificació del Reial decret legislatiu 8/2015, pel qual s'aprova el text refós de la Llei general de la Seguretat Social"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "a69248b24fe3",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió de Justícia i Qualitat Democràtica"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "68a6cd304865",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió de Salut"
  }
 ]
