@@ -1,6 +1,36 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-11T14:46:24+00:00",
+  "id": "9c6a68f3fc14",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-12",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "Jordi Valls participa a la descoberta de la placa en memòria de l’antic tramvia Horta-Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T14:46:24+00:00",
+  "id": "476602dfd578",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-12",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Jordi Valls intervé a la presentació del llibre ‘Memòria de botigues i oficies que han fet barri. La Dreta de l’Eixample’"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T14:46:24+00:00",
+  "id": "7f65ae9b9ed9",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-14",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Jaume Collboni i Sílvia Paneque presenten l’estratègia d’intercanviadors de bus interurbà"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-11T12:21:53+00:00",
   "id": "1a8aa37c5730",
   "fuente": "parlament",
@@ -5008,35 +5038,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "Comissió de Salut"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "6c7c116587e1",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió d'Unió Europea i Acció Exterior"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "af6f7722126b",
-  "fuente": "acn",
-  "fecha": "2026-12-07",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN visita les obres per renovar íntegrament la via del Funicular de Gelida"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "a6ac95fd2b24",
-  "fuente": "acn",
-  "fecha": "2026-12-07",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN entrevista Oriol Paulo, director de 'En nombre de otro'"
  }
 ]
