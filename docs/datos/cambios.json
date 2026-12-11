@@ -1,6 +1,566 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "da3dcfe1e0f4",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "08:00",
+  "persona": "Salvador Illa",
+  "titulo": "(14.00 hora catalana) Trobada amb empresaris del sector de les ciències de la vida."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "3207417d73dd",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "09:30",
+  "persona": "Salvador Illa",
+  "titulo": "(15.30 hora catalana) Reunió amb el vicerector del MIT."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "101ce0f02e46",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "10:30",
+  "persona": "Salvador Illa",
+  "titulo": "(16.30 hora catalana) Reunió amb el MIT Media Lab."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "b442099188f1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "14:00",
+  "persona": "Salvador Illa",
+  "titulo": "(20.00 hora catalana) Reunió amb el degà de la Harvard Business School."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "19ecb21f1f15",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "(23.00 hora catalana) Reunió amb el Harvard Institute for Quantitative Social Science ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "cdc70c1de58d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "09:30",
+  "persona": "Raúl Moreno Montaña",
+  "titulo": "El conseller Moreno assisteix a la III Trobada anual d'entitats membres de la Fundació iSocial."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "7ba676724b79",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "09:30",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor inaugura la jornada 'Salut mental i drets humans: l'impacte de les discriminacions'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "1bd776b6fa28",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "09:45",
+  "persona": "Albert Dalmau",
+  "titulo": "El conseller Dalmau fa una visita institucional a Girona i a Camprodon."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "73db68ff0f80",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "10:00",
+  "persona": "Olga Pané Mena",
+  "titulo": "La consellera Pané compareix davant de la Comissió de Salut."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "63c5bf7b1039",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "10:15",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig assisteix a la posada de la primera pedra de la nova planta NIPRO."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "983a6c98b759",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "10:30",
+  "persona": "Raúl Moreno Montaña",
+  "titulo": "El conseller Moreno assisteix a l'Assemblea General de La Unió."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "b9ae58413ec9",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "10:30",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor participa en Comissió Nacional per a una intervenció coordinada contra les Violències Masclistes (CNVM)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "435bcca55ff6",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "11:00",
+  "persona": "Alícia Romero",
+  "titulo": "La consellera Romero continua el seu viatge institucional a Brussel·les ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "fb1fd5e7341d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "11:30",
+  "persona": "Núria Montserrat",
+  "titulo": "La consellera Montserrat viatja a Boston en una visita institucional."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "32609f3e3686",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "12:00",
+  "persona": "Raúl Moreno",
+  "titulo": "El conseller Moreno participa en la presentació del nou model i imatge del Carnet Jove."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "be010f583b2f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "12:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó clou la presentació sobre les recomanacions de l'ús de la IA en l'entorn educatiu."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "d714f680e6eb",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "14:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque signa el conveni d'adjudicació del nou servei de protecció integral en l'àmbit de l'habitatge ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "7db19e717110",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "15:30",
+  "persona": "",
+  "titulo": "El conseller Vila visita Perpinyà."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "9b773d860efb",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "15:45",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig assisteix a la cloenda del dinar amb motiu de la XVI edició dels Premis Pronosporc."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "f33f1167ff76",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "16:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a la cerimònia de jura o promesa i Imposició de toga als nous col·legiats del Col·legi de Graduats Socials."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "7b8b5a7c9b02",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "16:35",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor inaugura el 18è aniversari de l'Observatori contra l'LGTBI-fòbia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "09b70a82eeca",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "17:45",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig participa en el segon acte de la gira territorial de la futura Llei de l'Alimentació de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "6f9e31c094c0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "17:45",
+  "persona": "Núria Parlon",
+  "titulo": "La consellera Parlon participa en l'acte de nomenament dels nous sergents i sergentes del Cos de Mossos d'Esquadra."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "6dbc6d6be321",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "18:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler inaugura l'exposició 'Així és la guerra… Diaris personals de combatents (1936-1939)'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "a6621d6d8b0c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "19:30",
+  "persona": "Raúl Moreno Montaña",
+  "titulo": "El conseller Moreno assisteix a la gala dels 40 anys del Carnet Jove."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "f0f89f8c3387",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "20:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a la preestrena del documental 'La retirada'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "245ad0770ae1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-10",
+  "hora": "20:00",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor assisteix al Concert de Nadal dels cònsols del 'Grupo de Visegrado' a Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "ce9c6d2d5869",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "La consellera Paneque visita el nou pont de la C-38 entre Sant Pau de Segúries i Camprodon"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "fe8b5ffc3111",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Roda de premsa de presentació dels resultats de la 5a edició de l’enquesta “El talent té edat?” de la Fundació Pimec"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "6d4ed036913f",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Roda de premsa Euroconstruct Hivern 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "add67f928dd2",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Primer dia de la temporada d'esquí a l'estació de Masella"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "fbb9c390290e",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El Govern presenta el programa d'educació alimentària 'Tothom a taula'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "aad6279463d0",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació del balanç de l’exercici 2026 de Fira de Barcelona i previsions per al 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "ede3fe6e1e64",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Cecot presenta eines per prevenir la discriminació LGBTI+ a les empreses i promoure entorns laborals més inclusius"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "da3ae91d2e4c",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Seguiment de la vaga del personal de les biblioteques a Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "f5484aee11d9",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La consellera d'Interior, Núria Parlon, visita els terrenys de la futura comissaria de la policia local"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "20825fd71929",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Presentació del desplegament de 400 nous sensors de qualitat arreu del sistema operatiu del Consorci d'Aigües de Tarragona (CAT)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "154cc8199d44",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Inauguració de la Unitat d’Investigació Clínica (UIC) de l'IRB CatSud"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "c6ac5498de93",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Presentació de la Llei de reconeixement i reparació de les víctimes que han sofert vulneracions de drets en contextos de motivació política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "b2fb6c48a2d4",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Presentació de la proposta per al pressupost municipal de Girona del 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "02c94b75982f",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "La consellera de Territori, Sílvia Paneque, visita l'inici de les obres del nou enllaç entre l'N-260 i la C-26"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "f05a555a2a82",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "15:30",
+  "persona": "",
+  "titulo": "El president de la Generalitat, Salvador Illa, es reuneix amb la governadora de Massachusetts, Maura Healy (hora catalana)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "35a09deacca6",
+  "fuente": "acn",
+  "fecha": "2026-12-11",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Presentació del pessebre tradicional de les Cotxeres de l'Ajuntament de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "c0c16ea8a424",
+  "fuente": "diba",
+  "fecha": "2027-04-09",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Lliçà d'Amunt: taller per a famílies d’habilitats educatives en el bon ús de les pantalles"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "1ed86e6c46f3",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "09:30",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la inauguración del I Congreso Internacional de Quesos Asturianos."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "9aa96e80d368",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "09:30",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en la segunda jornada del Debate sobre el Estado de la Región."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "51f13942be8c",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "12:20",
+  "persona": "Ignacio Dancausa",
+  "titulo": "El presidente de NNGG, Ignacio Dancausa, interviene en el programa En boca de todos de Cuatro."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "9898e83cebcc",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Álvaro Queipo asiste junto a la Vicealcaldesa de Gijón, Ángela Pumariega, al izado de la gran bandera de España."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "416638906f9f",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "18:00",
+  "persona": "Alejandro Fernández",
+  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, asiste a la presentación del libro de la presidenta de la comunidad de Madrid, Isabel Díaz Ayuso."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "4c3c7bbc9f40",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Álvaro Queipo y Ángela Pumariega asisten a la II gala de los Premios Gijón Social"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "5e5b678eb652",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Paco Núñez participa en el encuentro de afiliados del PP de Puertollano."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "5019b3a9235d",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Alejandro Fernández participa en el encuentro navideño del PP de la localidad."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "642f5d8992a5",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "21:00",
+  "persona": "Cuca Gamarra",
+  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, asiste a la cena de Navidad del PP de La Rioja."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "6c5c9e8ca7ad",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "Álvaro Queipo y el senador electo, Silverio Argüelles participan en el tradicional encuentro navideño de Llanera."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "85f39f6916f3",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "Paco Núñez participa en el encuentro de Navidad del PP de Almagro."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T06:34:37+00:00",
+  "id": "b6c020236df0",
+  "fuente": "pp",
+  "fecha": "2026-12-10",
+  "hora": "22:30",
+  "persona": "",
+  "titulo": "Paco Núñez participa en el encuentro de afiliados y simpatizantes."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-10T22:06:52+00:00",
   "id": "6b16af51f8cd",
   "fuente": "infobae_efe",
@@ -4470,565 +5030,5 @@
   "hora": null,
   "persona": "José Manuel Albares",
   "titulo": "Viaja al Estado de Catar​​."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T19:45:30+00:00",
-  "id": "fe1575f54869",
-  "fuente": "moncloa",
-  "fecha": "2026-12-06",
-  "hora": "09:30",
-  "persona": "José Manuel Albares",
-  "titulo": "Participa en la 24ª edición del Foro de Doha, bajo el lema 'Redefining global trust', en el Sheraton Grand Doha."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "af25e6911bce",
-  "fuente": "diba",
-  "fecha": "2026-12-10",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Europa 2050: Quin món volem d'aquí a 25 anys?"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "d5fbf94fdecc",
-  "fuente": "diba",
-  "fecha": "2026-12-11",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Inauguració de l’exposició 'Univers Cerdà, més enllà de l’Eixample' a Centelles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "156dcf61b36f",
-  "fuente": "diba",
-  "fecha": "2026-12-04",
-  "hora": null,
-  "persona": "",
-  "titulo": "Jornada Gestió d’Emergències Municipals i Protecció Civil: Espai d’experiències"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "f9e9bf3bffc4",
-  "fuente": "diba",
-  "fecha": "2027-03-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Arrencada del Gestor d'expedients a l'Ajuntament del Brull"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "8ccb40b7319e",
-  "fuente": "diba",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament de Folgueroles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "5ef5ee35fb5c",
-  "fuente": "diba",
-  "fecha": "2027-03-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Arrencada del Gestor d'expedients a l'Ajuntament de Vilanova de Sau"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "662912161bd5",
-  "fuente": "diba",
-  "fecha": "2026-12-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Arrencada del Gestor d'expedients a l'Ajuntament de Folgueroles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "f185e1433cff",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament del Brull"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "1f22d531e5b8",
-  "fuente": "diba",
-  "fecha": "2026-12-03",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament de Vilanova de Sau"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "9705ee556b14",
-  "fuente": "diba",
-  "fecha": "2026-12-03",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Convocatòria Comissió d'Ordenació del Sistema Educatiu"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "de5f388ee867",
-  "fuente": "diba",
-  "fecha": "2026-12-02",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Reunió Zona Governança Educativa El Prat de Llobregat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "4dc4f14ac102",
-  "fuente": "diba",
-  "fecha": "2026-12-03",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Presentació guia mesures d'accessibilitat econòmica Aliança 360"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "165b9ef48b39",
-  "fuente": "diba",
-  "fecha": "2026-12-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Reunió Comissió Mixta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "6a734a97be5d",
-  "fuente": "diba",
-  "fecha": "2027-03-04",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Curs: La seguretat alimentària municipal per a nous tècnics de Salut Pública. Nocions bàsiques"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "a8bda7393f37",
-  "fuente": "diba",
-  "fecha": "2027-02-03",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Curs: Planificació i gestió del control de plagues urbanes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "1a986575908d",
-  "fuente": "diba",
-  "fecha": "2026-12-17",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Segona sessió del Cicle 'La reacció democràtica'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "e6cc38b2dff3",
-  "fuente": "diba",
-  "fecha": "2026-12-10",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Resultats de la 18a edició del Cercle de Comparació Intermunicipal dels Serveis Locals d'Ocupació"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T09:50:51+00:00",
-  "id": "54b51b9e9393",
-  "fuente": "diba",
-  "fecha": "2026-12-02",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "Presentació de la segona fase del Pla Zonal als municipis de la província"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "34204669f0f6",
-  "fuente": "generalitat",
-  "fecha": "2026-12-04",
-  "hora": "10:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque presenta el projecte del nou parc solar a l'antic abocador de Puigpalter."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "eb12781e17aa",
-  "fuente": "generalitat",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó visita el Manga Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "3955c9c0726d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix a la inauguració del Pavelló Ciutat de Castelldefels."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "8634865b9d8d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-04",
-  "hora": "12:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera GI-643 entre Parlavà i Serra de Daró."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "d04b6e405d3c",
-  "fuente": "acn",
-  "fecha": "2026-12-05",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN parla amb l'Ajuntament de Linyola sobre la recuperació del 'caganer més gran del món'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "b023764b8ddc",
-  "fuente": "acn",
-  "fecha": "2026-12-05",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "L'ACN visita els treballs d'exhumació de soldats republicans morts durant la Guerra Civil a Castellbisbal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "c46b1d4073ef",
-  "fuente": "acn",
-  "fecha": "2026-12-05",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La consellera Paneque presenta el projecte del nou parc solar a l'antic abocador de Puigpalter"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "7d26b13c6d4d",
-  "fuente": "acn",
-  "fecha": "2026-12-05",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L'ACN visita el Mercat Medieval de Vic"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "39b280102430",
-  "fuente": "acn",
-  "fecha": "2026-12-05",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Comitè Federal del PSOE"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "e8cbf11d83d8",
-  "fuente": "acn",
-  "fecha": "2026-12-05",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "L'ACN visita el 32 Manga Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "d930443d7674",
-  "fuente": "acn",
-  "fecha": "2026-12-05",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "L'ACN visita el REC, Festival Internacional de Cine de Tarragona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "fb4d6163367e",
-  "fuente": "pp",
-  "fecha": "2026-12-04",
-  "hora": "11:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, junto a la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, visita la localidad de Urda."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "c3c35719ee32",
-  "fuente": "pp",
-  "fecha": "2026-12-04",
-  "hora": "12:30",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, participa en un encuentro navideño del partido."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "f8edf2251cb5",
-  "fuente": "pp",
-  "fecha": "2026-12-04",
-  "hora": "13:30",
-  "persona": "Beatriz Llaneza",
-  "titulo": "El presidente del PP de Asturias Álvaro Queipo, y la secretaria general del partido, Beatriz Llaneza, participan en un acto con afiliados."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "0079dd53a0f6",
-  "fuente": "pp",
-  "fecha": "2026-12-04",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Núñez asiste al encuentro de Tercera RFEF entre el CD Illescas y el CD Marchamalo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "e60353ad2cb6",
-  "fuente": "pp",
-  "fecha": "2026-12-04",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Queipo y Llaneza participan en el tradicional encuentro de Navidad con afiliados del Valle del Oso."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-05T05:57:45+00:00",
-  "id": "3b4e1b4325c4",
-  "fuente": "pp",
-  "fecha": "2026-12-04",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Núñez interviene en la presentación del libro ‘La semilla del girasol’ de Fernando Novalbos."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "7a0469ac121c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Comité Federal del PSOE. Calle Ferraz"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "0651fcd79242",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, visita Urda para llevar distintas actividades de Navidad y es recibida en el Ayuntamiento por el alcalde, Manuel Galán, y la presidenta de la Diputación de Toledo, Concepción Cedillo. Ayuntamiento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "084ee3fe8918",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": null,
-  "persona": "",
-  "titulo": "Podem Catalunya reúne a su consejo ciudadano autonómico en Barcelona para analizar los resultados de las elecciones generales y preparar la estrategia de cara a las municipales de 2027. Sede de Podem Catalunya (C/ Joanot Martorell, 24)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "55813403834d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": null,
-  "persona": "",
-  "titulo": "Manifestación convocada por Euskal Herriko Kontseilu Sozialista (EHKS) \"en defensa del socialismo y de la autodeterminación de la clase trabajadora vasca\""
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "f641815b601b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Segunda jornada de la 61 Durangoko Azoka"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "9da50a979415",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "UIE y UIBE firman un acuerdo para crear el primer Instituto Confucio de Galicia. Sede Afundación. Cantón Grande, 8"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "1bebd299bf81",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La concejala de Participación y Acción Vecinal y Pedanías de València, Julia Climent, y el concejal de Acción Cultural, José Luis Moreno, asisten a la inauguración del Monumento a los Voluntarios y Voluntarias de la DANA. Plaza de la Iglesia de la Mare de Déu de Gràcia. Avenida Real de Madrid, 16. La Torre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "b07be4fb5704",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": null,
-  "persona": "",
-  "titulo": "Festival Mangafest Sevilla 2026. Del 5 al 7 de diciembre. FIBES"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "dfededbf5e60",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": null,
-  "persona": "",
-  "titulo": "Barakaldo acoge este puente el Campeonato de España de Cubo de Rubik más grande de la historia con 340 participantes de 33 países. Polideportivo Lasesarre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "de700660975e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El 32 Manga Barcelona abre sus puertas este sábado, en una edición que se celebrará hasta el próximo día 8 y por la que pasarán figuras destacadas de la animación japonesa. Fira de Barcelona Gran Via"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "1c063f62888d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "La Acadèmia Valenciana de l'Audiovisual (AVAV), junto al Consell de l'Audiovisual de la Comunitat Valenciana (CACV) y el Institut Valencià de Cultura (IVC), celebran la gala de entrega de los IX Premis Lola Gaos – Premis de l'Audiovisual Valencià. Palau de la Música, Paseo de la Alameda, 30"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "65cd9dc954de",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La escritora y periodista Nieves Concostrina presenta su nuevo libro, 'Corona Nostra', que recopila sus investigaciones, lecturas, experiencias y reflexiones sobre tres siglos de Borbones en España. Librería Rafael Alberti (Tutor, 57)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T21:42:42+00:00",
-  "id": "2cc48f7028df",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-05",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "El músico Héctor Tuya presenta su nuevo disco 'La extraña pareja' Sala Gong (C/ Julián Cañedo, s/n)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T15:59:35+00:00",
-  "id": "fc1fea4e943a",
-  "fuente": "parlament",
-  "fecha": "2026-12-05",
-  "hora": "11:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, fa una visita institucional a l'Ajuntament de Benavent de Segrià i inaugurarà el poliesportiu municipal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T14:10:49+00:00",
-  "id": "6059ec5b287d",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-05",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Inauguració de la reurbanització de l’avinguda Meridiana"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "1496eba723ba",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-05",
-  "hora": "11:00",
-  "persona": "Juan Espadas",
-  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, asiste en la reunión extraordinaria del Comité Federal del PSOE (Sede del PSOE, c/ Ferraz, 70). Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "aee8622b3771",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-05",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El secretario general del Grupo Parlamentario Socialista y senador autonómico vasco, Alfonso Gil, la vicepresidenta segunda de la Mesa de la Diputación Permanente del Senado y senadora por La Rioja, Concha Andreu Rodríguez, asisten a la reunión extraordinaria del Comité Federal del PSOE (Sede PSOE, c/ Ferraz, 70). Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "d5d238efe679",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-05",
-  "hora": "20:00",
-  "persona": "Salvador Vidal Varela",
-  "titulo": "El senador por León, Salvador Vidal Varela, asiste a la entrega de premios del XXV Certamen Nacional `Tierra de Comediantes´ (Teatro Municipal, c/Carro Pinillas, 40). Santa Elena de Jamuz (León)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "5ddfb33e2106",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-06",
-  "hora": "10:30",
-  "persona": "Juan Espadas",
-  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, asiste al acto de Izado solemne de la Bandera Nacional y posterior desfile (Carrera de San Jerónimo)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-04T11:59:21+00:00",
-  "id": "bd0313977022",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-06",
-  "hora": "12:00",
-  "persona": "Juan Espadas",
-  "titulo": "Juan Espadas: asiste a la recepción con motivo del Día de la Constitución (Salón de Pasos Perdidos). Congreso de los Diputados"
  }
 ]
