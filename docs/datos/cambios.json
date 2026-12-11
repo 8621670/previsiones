@@ -1,6 +1,146 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "f9efd03bd484",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El expresidente de la Generalitat Carles Puigdemont toma un vuelo de regreso a Cataluña, tras nueve años residiendo en Bélgica, después de haber sido amnistiado. Aeropuerto de Bruselas-Zaventem"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "f194dc85e2e3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El Congreso celebra la segunda de las dos Jornadas de Puertas Abiertas Congreso"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "7a9b95badac5",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Reunión de la Coordinadora Federal de IU"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "e84462f49a5f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Òmnium Cultural, la ANC, la Asociación de Municipios por la Independencia y el Consell de la República atienden a los medios antes del acto de recibimiento al expresidente catalán Carles Puigdemont. Entrada del Parque de la Ciutadella (Av. Marquès de l'Argentera-Passeig Picasso)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "732bfdc96874",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El expresidente catalán Carles Puigdemont tiene prevista una visita a su localidad natal, Amer (Girona)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "dfb96bd89322",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": null,
+  "persona": "",
+  "titulo": "El operativo de salvamento del mercante Med Emre aproxima el buque al muelle de Cartagena para extraer las 7.000 toneladas de gasóleo que transporta. Escombreras"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "7a1f267309f2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Rueda de prensa convocada por Sare con juristas que apoyan la manifestación del 9 de enero en apoyo a los presos de ETA.Colegio de Abogados"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "4f8abe040215",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Primera edición del Congreso Internacional del Queso Asturiano. Auditorio Príncipe Felipe"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "5a38fe45db4e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La consejera vasca de Justicia y Derechos Humanos, María Jesús San José, acude al acto de homenaje organizado por el Ayuntamiento de Zambrana, Gogora y La Pilastra a las 34 personas asesinadas en el localidad por el bando franquista en 1936 y 1937. C/ Zadorra, 14"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "ee727c437777",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Medio centenar de expertos y comunidades que siguen manteniendo viva la cultura del lino en Galicia se reúnen en el 'Encontro do Liño' que organiza la Fundación Adolfo Domínguez. Museo do Pobo Galego"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "ffe6099bfcd2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Vitoria acoge este viernes y sábado la tercera edición del Mercado del Cortometraje Vasco, que reúne a cineastas, productoras, distribuidoras y programadores de festivales. Villasuso"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "736451d529ea",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Rueda de prensa con motivo de la asamblea general del Grupo de Ciudades Patrimonio de la Humanidad de España (GCPHE). Casa del Corregidor"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "2c929436670d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Celebración del XXV Concurso de Cante Flamenco de San Sebastián. Teatro Principal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T22:02:02+00:00",
+  "id": "c19908cd4461",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-12",
+  "hora": "22:00",
+  "persona": "",
+  "titulo": "Concierto del cantante Miguel Ríos, en su gira 'El último vals'. Plaza de San Juan"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-11T20:22:42+00:00",
   "id": "f4e560033727",
   "fuente": "moncloa",
@@ -4898,145 +5038,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "Cuarta y última jornada de la 61 Durangoko Azoka, la feria del libro y el disco vasco más importante de Euskadi"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "2ac6cbd61a4d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "ING organiza un webinar para presentar sus perspectivas de 2027. Contará con la participación del economista jefe, Marieke Blom, y el director global de inversiones, Bob Homan"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "cc2ea16478a6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "11:45",
-  "persona": "",
-  "titulo": "Conmemoración castrense de la Inmaculada, patrona de la Infantería. Acuartelamiento Jaime II"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "22cefd6d93c3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Parada militar con motivo de la celebración de la Inmaculada Concepción de María, patrona del Arma de Infantería, del Cuerpo Jurídico Militar, de los Capellanes Castrenses y de España. Acuartelamiento “Millán Astray”"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "b6314c2cf24f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "La ministra de Defensa en funciones, Margarita Robles, visita la Brigada Paracaidista Almogávares VI con motivo de los actos de celebración del día de su Patrona, en Paracuellos del Jarama (Madrid)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "e607521bf06d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": null,
-  "persona": "",
-  "titulo": "El Ministerio para la Transición Ecológica y el Reto Demográfico actualiza como cada martes los datos"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "f77be39c3b85",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Acto central del Año Gaudí en la Catedral de Mallorca con la propuesta 'Amb ulls de Gaudí' para dar a conocer y poner en valor la huella artística, arquitectónica y litúrgica del arquitecto en la Seu. Catedral,Portal de la Almoina"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "5e2a24d606d2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "20:30",
-  "persona": "",
-  "titulo": "Concierto del cantante puertorriqueño Jay Wheeler dentro de su gira mundial “La Voz Favorita”. Roig Arena"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T14:26:18+00:00",
-  "id": "1fecce96801f",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió d'Afers Institucionals"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T14:26:18+00:00",
-  "id": "f3b26e218246",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Maria Eugènia Gay inaugura la jornada dels 15 anys de l’Estratègia  BCN Antirumors"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T14:26:18+00:00",
-  "id": "0a2b6e8fb5fe",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Sonia Fuertes visita el Servei Diürn Poble-Sec per a persones sense llar"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T14:26:18+00:00",
-  "id": "fd8da15a380f",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "David Escudé participa en la presentació del llibre ‘Vint-i-nou xemeneies i una torre del Poblenou’ d’Isi Cervantes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T11:54:18+00:00",
-  "id": "a702e84fcef5",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "12:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, rep en audiència l'activista Roger Español"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T11:54:18+00:00",
-  "id": "6c6061715f9d",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió d'Empresa i Treball"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T10:11:27+00:00",
-  "id": "a2830df5e4c2",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Sara Belbeixa participa en la inauguració del projecte «Rexcatering» a Nou Barris"
  }
 ]
