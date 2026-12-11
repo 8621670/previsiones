@@ -1,5 +1,55 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-11T12:21:53+00:00",
+  "id": "1a8aa37c5730",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "15:45",
+  "persona": "Juli Fernàndez",
+  "titulo": "El secretari segon de la Mesa, Juli Fernàndez, visita l'Ajuntament d'El Poal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T12:21:53+00:00",
+  "id": "a6ff77d27622",
+  "fuente": "parlament",
+  "fecha": "2026-12-11",
+  "hora": "18:00",
+  "persona": "Juli Fernàndez",
+  "titulo": "El secretari segon de la Mesa, Juli Fernàndez, participa en la inauguració de la 1a Fira de l'Oli Nou de la DOP Les Garrigues"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T12:21:53+00:00",
+  "id": "d395a506aa94",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-13",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "David Escudé assisteix a les finals de les Qatar Airways Premier Padel Finals Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T12:21:53+00:00",
+  "id": "ab907470409e",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-13",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "David Escudé assisteix a l’activitat Bicicleta en Família als Jardins Clot de la Mel"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-11T12:21:53+00:00",
+  "id": "69d61cf6219d",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-11",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Sara Belbeida participa en l’acte d’inauguració de les pistes esportives i entorns remodelats de l’Institut Ferran Tallada"
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-11T10:38:58+00:00",
   "id": "f23be3d59e92",
@@ -4988,55 +5038,5 @@
   "hora": "04:00",
   "persona": "",
   "titulo": "L'ACN entrevista Oriol Paulo, director de 'En nombre de otro'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "6f9a2cf2fa3b",
-  "fuente": "acn",
-  "fecha": "2026-12-07",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN parla amb els impulsors d'una Zona d'Especialització Industrial del Metall a la Vall del Ges"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "610190f5e3fd",
-  "fuente": "acn",
-  "fecha": "2026-12-07",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN parla amb l'Ajuntament de Riudecanyes sobre la climatització de l'escola amb recursos dels Fons Nuclears"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "b400cc745260",
-  "fuente": "acn",
-  "fecha": "2026-12-07",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La consellera de Territori, Sílvia Paneque, signa un protocol d'intencions amb l'Ajuntament per impulsar un pla de regeneració urbana"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "1ff72474299a",
-  "fuente": "acn",
-  "fecha": "2026-12-07",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "El president de la Generalitat, Salvador Illa, participa en una trobada empresarial organitzada per la Cambra de Comerç de Barcelona (hora catalana) Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "161c28f26edf",
-  "fuente": "acn",
-  "fecha": "2026-12-07",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "El president de la Generalitat, Salvador Illa, es reuneix amb l'emrpsa Salesforce (hora catalana)"
  }
 ]
