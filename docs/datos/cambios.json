@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-11T18:22:28+00:00",
+  "id": "7e9a93287543",
+  "fuente": "parlament",
+  "fecha": "2026-12-12",
+  "hora": "17:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita l'Ajuntament de Bonastre i assisteix a la presentació d'un projecte de recerca arqueològica sobre esglésies del Baix Penedès"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T18:22:28+00:00",
+  "id": "41f9df4ac5cb",
+  "fuente": "parlament",
+  "fecha": "2026-12-12",
+  "hora": "18:15",
+  "persona": "",
+  "titulo": "La secretària tercera de la Mesa, Rosa Maria Ibarra, assisteix a la gala de la tercera edició dels Premis als Millors Olis d'Oliva Verge Extra de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T18:22:28+00:00",
+  "id": "e7c385192310",
+  "fuente": "parlament",
+  "fecha": "2026-12-13",
+  "hora": "11:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, visita l'Ajuntament de Preixana i inaugura la tretzena edició de la Fira Gastronòmica DE PROP"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T18:22:28+00:00",
+  "id": "ec2fff27da6a",
+  "fuente": "parlament",
+  "fecha": "2026-12-13",
+  "hora": "20:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, participa en La Marató de 3Cat, dedicada aquest any a les malalties neurogeneratives i neuromusculars."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-11T16:29:00+00:00",
   "id": "8dc621f04427",
   "fuente": "ajbcn",
@@ -4998,45 +5038,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "Comissió d'Estudi sobre el Feixisme, el Racisme i els Discursos d'Odi"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "609831641c34",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió de Drets Socials i Inclusió"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "20d13faf9764",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió de Territori i Habitatge"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "2587ec0461ce",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Junta de Portaveus"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "a1c7adfa3405",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Ponència: Proposició de llei de protecció i promoció de la salut mental infantil i juvenil a Catalunya"
  }
 ]
