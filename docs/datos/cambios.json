@@ -1,6 +1,126 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "f4e560033727",
+  "fuente": "moncloa",
+  "fecha": "2026-12-12",
+  "hora": null,
+  "persona": "Sira Rego",
+  "titulo": "Continua viaje en la República Federal de Alemania."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "070926439cf0",
+  "fuente": "moncloa",
+  "fecha": "2026-12-12",
+  "hora": "11:00",
+  "persona": "Sira Rego",
+  "titulo": "Participa en una charla junto a la secretaria general de la Confederación Europea de Sindicatos, Esther Lynch, en la sala de prensa del recinto principal FMP 1, en Berlín."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "0560240da57b",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió d'Investigació sobre la Repressió Exercida contra Dones Menors d'Edat pel Patronato de Protección a la Mujer entre el 1941 i el 1981"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "7a107f009243",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Comissió de Peticions"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "d5dfa15d1fbd",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió d'Estudi per a l'Elaboració d'un Pacte Nacional contra l'Antigitanisme i per a la Inclusió del Poble Gitano"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "a0325d56e236",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió del Síndic de Greuges"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "b2999e72a9e8",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Ponència: Projecte de llei de drets culturals de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "85336ff7b176",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "16:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència representants del programa INSERLAB, de la Universitat Rovira i Virgili"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "4739d22773da",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Acte de cloenda de la Roma Political School"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "339dbe77e054",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Intergrup del Poble Gitano"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "124d32753dda",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "18:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte d'homenatge a Josep Maria Sans Travé"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-11T20:22:42+00:00",
+  "id": "f59014778f4a",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "19:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte de celebració de la vuitena edició dels Premis Inclusius de l'Esport Català"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-11T18:22:28+00:00",
   "id": "7e9a93287543",
   "fuente": "parlament",
@@ -4918,125 +5038,5 @@
   "hora": "15:00",
   "persona": "",
   "titulo": "Sara Belbeixa participa en la inauguració del projecte «Rexcatering» a Nou Barris"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-07T10:11:27+00:00",
-  "id": "c8344bae7e62",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T08:38:44+00:00",
-  "id": "c8344bae7e62",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "e455746a6466",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "08:30",
-  "persona": "Salvador Illa",
-  "titulo": "(14.30 hora catalana) Trobada empresarial organitzada per la Cambra de Comerç de Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "ed6d60303d42",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "10:30",
-  "persona": "Salvador Illa",
-  "titulo": "(16.30 hora catalana) Reunió amb Salesforce."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "3501f9c74bd4",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "16:30",
-  "persona": "Salvador Illa",
-  "titulo": "(22.30 hora catalana) Reunió amb el sotssecretari general d'Afers Humanitaris de les Nacions Unides."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "70731739a388",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "17:30",
-  "persona": "Salvador Illa",
-  "titulo": "(23.30 h, hora catalana) Reunió amb el secretari general adjunt de les Nacions Unides i administrador del PNUD."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "5791ec6720e2",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "18:00",
-  "persona": "Salvador Illa",
-  "titulo": "(00.00 hora catalana) Concert commemoratiu del 150è aniversari del naixement de Pau Casals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "fc9615c87913",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "20:30",
-  "persona": "Salvador Illa",
-  "titulo": "(2.30 hora catalana) Trobada amb la comunitat catalana a Nova York."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "56b3c277b6ed",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "09:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque signa un protocol d'intencions amb l'Ajuntament de Salt per impulsar un pla de regeneració urbana."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "d736b107c24a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-06",
-  "hora": "12:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez inicia el viatge institucional a Hong Kong."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "a7b4773fabbc",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Mesa del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T06:05:52+00:00",
-  "id": "ce78d5fd0176",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió d'Estudi sobre el Feixisme, el Racisme i els Discursos d'Odi"
  }
 ]
