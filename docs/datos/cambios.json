@@ -1,6 +1,296 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "5ebe98e02ff5",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó visita Sant Martí de Riucorb."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "38fe9511c589",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "Raúl Moreno",
+  "titulo": "El conseller Moreno inaugura l'ampliació de la Fundació Gandhi."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "d89beefeb992",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera N-260."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "69c236f88be9",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la celebració ciutadana de la declaració de les catifes de flors, l'espart i la jota com a Patrimoni Cultural Immaterial de la Humanitat ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "691a2e004f2b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler inaugura deu llambordes Stolpersteine a l'Escala en record dels veïns deportats als camps nazis."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "8af5f365212a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "12:10",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor inaugura l'Espai Social Plurals."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "8618f470409c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "18:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler participa en l'acte commemoratiu del setge de Cambrils de 1640."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "300fbaef4f2e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "18:15",
+  "persona": "Òscar Ordeig",
+  "titulo": "El conseller Ordeig presideix la Gala dels Premis Nacionals Millors Olis d'Oliva Verge Extra de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "8ef07ac5035e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "19:30",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor clou l'acte de commemoració del Dia Internacional dels Drets Humans a la vegueria de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "89a01dea2241",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "19:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la Nit de la Cultura i els Premis 31 de Desembre de l'Obra Cultural Balear ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "b1b178a8735e",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista el president dels Cultivadors d'Arbres de Nadal Associats de Catalunya (CANAC), Albert Gallifa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "1ecc941adc12",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "08:00",
+  "persona": "",
+  "titulo": "08.00 Viatge de l'expresident Carles Puigdemont de retorn de l'exili"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "cac483cf31a4",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Rebuda a l'expresident Carles Puigdemont organitzada per les entitats independentistes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "1ce4e0e7a7e0",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Rebuda institucional del Parlament a l'expresident Carles Puigdemont"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "c5e0bb2c995c",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Celebració ciutadana de la declaració de les catifes de flors, l'espart i la jota com a Patrimoni Cultural Immaterial"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "69340d969b41",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Passi de gràfics del 62è Concurs Nacional de Vestits de Paper"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "b89d71e8f7f0",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Visita de l'expresident Carles Puigdemont a Amer i recepeció a l'Ajuntament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "67266d85ccdd",
+  "fuente": "acn",
+  "fecha": "2026-12-12",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "III Premis Nacionals als Millors Olis d'Oliva Verge Extra de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "2d49ad012dee",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la III Gala Leader Oriente de Asturias."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "72986c31d34d",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en la copa de Navidad del PP de Cuenca."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "34c7aca6f124",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "12:30",
+  "persona": "Elías Bendodo",
+  "titulo": "El vicesecretario de Política Autonómica, Local y Análisis Electoral, Elías Bendodo; el vicepresidente del PP de Málaga y senador electo, Francisco Salado; y el secretario general del PP de Málaga, José Ramón Carmona, atienden a los medios de comunicación."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "5786976fbc97",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "13:00",
+  "persona": "Alejandro Fernández",
+  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, interviene en la comida de Navidad del PP de Tarragona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "b27b4b890af5",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "14:00",
+  "persona": "Ángela Pumariega",
+  "titulo": "Álvaro Queipo interviene en al inicio del encuentro tradicional de Navidad del PP de Gijón, en el que también participan la diputada electa y vicealcaldesa de la ciudad, Ángela Pumariega, y el presidente del PP de Gijón, Andrés Ruiz."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "11e3f5122831",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "14:00",
+  "persona": "María José Sáenz de Buruaga",
+  "titulo": "La presidenta del PP de Cantabria, María José Sáenz de Buruaga, interviene en la tradicional comida navideña del PP de Cantabria."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "9a6fa2f88090",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "14:30",
+  "persona": "Javier De Andrés",
+  "titulo": "El presidente del PP del País Vasco, Javier De Andrés, participa en la comida de Navidad del PP de Bizkaia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "5659ed003457",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "14:45",
+  "persona": "",
+  "titulo": "Paco Núñez participa en la comida de Navidad del PP de Albacete."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "f224901c195d",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "20:00",
+  "persona": "Cuca Gamarra",
+  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, asiste a la gala de los Premios «Comercio Excelente» Ciudad de Logroño."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "8aa1431a3690",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Paco Núñez participa en la cena de Navidad del PP de Talavera."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T06:25:14+00:00",
+  "id": "dea95faf3845",
+  "fuente": "pp",
+  "fecha": "2026-12-11",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Álvaro Queipo participa en el tradicional encuentro navideño de la Junta Local del PP de la localidad."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-11T22:02:02+00:00",
   "id": "f9efd03bd484",
   "fuente": "infobae_efe",
@@ -4748,295 +5038,5 @@
   "hora": "18:45",
   "persona": "Salvador Illa",
   "titulo": "(00.45h hora catalana) Catalonia, the Best Gastronomy in the World."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "7527269baf3a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "09:45",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández continua el viatge institucional a Nova York."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "8e56178aa432",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "10:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez continua el viatge institucional a Hong Kong."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "16d777dde26f",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "11:00",
-  "persona": "Jaume Duch",
-  "titulo": "(17:05 hora catalana) El conseller Duch es reuneix amb la secretària general adjunta i directora Executiva Adjunta d'Aliances d'UNICEF a Nova York."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "34eef7dcfd44",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "18:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler assisteix a l'acte central de commemoració de l'Any Gaudí."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "1c0b1f484ad9",
-  "fuente": "acn",
-  "fecha": "2026-12-08",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN parla amb la URV sobre l'increment d'ús de dispositius electrònics i IA en exàmens i treballs acadèmics"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "95baeb0ffc36",
-  "fuente": "acn",
-  "fecha": "2026-12-08",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN fa balanç de l'ocupació turística del Pont de la Puríssima amb veus del sector de diferents territoris"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "971e5c1433e4",
-  "fuente": "acn",
-  "fecha": "2026-12-08",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN entrevista l'escriptora Ofèlia Carbonell amb motiu de la publicació del seu nou assaig 'L'era dels possibes'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "104ad2a2925d",
-  "fuente": "acn",
-  "fecha": "2026-12-08",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Cobertura de la vaga als filtres de seguretat de l'aeroport del Prat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "348e6c863472",
-  "fuente": "acn",
-  "fecha": "2026-12-08",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "L'ACN fa balanç del Saló del Manga"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "84d5fc96785f",
-  "fuente": "acn",
-  "fecha": "2026-12-08",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "El president de la Generalitat, Salvador Illa, visita la planta d’Europastry a Nova York (hora catalana)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "03f016d05017",
-  "fuente": "acn",
-  "fecha": "2026-12-08",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Minut de silenci pel feminicidi d'una dona al barri del Gornal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "0cddda038d8b",
-  "fuente": "pp",
-  "fecha": "2026-12-07",
-  "hora": "10:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en las actividades con motivo de la festividad de la Inmaculada Concepción."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "6f1b6757dd88",
-  "fuente": "pp",
-  "fecha": "2026-12-07",
-  "hora": "12:00",
-  "persona": "Jaime de los Santos",
-  "titulo": "El vicesecretario de Educación e Igualdad, Jaime de los Santos, asiste a la Misa del día de la Inmaculada en la Parroquia de Santiago Apóstol. Posteriormente, mantiene un encuentro con afiliados y simpatizantes del PP de Villa del Prado."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "6165b2d04e95",
-  "fuente": "pp",
-  "fecha": "2026-12-07",
-  "hora": "13:30",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, y la secretaria general, Beatriz Llaneza, participan en un encuentro con afiliados en la localidad de La Felguera."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "dacf71f333c8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "13:00",
-  "persona": "Margarita Robles",
-  "titulo": "Visita la Brigada Paracaidista Almogávares VI con motivo de los actos de celebración del día de su Patrona, en Paracuellos del Jarama (Madrid)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "8424f8d5a9b9",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": null,
-  "persona": "Mónica García",
-  "titulo": "Asiste al Consejo de Empleo, Política Social, Sanidad y Consumidores (EPSCO), en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "a04ffa19c6f1",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "08:30",
-  "persona": "Mónica García",
-  "titulo": "Participa en el desayuno de trabajo organizado por la delegación danesa sobre las implicaciones de la política estadounidense de Nación Más Favorecida, Most-Favoured-Nation (MFN), en el acceso a los medicamentos y en el debate sobre posibles respuestas coordinadas a nivel europeo, en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "b4a46de883bf",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "09:30",
-  "persona": "Mónica García",
-  "titulo": "Atiende a los medios de comunicación a su llegada al Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "4802f1020be4",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "10:00",
-  "persona": "Mónica García",
-  "titulo": "Interviene en el debate sobre el reglamento para simplificar las normas aplicables a los productos sanitarios y a los productos sanitarios para el diagnóstico in vitro, en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "92eeeb4c72e4",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "11:50",
-  "persona": "Mónica García",
-  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de la República Checa, Adam Vojtěch."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "a048bff93400",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "12:30",
-  "persona": "Mónica García",
-  "titulo": "Asiste a la reunión de ministros 'Impulsar la salud de las mujeres en Europa: de las lagunas de evidencia a mejores resultados en salud', en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "702d3e932afa",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "14:10",
-  "persona": "Mónica García",
-  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Italia, Orazio Schillaci."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "f80024278b2b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "14:15",
-  "persona": "Mónica García",
-  "titulo": "Interviene en el debate sobre el reglamento de la Ley Europea de Biotecnología (Biotech Act I), en el marco del Consejo de Empleo, Política Social, Sanidad y Consumidores, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "ce84613b1b5c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "16:00",
-  "persona": "Mónica García",
-  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Grecia, Adonis Georgiadis."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "2542a8f64236",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "16:45",
-  "persona": "Mónica García",
-  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Chipre, Neophytos Charalambides."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "85b156e78427",
-  "fuente": "moncloa",
-  "fecha": "2026-12-08",
-  "hora": "17:00",
-  "persona": "Mónica García",
-  "titulo": "Mantiene una reunión bilateral con el ministro de Sanidad de Bélgica, Frank Vandenbroucke."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "0e9f35ddd47f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": null,
-  "persona": "",
-  "titulo": "El Sindicato de Maquinistas Semaf ha convocado paros parciales en Ouigo en protesta por lo que consideran incumplimientos del convenio"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "3c815d524a39",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "07:00",
-  "persona": "",
-  "titulo": "Los vigilantes de los controles de seguridad del aeropuerto de Barcelona-El Prat están convocados a una nueva jornada de huelga, coincidiendo con el regreso del puente de la Constitución"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-07T20:32:48+00:00",
-  "id": "7119b83e3dac",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-08",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Cuarta y última jornada de la 61 Durangoko Azoka, la feria del libro y el disco vasco más importante de Euskadi"
  }
 ]
