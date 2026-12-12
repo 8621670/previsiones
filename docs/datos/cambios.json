@@ -1,6 +1,76 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-12T22:03:23+00:00",
+  "id": "69a84810b064",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-13",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El portavoz del grupo de Comuns en el Parlamento de Cataluña, atiende a los medios desde la plaza Sant Jaume de Barcelona para valorar la actualidad política. Pl. Sant Jaume"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T22:03:23+00:00",
+  "id": "c210fc8af0bb",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-13",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El secretario general del Partido Popular, Miguel Tellado, interviene ante los medios junto al presidente del PP de Castilla-La Mancha, Paco Núñez; y el alcalde de Toledo y presidente provincial del PP, Carlos Velázquez; con motivo de la comida de Navidad del PP de Toledo. Hotel Beatriz"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T22:03:23+00:00",
+  "id": "a44ea9157d37",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-13",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El presidente de ERC, Oriol Junqueras, interviene en un acto político en Mataró con motivo del 95.º aniversario de Jovent Republicà, las juventudes del partido, que celebran su congreso nacional. Antiguos jardines de l'Escorxador"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T22:03:23+00:00",
+  "id": "f6f572fbd5e0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-13",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "VIII marcha por el cierre de la incineradora de Valdemingómez. Metro de Valdecarros. Avenida del Ensanche de Vallecas"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T22:03:23+00:00",
+  "id": "d8daa0ae3bd7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-13",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Organizaciones sociales y sindicales del sector educativo en Madrid convocan una manifestación en defensa de los servicios públicos y del derecho a la huelga. Atocha"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T22:03:23+00:00",
+  "id": "8e1a9445c84f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-13",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La Sagrada Familia inaugura la primera maqueta táctil del templo completa, en colaboración con la Fundación ONCE Carrer Marina"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T22:03:23+00:00",
+  "id": "18a4310bd010",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-13",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El periodista y escritor Álex Grijelmo ingresa en la RAE para ocupar la silla o con un discurso titulado 'El libro de estilo de Aristóteles' en un acto en el que le dará la bienvenida en nombre de la corporación el académico Juan Luis Cebrián. Real Academia Española (c/ Ruiz de Alarcón, 17)"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-12T20:19:05+00:00",
   "id": "abeb247dea5a",
   "fuente": "moncloa",
@@ -4944,75 +5014,5 @@
   "hora": "12:30",
   "persona": "",
   "titulo": "Cuca Gamarra asiste a la entrega de medallas de la Asociación Dignidad y Justicia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "c9b071c624d4",
-  "fuente": "pp",
-  "fecha": "2026-12-08",
-  "hora": "18:30",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, interviene en la Junta Directiva del Partido Popular de Cataluña."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "5108c3f76a2b",
-  "fuente": "pp",
-  "fecha": "2026-12-08",
-  "hora": "18:30",
-  "persona": "Alberto Núñez Feijóo",
-  "titulo": "El presidente del PP, Alberto Núñez Feijóo, asiste al acto de presentación del Xacobeo 2027."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "93000619adfd",
-  "fuente": "pp",
-  "fecha": "2026-12-08",
-  "hora": "19:00",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, asiste a la V edición de los premios “Hasta la bola”, de Onda Cero Ciudad Real."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "18dee274d01c",
-  "fuente": "pp",
-  "fecha": "2026-12-08",
-  "hora": "20:30",
-  "persona": "María Martín",
-  "titulo": "Jaime de los Santos participa en un encuentro con militantes y afiliados del PP de Villaviciosa de Odón acompañado por la coordinadora de Planificación y Estrategia del PP, María Martín, el alcalde y presidente local, Juan Pedro Izquierdo, y Jon Echeverría."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "28c40567f52b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": null,
-  "persona": "",
-  "titulo": "La gestora del PSOE se reúne por primera vez tras ser aprobada por el Comité Federal del partido"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "c7e638f2f83b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "El ministro de Política Territorial y Memoria Democrática en funciones, Ángel Víctor Torres, preside la reunión del Comité de Situación sobre Ceuta. Complejo de la Moncloa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "0631ea1a4947",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Los diputados electos pueden entregar desde este miércoles, 9 de diciembre, y hasta el 22 de diciembre sus credenciales en el Congreso, paso previo a obtener su acta como parlamentario tras las elecciones del 29 de noviembre. Congreso de los Diputados"
  }
 ]
