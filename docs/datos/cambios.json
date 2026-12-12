@@ -1,6 +1,306 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "4e9e680fe043",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "09:00",
+  "persona": "Salvador Illa",
+  "titulo": "(15.00 hora catalana) Reunió amb la governadora de Massachusetts."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "918d2c6a2941",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "Salvador Illa",
+  "titulo": "(17.00 hora catalana) Reunió amb el Center for European Studies de la Harvard University."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "c87249be2ecc",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "09:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque visita el nou pont de la C-38 entre Sant Pau de Segúries i Camprodon."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "ef666cfe690f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "09:15",
+  "persona": "Òscar Ordeig",
+  "titulo": "Els consellers Ordeig i Niubó presenten el programa d'educació alimentària 'Tothom a Taula'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "09f44fadbd17",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "10:15",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch continua el seu viatge institucional a Nova York i Boston."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "3808675a5e38",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "10:20",
+  "persona": "Núria Montserrat",
+  "titulo": "La consellera Montserrat viatja a Boston en una visita institucional."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "2a3dc04cbe4a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "Alícia Romero",
+  "titulo": "La consellera Romero intervé en la roda de premsa de presentació del balanç de l'exercici 2026 de Fira de Barcelona i de les previsions per al 2027."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "c1da943ae61d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:10",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor intervé en la inauguració del bust d'Ernest Lluch."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "fdea4e48b5c2",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "Olga Pané Mena",
+  "titulo": "La consellera Pané assisteix a la inauguració del Catalunya Sud comprehensive cancer center."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "d1c652948720",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "13:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque visita l'inici de les obres del nou enllaç entre l'N-260 i la C-26 a Ordis."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "db0b844dd62a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "16:00",
+  "persona": "Olga Pané",
+  "titulo": "La consellera Pané assisteix a la signatura del conveni de traspàs del Centre Sanitari del Solsonès a Althaia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "eea8c078bbc6",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "16:30",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque visita l'estand de FGC Turisme a l'espai Gironès."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "85e8b8e5b122",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "16:45",
+  "persona": "Xavier Quinquillà",
+  "titulo": "El conseller Vila lliura les beques als estudiants de Filologia Catalana per al curs 26-27."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "14e9ec54d2fd",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "17:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la presentació de la rehabilitació de la Masia Freixa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "7a88f4db51ff",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "17:05",
+  "persona": "Òscar Ordeig",
+  "titulo": "El conseller Ordeig inaugura la 40a Mostra de Vins i Caves de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "e61e1f615ac6",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "17:30",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler inaugura l'exposició 'Pagesos contra Franco: 50 anys d'Unió de Pagesos'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "61ba2901ba79",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "18:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque presideix la presentació del llibre 'Mira la Bola'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "a9349cb5b676",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "18:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al lliurament dels Guardons VEC (Valors, Esport i Ciutadania) 2026."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "12393a3f05e8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "18:50",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque assisteix a la presentació de l'àlbum il·lustrat 'Visitants. Coneixements i constel·lacions del Museu d'Art de Girona'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "b5600d7355f7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "19:15",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la inauguració de l'exposició 'Diorames de Nadal 2026'."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "5ebe98e02ff5",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "10:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó visita Sant Martí de Riucorb."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "38fe9511c589",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "Raúl Moreno",
+  "titulo": "El conseller Moreno inaugura l'ampliació de la Fundació Gandhi."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "d89beefeb992",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera N-260."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "69c236f88be9",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "11:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la celebració ciutadana de la declaració de les catifes de flors, l'espart i la jota com a Patrimoni Cultural Immaterial de la Humanitat ."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "691a2e004f2b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "12:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler inaugura deu llambordes Stolpersteine a l'Escala en record dels veïns deportats als camps nazis."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "8af5f365212a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "12:10",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor inaugura l'Espai Social Plurals."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "8618f470409c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "18:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler participa en l'acte commemoratiu del setge de Cambrils de 1640."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "300fbaef4f2e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "18:15",
+  "persona": "Òscar Ordeig",
+  "titulo": "El conseller Ordeig presideix la Gala dels Premis Nacionals Millors Olis d'Oliva Verge Extra de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "8ef07ac5035e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "19:30",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor clou l'acte de commemoració del Dia Internacional dels Drets Humans a la vegueria de Barcelona."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T08:45:03+00:00",
+  "id": "89a01dea2241",
+  "fuente": "generalitat",
+  "fecha": "2026-12-11",
+  "hora": "19:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la Nit de la Cultura i els Premis 31 de Desembre de l'Obra Cultural Balear ."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-12T06:25:14+00:00",
   "id": "5ebe98e02ff5",
   "fuente": "generalitat",
@@ -4714,329 +5014,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "Presentación y pase gráfico de 'All Iron', la nueva producción propia de la Sala BBK que transformará el espacio cultural de la Gran Vía de Bilbao en San Mamés. Sala BBK"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "9cb4eaf7cd86",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentación del libro 'Expresionismo español en tres actos: Francisco de Goya, José Gutiérrez Solana y Jorge Rando', con la presencia de su autor, Antonio López Vega, y del historiador Juan Pablo Fusi. Museo Jorge Rando"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "8f88c7ef37b9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Anuncio y encuentro con los medios del presentador/a de los Premios Goya 2027, que se celebran en Pamplona el próximo 6 de febrero. Academia de Cine. C/ Zurbano, 3"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "f8062e185a7e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El Teatro Real presenta 'Simon Boccanegra' de Giuseppe Verdi, una nueva coproducción con las Óperas de Tokio y Helsinki. Teatro Real. C/ Felipe V"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "b2222d1dc13a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El ministro de Cultura en funciones, Ernest Urtasun, preside la sesión constitutiva del Consejo Rector del Instituto de la Cinematografía y de las Artes Audiovisuales. Plaza del Rey, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "894400248887",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "La artista Carmen Calvo, protagonista de la exposición 'Platos giratorios', que se puede visitar en la Cúpula del Centro Niemeyer, participa en un diálogo con el público y realiza una visita por la muestra. Centro Niemeyer"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "8c0828eb2971",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "Pedro Sánchez",
-  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "8849db33af67",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": null,
-  "persona": "Margarita Robles",
-  "titulo": "Viaja a la República Francesa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "0397d49f972b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "Margarita Robles",
-  "titulo": "Asiste a la 21ª reunión ministerial de la Iniciativa 5+5 Defensa, bajo presidencia francesa, en París."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "fba712c015f9",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "10:30",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Asiste a los premios de la Fundación Víctimas del Terrorismo, que preside S.M. el Rey en el Auditorio de la Mutua Madrileña, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "5f4117c39ca2",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "18:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Realiza una visita institucional al Ayuntamiento de Zamora."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "6b9416b3baeb",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "19:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Visita la Feria de Artesanía, en Zamora."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "33d24638d331",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "21:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Participa en la cena de bienvenida de los Premios Nacionales de Artesanía, en el Casino de Zamora."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "b53e6a27a3d9",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "12:30",
-  "persona": "Luis Planas",
-  "titulo": "Asiste al acto de inauguración y a la entrega de premios de la Gala EVOOLEUM, en el Espacio Rastro Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "998fd775ee81",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "18:00",
-  "persona": "Luis Planas",
-  "titulo": "Preside, por videoconferencia, los Consejos Consultivos de Política Agrícola y Política Pesquera para Asuntos Comunitarios."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "dca5c92a1b8a",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "08:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Preside la reunión del Comité Especializado de Situación sobre Ceuta, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "94956ee94058",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Preside la sesión constitutiva del Consejo Rector del Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA), en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "5d7d587e9f03",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "12:30",
-  "persona": "Mónica García",
-  "titulo": "Participa en la rueda de prensa de presentación de la Encuesta Sobre Alcohol y otras Drogas en España (EDADES) en la Delegación del Gobierno para el Plan Nacional sobre Drogas, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "f2969008acb1",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "Mónica García",
-  "titulo": "Es entrevistada en Radio 5, de RNE."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "b0686ccd8e48",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": null,
-  "persona": "Sira Rego",
-  "titulo": "Viaja a la República Francesa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T20:03:47+00:00",
-  "id": "a08ac6f7f67c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-09",
-  "hora": "20:00",
-  "persona": "Sira Rego",
-  "titulo": "Interviene en la mesa redonda 'Manteniendo viva la memoria del internacionalismo', en el marco del evento 'Brigadas internacionales. Comprometerse por la libertad', en París."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-08T15:59:53+00:00",
-  "id": "c8344bae7e62",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-08T10:05:10+00:00",
-  "id": "d5fbf94fdecc",
-  "fuente": "diba",
-  "fecha": "2026-12-11",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Inauguració de l’exposició 'Univers Cerdà, més enllà de l’Eixample' a Centelles",
-  "antes": {
-   "hora": "17:00",
-   "lugar": "Biblioteca Palau dels Comtes de Centelles"
-  },
-  "despues": {
-   "hora": "17:00",
-   "lugar": "Biblioteca Palau dels Comtes de Centelles"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-08T10:05:10+00:00",
-  "id": "6a0d319242ca",
-  "fuente": "diba",
-  "fecha": "2027-03-16",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 2a edició",
-  "antes": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T10:05:10+00:00",
-  "id": "e0690e051fa1",
-  "fuente": "diba",
-  "fecha": "2027-03-09",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat)"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-08T10:05:10+00:00",
-  "id": "de91fa87b118",
-  "fuente": "diba",
-  "fecha": "2027-03-02",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "De la reflexió a l'acció: Laboratori col·laboratiu per al disseny de projectes culturals des de la perspectiva de l'equitat i els drets culturals",
-  "antes": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Pati Manning (CERC) - c. Montalegre, 7 / Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-08T10:05:10+00:00",
-  "id": "eb1e06819f9d",
-  "fuente": "diba",
-  "fecha": "2027-03-09",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La contractació en la cultura municipal. Què hem de saber-ne i com hem de gestionar-la (nivell avançat) - 1a edició"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "c6cad679b504",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "08:30",
-  "persona": "Salvador Illa",
-  "titulo": "(14.30 hora catalana) Visita a Europastry."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "2e02410b92d7",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "13:15",
-  "persona": "Salvador Illa",
-  "titulo": "(19.15 hora catalana) Trobada amb Ferran Adrià."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "b21b65c7077a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "15:30",
-  "persona": "Salvador Illa",
-  "titulo": "(21.30 hora catalana) Reunió amb Joseph Stiglitz."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T05:58:57+00:00",
-  "id": "b197383f0bb7",
-  "fuente": "generalitat",
-  "fecha": "2026-12-07",
-  "hora": "18:45",
-  "persona": "Salvador Illa",
-  "titulo": "(00.45h hora catalana) Catalonia, the Best Gastronomy in the World."
  }
 ]
