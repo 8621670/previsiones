@@ -1,5 +1,25 @@
 [
  {
+  "tipo": "baja",
+  "momento": "2026-12-12T12:02:55+00:00",
+  "id": "8dc621f04427",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-12",
+  "hora": "11:45",
+  "persona": "",
+  "titulo": "L’alcalde rep el guardó de Firaire d’Honor 2026 de la Fira de Santa Llúcia"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-12T12:02:55+00:00",
+  "id": "476602dfd578",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-12",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Jordi Valls intervé a la presentació del llibre ‘Memòria de botigues i oficies que han fet barri. La Dreta de l’Eixample’"
+ },
+ {
   "tipo": "recuperacion",
   "momento": "2026-12-12T10:14:22+00:00",
   "id": "5ebe98e02ff5",
@@ -4994,25 +5014,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "La Oficina Antifraude de Cataluña presenta el Barómetro de 2026 sobre percepción de la corrupción en Cataluña. C/ Ribes, 1-3"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "f3fb90f72f64",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El ex secretario general del PSOE-M Juan Lobato protagoniza el encuentro 'Ellas preguntan' de Artículo 14. C/ Libertad, 15"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-08T21:50:41+00:00",
-  "id": "a1bb82ce6e70",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-09",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La presidenta de la Comunidad de Madrid, Isabel Dïaz Ayuso, presenta su libro 'Íntimo'. Hotel InterContinental. Paseo de la Castellana, 49"
  }
 ]
