@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "baja",
+  "momento": "2026-12-13T16:01:19+00:00",
+  "id": "d395a506aa94",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-13",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "David Escudé assisteix a les finals de les Qatar Airways Premier Padel Finals Barcelona"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-13T12:04:48+00:00",
   "id": "586d4e750130",
@@ -5004,15 +5014,5 @@
   "hora": "12:40",
   "persona": "",
   "titulo": "Conferència de premsa del portaveu del grup de Vox, Joan Garriga, per valorar l'actualitat política"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-09T09:06:32+00:00",
-  "id": "f3b26e218246",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Maria Eugènia Gay inaugura la jornada dels 15 anys de l’Estratègia  BCN Antirumors"
  }
 ]
