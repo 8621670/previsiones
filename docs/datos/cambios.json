@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "baja",
+  "momento": "2026-12-13T10:16:35+00:00",
+  "id": "ab907470409e",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-13",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "David Escudé assisteix a l’activitat Bicicleta en Família als Jardins Clot de la Mel"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-13T09:00:18+00:00",
   "id": "1a66de1741cb",
@@ -5004,15 +5014,5 @@
   "hora": "09:00",
   "persona": "Sònia Hernández Almodóvar",
   "titulo": "(15.00 hora catalana) La consellera Hernández visita el Museum of Modern Art de Nova York."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "ac0ba5afc812",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "10:00",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero fa un viatge institucional a Brussel·les ."
  }
 ]
