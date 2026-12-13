@@ -1,5 +1,145 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "d19a9ac02f8f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "10:00",
+  "persona": "Pedro Sánchez",
+  "titulo": "Se reúne con el presidente del Partido Popular, Alberto Núñez Feijóo, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "392d12cf49e2",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "14:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en las reuniones del G20, en Miami."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "3cf0d67f0498",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "12:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Inaugura las obras de modernización de la sede del Ministerio para la Transición Ecológica y el Reto Demográfico, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "ce314a7c5351",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "14:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Recibe la medalla honorífica de la Ordem do Infante Don Henrique de la Republica Portuguesa, en la Embajada de Portugal, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "8ea8e450c5de",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "08:30",
+  "persona": "José Manuel Albares",
+  "titulo": "Participa la reunión del Consejo de Asuntos Exteriores, en la sede de la Unión Europea, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "8bf633902fe8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "11:30",
+  "persona": "Félix Bolaños",
+  "titulo": "Acompaña a S.M. el Rey, que preside el acto de entrega de despachos a la 64.ª promoción de la Carrera Fiscal, en el Paraninfo de la Universidad Complutense de Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "36af4586d332",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": null,
+  "persona": "Margarita Robles",
+  "titulo": "Viaja a la República de Corea."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "c6a635157582",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "12:00",
+  "persona": "Margarita Robles",
+  "titulo": "Visita el Ministerio de Defensa Nacional y la Zona Desmilitarizada de Corea (DMZ), en Seúl."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "2a01756af42b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "18:30",
+  "persona": "Arcadi España",
+  "titulo": "Acompaña a S.M. el Rey, que visita la exposición 'Cinco siglos del Consejo de Estado en España', con motivo del V centenario de la institución, en la Biblioteca Nacional de España, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "411a0fba7b04",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "10:00",
+  "persona": "Luis Planas",
+  "titulo": "Participa en el Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "ea6491a86d79",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "14:30",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Participa en el acto de entrega de las medallas al Mérito Civil de Protección Civil, en el Auditorio de La Peña, en El Hierro."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "ce6920279227",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "09:00",
+  "persona": "Mónica García",
+  "titulo": "Interviene en el desayuno de Nueva Economía Fórum y presenta a la candidata a directora general de la Organización Mundial de la Salud (OMS) María Neira González, en el Hotel Mandarín Oriental Ritz, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "62bfc1c90ea7",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "09:30",
+  "persona": "Óscar López",
+  "titulo": "Es entrevistado en el programa 'Hoy por hoy', de Cadena SER."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T20:18:50+00:00",
+  "id": "2735034c9a26",
+  "fuente": "moncloa",
+  "fecha": "2026-12-14",
+  "hora": "19:00",
+  "persona": "Sira Rego",
+  "titulo": "Asiste al acto 'Humanidad o barbarie en Palestina', organizado por Agencia de Naciones Unidas para los Refugiados de Palestina en Oriente Próximo (UNRWA), en la sala Ramón Gómez de la Serna del Círculo de Bellas Artes, en Madrid."
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-13T16:01:19+00:00",
   "id": "d395a506aa94",
@@ -4874,145 +5014,5 @@
   "hora": "18:00",
   "persona": "",
   "titulo": "Maria Eugènia Gay presideix l’acte del dia internacional dels drets humans"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-09T18:10:48+00:00",
-  "id": "c60a7dea20e4",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i Entrepobles sobre la protecció i l'enfortiment de les defensores dels drets humans"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T16:33:36+00:00",
-  "id": "235794626ee4",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Jornada dedicada al reconeixement, la defensa i la protecció de les persones defensores dels drets humans"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-09T14:49:56+00:00",
-  "id": "9815517e867b",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Jordi Valls obre el Congrés ChipNation 2026, el IV Congrés Nacional de la Indústria dels Semiconductors"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-09T14:49:56+00:00",
-  "id": "db4e3b2384ff",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Sara Belbeida participa en la inauguració del projecte «Rexcatering» a Nou Barris"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T12:31:59+00:00",
-  "id": "c847dcf777ba",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació de l'informe «Anàlisi de la desinformació política 2025-2026: verificació dels discursos dels grups del Parlament de Catalunya i del Govern», de Verificat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T12:31:59+00:00",
-  "id": "c60a7dea20e4",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i Entrepobles sobre la protecció i l'enfortiment de les defensores dels drets humans"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T12:31:59+00:00",
-  "id": "0e8d16735874",
-  "fuente": "parlament",
-  "fecha": "2026-12-12",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Recepció institucional a Carles Puigdemont, 130è president de la Generalitat de Catalunya i diputat al Parlament"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-09T12:31:59+00:00",
-  "id": "0a2b6e8fb5fe",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Sonia Fuertes visita el Servei Diürn Poble-Sec per a persones sense llar"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T10:44:00+00:00",
-  "id": "db4e3b2384ff",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Sara Belbeida participa en la inauguració del projecte «Rexcatering» a Nou Barris"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-09T10:44:00+00:00",
-  "id": "c8344bae7e62",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "L’alcalde presenta la nova campanya «Que no caigui», per promoure l’ús del català entre els i les joves"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-09T10:44:00+00:00",
-  "id": "a2830df5e4c2",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-09",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Sara Belbeixa participa en la inauguració del projecte «Rexcatering» a Nou Barris"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T09:06:32+00:00",
-  "id": "91dddc6e4c77",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "Pilar Castillejo",
-  "titulo": "Conferència de premsa de la presidenta del grup de la CUP-DT, Pilar Castillejo, per valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T09:06:32+00:00",
-  "id": "77013f4362a9",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "12:20",
-  "persona": "",
-  "titulo": "Conferència de premsa del portaveu del grup dels Comuns, David Cid, per valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T09:06:32+00:00",
-  "id": "31e1776f1ba4",
-  "fuente": "parlament",
-  "fecha": "2026-12-09",
-  "hora": "12:40",
-  "persona": "",
-  "titulo": "Conferència de premsa del portaveu del grup de Vox, Joan Garriga, per valorar l'actualitat política"
  }
 ]
