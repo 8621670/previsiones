@@ -1,6 +1,196 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "1a66de1741cb",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El Govern participa a la Marató de 3Cat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "b70265f9e362",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "10:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández visita la Fundació Toni Catany."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "5098c5f96334",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "10:30",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler participa en la presentació de la primera maqueta tàctil de la Sagrada Família."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "e1319c29153c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "12:00",
+  "persona": "Olga Pané Mena",
+  "titulo": "La consellera Pané inaugura una plaça a Sant Feliu de Codines ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "e957ee166e0e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "13:30",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor participa en el lliurament de premis de la 'Xa edició de la Milla Solidària de Valldoreix'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "882d73d05188",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "14:00",
+  "persona": "Raúl Moreno Montaña",
+  "titulo": "El conseller Moreno assisteix a la celebració de Santa Llúcia de l'ONCE."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "6543c5685809",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "16:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a les finals del circuit Premier Padel."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "9e933dd71d0f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "17:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a l'eucaristia de gràcies pel ministeri episcopal del Cardenal Joan Josep Omella."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "906284a3ea20",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "18:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a l'espectacle 'L'allau' ."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "2ed2da1367fc",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "10:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó visita Sant Martí de Riucorb."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "dbcc125629f8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "11:00",
+  "persona": "Raúl Moreno",
+  "titulo": "El conseller Moreno inaugura l'ampliació de la Fundació Gandhi."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "d4bc7e679002",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "11:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera N-260."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "d882a8ea2328",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "11:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la celebració ciutadana de la declaració de les catifes de flors, l'espart i la jota com a Patrimoni Cultural Immaterial de la Humanitat ."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "81533a04a88b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "12:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler inaugura deu llambordes Stolpersteine a l'Escala en record dels veïns deportats als camps nazis."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "ffbec1d4e1f8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "12:10",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor inaugura l'Espai Social Plurals."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "21ba815971f0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "18:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler participa en l'acte commemoratiu del setge de Cambrils de 1640."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "ea42f137c1a8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "18:15",
+  "persona": "Òscar Ordeig",
+  "titulo": "El conseller Ordeig presideix la Gala dels Premis Nacionals Millors Olis d'Oliva Verge Extra de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "933b806098eb",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "19:30",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor clou l'acte de commemoració del Dia Internacional dels Drets Humans a la vegueria de Barcelona."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-13T09:00:18+00:00",
+  "id": "5f67e21a322f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-12",
+  "hora": "19:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la Nit de la Cultura i els Premis 31 de Desembre de l'Obra Cultural Balear ."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-13T07:02:59+00:00",
   "id": "2ed2da1367fc",
   "fuente": "generalitat",
@@ -4824,195 +5014,5 @@
   "hora": "10:00",
   "persona": "Alícia Romero",
   "titulo": "La consellera Romero fa un viatge institucional a Brussel·les ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "bebce29b1bd0",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "10:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez finalitza el viatge institucional a Hong Kong."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "9544e1eeabb9",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "12:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor es reuneix amb la Federació Catalana de Basquetbol."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "ff11c27c96cc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "12:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler clou el concert de Nadal de l'Any Irla."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "4b529c59add6",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "15:00",
-  "persona": "Núria Parlon",
-  "titulo": "La consellera Parlon compareix a la Comissió d'Interior i Seguretat Pública."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "5daf22d389b1",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "15:30",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig visita les obres de Pavimentació del Camí d'Arbeca."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "c275abbfcf45",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "16:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler es reuneix amb un grup d'empreses col·laboradores del CIRE."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "bcd62b558dd0",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "17:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor inaugura la reunió del Consell Nacional LGBTI."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "0918cad3610a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "17:45",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig participa en el primer acte de la gira territorial de la futura Llei de l'Alimentació de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "5abaead30061",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "18:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler i la consellera Parlon assisteixen a l'acte de lliurament de la Medalla d'Honor del Parlament de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "53e900ada554",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "18:30",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó clou la jornada 'Diàlegs per la Interculturalitat'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "5f0694249006",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "19:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor i el conseller Moreno participen a la Gala del Dia Internacional del Voluntariat."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "8e8f6f80f3f4",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "12:30",
-  "persona": "Habitatge i Transició Ecològica",
-  "titulo": "La consellera i portaveu Paneque informa dels acords del Govern."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "5383862ce191",
-  "fuente": "acn",
-  "fecha": "2026-12-09",
-  "hora": "00:45",
-  "persona": "",
-  "titulo": "El president de la Generalitat, Salvador Illa, participa a l’acte ‘Catalonia, the Best Gastronomy in the World’ amb Ferran Adrià (hora catalana)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "da5c4a6808fe",
-  "fuente": "acn",
-  "fecha": "2026-12-09",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN parla amb els candidats a la presidència del canal d'Urgell"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "28d63c2b9d36",
-  "fuente": "acn",
-  "fecha": "2026-12-09",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "Condemna a Cimalsa per uns terrenys del Logis Montblanc"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "acf5a1e0ee8b",
-  "fuente": "acn",
-  "fecha": "2026-12-09",
-  "hora": "05:00",
-  "persona": "",
-  "titulo": "L’ACN avança les estrenes cinematogràfiques i en plataformes de la setmana"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "cd401e936465",
-  "fuente": "acn",
-  "fecha": "2026-12-09",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació dels actes de la Festa de Reis d'Igualada"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "7ee6fbc5770d",
-  "fuente": "acn",
-  "fecha": "2026-12-09",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Visita als treballs de prospecció geològica de l'ICGC a Cànoves i Samalús"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "95ba57729202",
-  "fuente": "acn",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "L’Institut d’Estudis Catalans presenta ‘Que no caigui’, la nova campanya protagonitzada per Pep Guardiola"
  }
 ]
