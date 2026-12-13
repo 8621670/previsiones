@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-13T12:04:48+00:00",
+  "id": "586d4e750130",
+  "fuente": "pp",
+  "fecha": "2026-12-12",
+  "hora": "13:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, junto al secretario general del PP, Miguel Tellado, y el alcalde de Toledo y presidente provincial del PP, Carlos Velázquez, realizan una intervención a medios previa a la comida de Navidad del PP de Toledo."
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-13T10:16:35+00:00",
   "id": "ab907470409e",
@@ -5004,15 +5014,5 @@
   "hora": "09:30",
   "persona": "",
   "titulo": "Maria Eugènia Gay inaugura la jornada dels 15 anys de l’Estratègia  BCN Antirumors"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-09T06:36:41+00:00",
-  "id": "6520cb635bc0",
-  "fuente": "generalitat",
-  "fecha": "2026-12-08",
-  "hora": "09:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "(15.00 hora catalana) La consellera Hernández visita el Museum of Modern Art de Nova York."
  }
 ]
