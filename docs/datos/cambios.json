@@ -1,6 +1,426 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "c658f82e0e27",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El Gobierno en funciones, Pedro Sánchez, preside la reunión del Consejo de Política Exterior, que se celebra en el Complejo de la Moncloa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "0e7b319189d9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El presidente del PP del País Vasco, Javier de Andrés, interviene en un desayuno informativo de Fórum Europa, presentado por el secretario general del PP, Miguel Tellado. Hotel Palace"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "44d00970dfd4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Reunión del Consejo de Ministros en funciones. Complejo de La Moncloa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "81333967955e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La FEMP celebra Junta de Gobierno (11:00 h.) y Consejo Territorial (12:00 h.). C/ Nuncio, 8"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "0077d9558f38",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El expresidente del Gobierno Felipe González recibe un reconocimiento público de la Confederación Española de Asociaciones de Jóvenes Empresarios (CEAJE) en la gala de su Premio Nacional Joven Empresario 2026. Auditorio Banco Santander. C/Juan Ignacio Luca de Tena, 11"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "ba0e6e7ba248",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "El PP de Madrid celebra su tradicional cena de Navidad con el presidente del Partido Popular, Alberto Núñez Feijóo, y la presidenta de la Comunidad de Madrid y del PP regional, Isabel Díaz Ayuso. El Mirador de Cuatro Vientos. Ctra. Barrio de la Fortuna, 14"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "c840033e7917",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El INE publica el IPC de noviembre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "d1b0cc71d6f9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El Gobierno aprueba en Consejo de Ministros el decreto ley con la subida de las pensiones para 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "c1936c50eda8",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El Instituto Nacional de Estadística (INE) publica el índice de referencia de arrendamientos de vivienda correspondiente a noviembre de 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "c7a16342e17e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El presidente de CEOE, Antonio Garamendi, inaugura la IV Cumbre del Sector Turístico que reúne a directivos y profesionales del sector bajo el título 'Turismo 2035. Gestionar para seguir liderando'. C/Diego de León, 50"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "76146dbb3c47",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El consejero de Obras Públicas, Vivienda y Movilidad del Gobierno de Canarias, Pablo Rodríguez Valido, participa en un desayuno informativo de Executive Forum. Hotel Puerta América (Av. de América, 41)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "be6a441f3f8e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El ministro de Industria y Turismo, Jordi Hereu, participa en la presentación del libro 'Industria y territorio: imaginarios, política e historia del turismo español'. Ministerio"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "0b6baedb3122",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "La jueza que investiga la muerte del fundador de Mango Isak Andic interroga a varios testigos, entre ellos el abogado Miquel Roca. Juzgado de instrucción número 5"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "95192ed8c9eb",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Segunda y última sesión de un juicio contra un hombre que se enfrenta a una petición de cárcel de 28 años por ofrecer a su pareja para que otros la agredieran sexualmente mientras ella se encontraba \"dormida o inconsciente\", totalmente ajena a los hechos. Audiencia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "fdb060743424",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El condenado por el asesinato machista de Can Pastilla cuando María del Rosario Díaz, de 30 años, fue asesinada a puñaladas dentro de un coche ante su hija menor por su pareja, afronta un nuevo juicio en la Audiencia de Palma por intento de homicidio junto a otros cinco acusados. Audiencia Provincial"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "6ce4d20c7cac",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia Nacional reanuda el juicio de una rama del caso 3 % por supuestas irregularidades en adjudicaciones públicas de la Generalitat de Cataluña a un presunto cártel de empresas para proyectos de infraestructuras con los informes finales de las defensas. C/ Génova"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "261a5306d354",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El Tribunal Supremo revisa la sentencia que condenó al expresidente de la Federación Española de Fútbol Luis Rubiales por un beso no consentido a la jugadora Jenni Hermoso"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "d94141b9a42e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La defensa del exasesor ministerial Koldo García y varios empresarios investigados por presuntas irregularidades en contratos públicos de mascarillas están citados en la Audiencia Nacional para recoger presencialmente los discos duros y dispositivos electrónicos que les intervino la Guardia Civil en el marco del denominado caso Koldo. C/García Gutiérrez s/n"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "de20b6d32f64",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia Nacional continúa juzgando a seis acusados de captación de yihadistas y adoctrinamiento terrorista que fueron absueltos en un principio, pero respecto a quienes un tribunal ordenó repetir el juicio a petición de la Fiscalía. C/García Gutiérrez s/n"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "38367b62b687",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La Audiencia de Las Palmas juzga a dos ciudadanos de Senegal acusados de ser los patrones de una neumática con 26 inmigrantes a bordo rescatada al sur de Gran Canaria el pasado 14 de enero. Audiencia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "a9840c6efd0b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El ministro del Interior Fernando Grande-Marlaska, preside la Mesa de Valoración de la Amenaza Terrorista. Ministerio del Interior"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "7d2a49d0a920",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "El ministro del Interior, Fernando Grande-Marlaska, asiste al pleno del Consejo Superior de Tráfico. Ministerio"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "b4477da9b6b1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "El rey clausura los cursos de defensa nacional impartidos en el Centro Superior de Estudios de la Defensa Nacional (CESEDEN) en 2026. Asiste el ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones, Félix Bolaños"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "2eb0501e1f4c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "La Conferencia Episcopal Española (CEE) presenta los resultados de la asignación tributaria en favor de a Iglesia católica 2025, correspondientes a la campaña de la renta de 2026. C/ Añastro, 1"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "b42a29fed590",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Nationale-Nederlanden San Silvestre Vallecana presenta oficialmente su edición de 2026 en un acto que contará con la presencia del alcalde de Madrid, José Luis Martínez-Almeida. Auditorio de Madrid in Game, en la Casa de Campo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "eeeb7950b17f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La Asociación Española de Vacunología (AEV) presenta su primer Barómetro de confianza vacunal en España. C/Santa Isabel, 51"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "ef3440c5a208",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Desayuno informativo sobre 'las puertas secretas al porno y a la pederastia que tienen Youtube, Instagram y Tik Tok', que convoca la Plataforma Control Z y clausura la fiscal de Sala Coordinadora de Menores, María Teresa Vicente Calvo. Avenida de América, 24"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "0646a5eb3016",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El Centro de Investigación Ageingnomics de Fundación Mapfre presenta la séptima edición del 'Barómetro del Consumidor Sénior'. Paseo de Recoletos, 23"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "3906cc495e53",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La ministra de Igualdad, Ana Redondo, preside la reunión del Comité de crisis institucional para analizar los últimos asesinatos por violencia de género. Ministerio de Igualdad"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "65da519c99de",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El comité de huelga en la educación pública no universitaria madrileña convoca una manifestación desde la Consejería de Educación hasta la de Hacienda en la décima semana de paro indefinida. C/Alcalá, 32"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "0d945071c123",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "La ministra de Juventud e Infancia, Sira Rego, interviene, por vía telemática, en la Asamblea del Consejo Estatal de Participación de la Infancia y de la Adolescencia (CEPIA)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "f872c352228e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "Los Reyes entregan de los Premios Nacionales de Cultura 2024 y 2025, un acto en el que también participará el ministro de Cultura en funciones, Ernest Urtasun. Museo Reina Sofía"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "52843c0a13d7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Lectura de nominaciones de los Premios Goya 2027, que darán a conocer los actores Irene Escolar y Ricardo Gómez. Academia de Cine (C/ Zurbano, 3)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "5417dfbef997",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Fundación Alternativas publica su informe sobre el estado de la cultura en España que bajo el título 'El impacto disruptivo de la IA' analiza los grandes dilemas del cine, la literatura, la música y las artes escénicas. En línea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "dbfc3abaf81c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Isabel Coixet recibe el Premio Antonio de Sancha 2026, que concede la Asociación de Editores de Madrid. Instituto Cervantes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "26970387c60b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "El Ballet de Kiev presenta el clásico 'El Cascanueces'. Teatro Coliseum (Gran Vía de les Corts Catalanes, 595)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "865c72c6e443",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "El Basque Culinary Center acoge '300 HARITZ | Landu. Moztu. Elkartu', una experiencia sobre las raíces y el futuro de la cocina vasca. Basque Culinary"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "5b49392a3bcf",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "El actor José Sacristán protagoniza la nueva sesión del ciclo 'La 'buena estrella' alrededor de la función 'El hijo de la cómica'. Paraninfo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "d14b96570a33",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Ceremonia de entrega de los Premios de la Academia de las Artes Digitales en el ámbito catalán. C/ Doctor Trueta, 196"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "f47d04ab0dab",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "La vicepresidenta segunda y ministra de Trabajo y Economía Social en funciones, Yolanda Díaz, asiste a la presentación del libro 'Revés', de Jesús Ruiz Mantilla. Fundación Ortega-Marañón"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "5a23e1977314",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Tercera edición de La Nit de LOS40 con la participación de Els Catarres, Nil Moliner, Miki Núñez, The Tyets, Ginestà o Flashy Ice Cream, mientras Estopa recibirá el premio Icona. Teatre Victòria"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T21:57:50+00:00",
+  "id": "13fdcee9ebaa",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-15",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Concierto del cantante Álex Ubago en la gira '¿Qué pides tú?'. Auditorio de Tenerife. EFE"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-14T20:12:56+00:00",
   "id": "610de0ac1d5f",
   "fuente": "moncloa",
@@ -4650,425 +5070,5 @@
   "hora": "09:30",
   "persona": "",
   "titulo": "Segunda jornada del tercer y último debate sobre el estado de la región de Castilla-La Mancha de la legislatura, en la que se debatirán y votarán las resoluciones de los grupos parlamentarios. Cortes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "93cc49a976bc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El Congreso celebra la primera de las dos Jornadas de Puertas Abiertas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "7c7f7dbaa88e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La Fundación Gaspar Torrente, vinculada a CHA, entrega a la presidenta del Congreso, Francina Armengol, el Estatuto de Caspe en su 90 aniversario"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "93def4cc5bb5",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Reunión de la Junta Electoral Central. Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "29f99c0695af",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": null,
-  "persona": "",
-  "titulo": "LORENZO OLARTE.- El ministro de Política Territorial y Memoria Democrática, Ángel Víctor Torres, asiste al acto de entrega de la Gran Cruz de la Real y Distinguida Orden Española de Carlos III a Lorenzo Olarte, expresidente del Gobierno de Canarias, a título póstumo. Delegación del Gobierno"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "e73591bea417",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El Ministerio de Trabajo publica la estadística de siniestralidad laboral del mes de octubre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "a3629654020f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Fira de Barcelona presenta su balance de actividad durante el año 2026. Recinto Montjuïc"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "f938443f7a92",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La dirección de Ford Almussafes ha convocado a los sindicatos de la factoría valenciana a una nueva reunión para la negociación del expediente de regulación temporal de empleo para 2027. Factoría Ford"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "ba2560bc4874",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Inauguración de la sede del Centro de Fabricación Avanzada para la Automoción, el proyecto impulsado por Mercedes, Gestamp y Mondragón con el apoyo del Gobierno Vasco. Errotaurra"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "0e871bf423a7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Presentación de los principales resultados del IV Informe sobre el estado y evolución de las migraciones y la convivencia intercultural en España 2026 de CONVIVE Fundación CEPAIM. C/ de Juan de Mariana, 5"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "247d3c9cc5bb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Provincial de Madrid juzga a una madre y a su pareja acusados de llevarse a sus tres hijos, de entre 10 y 14 años, del centro de menores donde se encontraban ingresados. C/ Santiago de Compostela, 96"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "f566b64cd016",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Última sesión del juicio al autor del triple atropello mortal en diciembre de 2022, cuando conducía ebrio un vehículo de alta gama a más del doble de la velocidad permitida, con la declaración del acusado. Ciudad de la Justicia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "256641885f06",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La fragata Blas de Lezo regresa a su base en Ferrol tras permanecer desplegada en las últimas semanas con una de las agrupaciones navales permanentes de la OTAN. Arsenal Militar"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "e31bbafefe61",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Las fuerzas de seguridad dan detalles sobre un dispositivo contra el tráfico de cocaína en el Puerto de Barcelona. Comisaría de Travessera de les Corts, 321"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "1b4252aa94a7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La embajadora de España ante la Conferencia de Desarme, María Bassols, interviene en el encuentro organizado por el INCIPE 'El desarme en tiempos convulsos'. En línea"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "5991c6a0d0d5",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El ministro de la Presidencia, Justicia y Relaciones con las Cortes, Félix Bolaños, inaugura la nueva sede de Fiscalía General del Estado. Paseo de la Castellana, 19"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "dbab3168f161",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La ministra de Defensa en funciones, Margarita Robles, preside el acto de imposición de Cruces al Mérito Militar con distintivo amarillo y blanco a miembros de la Unidad Militar de Emergencias. Base Aérea"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "aa7ec7f3557a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El presidente del Consejo General de la Abogacía Española, Salvador González, informa en rueda de prensa de un asunto de interés para los abogados jóvenes. Paseo de Recoletos, 13"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "a705580f302a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Asamblea general promovida por el comité de huelga de la educación pública no universitaria de la Comunidad de Madrid. CCOO (C/Lope de Vega, 38)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "95504694b438",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Asociación Española del Fundraising (AEFr) presenta el Perfil del donante 2026 en el marco del encuentro 'El estado del fundraising en España' sobre la captación de fondos. C/Aravaca, 22"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "f2c6c6e107d3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La reina Letizia y la reina Sofía presiden el acto organizado con motivo del 40 aniversario de FAD Juventud. Palacio Real de El Pardo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "17e02f6e6388",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El emprendedor mexicano Lucio Usobiaga mantiene un encuentro con la prensa antes de recoger el Basque Culinary World Prize 2026. Basque Culinary Center"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "20329c0583ee",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentación de la nueva plataforma de arte y cultura The New Renaissance, impulsada por Sarah Roselló, fundadora de Be Art. Museo Thyssen"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "378844ba3064",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El actor Ginés García Millán y Benito Rabal presentan el documental '200 vidas. Paco Rabal', sobre el padre del cineasta aguileño. Ayuntamiento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "3f891d14909d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Presentación de una talla de la Virgen de la Concepción, atribuida a la escuela española del siglo XVIII y que se incorpora al Museo de La Rioja. C/San Agustín, 23"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "cd174aa01a14",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "El Premio Adonáis de Poesía celebra su 80 edición. Biblioteca Nacional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "56a275daa45d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La actriz Beatriz Arjona y el actor Pablo Gómez-Pando desvelarán las finalistas de la sexta edición de los Premios Carmen, que concede la Academia de Cine de Andalucía. Diputación Provincial de Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "50bdaeff8cae",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El actor y dramaturgo Rafael Álvarez El Brujo pone en escena su nueva obra 'La segunda venida de Cristo o El yoga de Jesús'. Teatro de las Esquinas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "4280b01b97d8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Cristina y Amparo Llanos, de Dover, participan en las primeras jornadas 'Mujeres y libros' para compartir su recorrido creativo desde la música hasta la literatura. Auditorio Príncipe Felipe"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "9996cf17be11",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Concierto de Love of Lesbian. Roig Arena"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "0105c2dd09b9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Concierto de Hens para presentar en directo 'Una mudanza', su tercer álbum de estudio. Roig Arena (Sala Auditorio)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "0388a9ffd34a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "Los Gofiones y Los Sabandeños se reúnen en un concierto de Navidad organizado por le Ayuntamiento de Telde. Plaza de San Juan"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "c8a8d57dd7c8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "09:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Participa en la reunión del ECOFIN, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "6722528e6ed3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "09:30",
-  "persona": "Sara Aagesen",
-  "titulo": "Participa en el Consejo Europeo de Medio Ambiente, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "8b7ab133e046",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Inaugura la nueva sede de Fiscalía General del Estado, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "d7c339eff269",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside el acto de imposición de Cruces al Mérito Militar con distintivo Amarillo y Blanco a miembros de la Unidad Militar de Emergencias en las instalaciones del Cuartel General de la UME en la Base Aérea de Torrejón (Madrid)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "c732daca264c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Asiste al acto de entrega de la Gran Cruz de la Real y Distinguida Orden Española de Carlos III a Lorenzo Olarte, expresidente del Gobierno de Canarias, a título póstumo, en la sede de la Delegación del Gobierno en Canarias."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "3ec6fdd9cd38",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": null,
-  "persona": "Sira Rego",
-  "titulo": "Viaja a la República Federal de Alemania."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "1fcf9cd209cc",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "10:30",
-  "persona": "Sira Rego",
-  "titulo": "Interviene en un coloquio, en la Sala Europasaal del Parlamento Federal alemán, en Berlín."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "90a02e8db8c2",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "13:00",
-  "persona": "Sira Rego",
-  "titulo": "Interviene en una rueda de prensa, en el Parlamento Federal alemán, en Berlín."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "1815cae74299",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, els Comuns i la CUP-DT amb el comitè d'empresa de Vicens Vives"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "4564d5cf29d9",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i amb l'Associació Entrepobles sobre la protecció i l'enfortiment de les persones defensores dels drets humans"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "945255ee2f3a",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita les instal·lacions de Comexi Group"
  }
 ]
