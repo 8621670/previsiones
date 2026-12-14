@@ -1,5 +1,145 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "610de0ac1d5f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Política Exterior, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "8567d2654d3c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "1bd33a14fcc8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": null,
+  "persona": "Carlos Cuerpo",
+  "titulo": "Continua viaje en los Estados Unidos de América."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "5f0e9e373f7b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "14:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en las reuniones del G20, en Miami."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "d469fb0f4a86",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "Yolanda Díaz",
+  "titulo": "Asiste a la presentación del libro 'Revés', de Jesús Ruiz Mantilla, en la Fundación Ortega-Marañón, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "9b893cce9904",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Acompaña a S.M. el Rey, que preside la clausura de los cursos de Defensa Nacional, en el Centro Superior de Estudios de la Defensa Nacional, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "813aac54dd57",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Preside la Mesa de Valoración de la Amenaza Terrorista, en la sede del Ministerio del Interior."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "965de68d1e2d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "16:30",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Asiste al pleno del Consejo Superior de Tráfico, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "cd7609c06892",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "13:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Participa en la presentación del libro 'Industria y territorio: imaginarios, política e historia del turismo español', en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "f316d4aca38c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "Luis Planas",
+  "titulo": "Participa en el Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "70807a67eb68",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "11:30",
+  "persona": "Ernest Urtasun",
+  "titulo": "Entrega, junto a SS. MM. los Reyes, los Premios Nacionales de Cultura 2024 y 2025, en el Museo Nacional Centro de Arte Reina Sofía (MNCARS)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "2a1b9c8bb831",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "Ana Redondo",
+  "titulo": "Preside la reunión del Comité de crisis institucional para analizar los últimos asesinatos por violencia de género, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "46eb1f7727a9",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "17:30",
+  "persona": "Sira Rego",
+  "titulo": "Interviene, por vía telemática, en la Asamblea del Consejo Estatal de Participación de la Infancia y de la Adolescencia (CEPIA)."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T20:12:56+00:00",
+  "id": "5b7ddce469e6",
+  "fuente": "parlament",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-14T18:15:01+00:00",
   "id": "4ba856c8b2c6",
@@ -4930,145 +5070,5 @@
   "hora": "11:30",
   "persona": "Josep Rull",
   "titulo": "El president, Josep Rull, visita les instal·lacions de Comexi Group"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "eba1e8a76ffa",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "19:10",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, fa una visita institucional a l'Ajuntament de Llers"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "2828f8372e03",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb el comitè d'empresa de Vicens Vives"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "f7994fc89579",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Conferència de premsa del grup d'ERC amb l'Associació de Drets Sexuals i Reproductius i amb Entrepobles sobre la protecció i l'enfortiment de les persones defensores dels drets humans"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "164536bae2bf",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita Comexi Group"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-10T20:24:29+00:00",
-  "id": "f32a589e970e",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "19:10",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita l'Ajuntament de Llers"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T18:26:25+00:00",
-  "id": "d7efba6fb96c",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "09:15",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita l'empresa Galetes Trias"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T18:26:25+00:00",
-  "id": "164536bae2bf",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita Comexi Group"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T18:26:25+00:00",
-  "id": "ed69245e46c9",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "16:15",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita les instal·lacions del Grup Padrosa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T18:26:25+00:00",
-  "id": "b945604b58b9",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "17:45",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita el Museu de la Tècnica de l'Empordà"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T18:26:25+00:00",
-  "id": "f32a589e970e",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "19:10",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita l'Ajuntament de Llers"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T16:38:12+00:00",
-  "id": "f23be3d59e92",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Laia Bonet fa balanç de Barcelona 2026, Capital Mundial de l’Arquitectura"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T16:38:12+00:00",
-  "id": "0f4220394a4a",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Jaume Collboni participa a la presentació del balanç de l’exercici 2025 de Fira de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T14:56:02+00:00",
-  "id": "2828f8372e03",
-  "fuente": "parlament",
-  "fecha": "2026-12-10",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups del PSC-Units, Junts, ERC, Comuns i CUP-DT amb el comitè d'empresa de Vicens Vives"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T14:56:02+00:00",
-  "id": "308c12eee84d",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-11",
-  "hora": "18:30",
-  "persona": "Txema Oleaga Zalvidea",
-  "titulo": "El senador por Bizkaia, Txema Oleaga Zalvidea, asiste a la XII Edición de los Premios por la Igualdad Lentxu Rubial, organizada por la Fundación Ramón Rubial (Fundación de Trabajadores de la Siderurgia Integral `Alhóndiga Municipal´, c/ Murrieta, 6-10). Barakaldo (Bizkaia)"
  }
 ]
