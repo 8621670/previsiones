@@ -1,5 +1,151 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "c051caa169d8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-13",
+  "hora": "08:30",
+  "persona": "Salvador Illa",
+  "titulo": "Declaració del president de la Generalitat.",
+  "antes": {
+   "hora": "08:30",
+   "lugar": "Palau de la Generalitat., Barcelona"
+  },
+  "despues": {
+   "hora": "08:30",
+   "lugar": "Palau de la Generalitat., Barcelona"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "d64d70448a54",
+  "fuente": "generalitat",
+  "fecha": "2026-12-13",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Agenda institucional dels actes de comiat del president Pasqual Maragall i el dispositiu organitzatiu i operatiu."
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "0560240da57b",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Comissió d'Investigació sobre la Repressió Exercida contra Dones Menors d'Edat pel Patronato de Protección a la Mujer entre el 1941 i el 1981",
+  "antes": {
+   "hora": "10:00",
+   "lugar": "Sessió ordinària, Sala 1"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "(Desconvocat/ada: 14/12/2026)"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "b7ef363683f2",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, fa una declaració institucional amb motiu de la mort de Pasqual Maragall, 127è president de la Generalitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "22c3e4ddc7d3",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Mesa del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "0e81ca6437ab",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Junta de Portaveus"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "4ba856c8b2c6",
+  "fuente": "parlament",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Mesa del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "5b7ddce469e6",
+  "fuente": "parlament",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "7eeec63e8b4f",
+  "fuente": "parlament",
+  "fecha": "2026-12-17",
+  "hora": null,
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "d3664cd3ba11",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Roda de premsa posterior a la reunió entre la Paeria, la Diputació de Lleida i la Diputació d'Osca"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "85336ff7b176",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "16:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència representants del programa INSERLAB, de la Universitat Rovira i Virgili"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "124d32753dda",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "18:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte d'homenatge a Josep Maria Sans Travé"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:12:08+00:00",
+  "id": "f59014778f4a",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "19:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte de celebració de la vuitena edició dels Premis Inclusius de l'Esport Català"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-14T07:02:52+00:00",
   "id": "c051caa169d8",
@@ -4876,135 +5022,5 @@
   "hora": "10:30",
   "persona": "Eva Menor Cantador",
   "titulo": "La consellera Menor participa en Comissió Nacional per a una intervenció coordinada contra les Violències Masclistes (CNVM)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "f4a6956b5732",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero continua el seu viatge institucional a Brussel·les ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "17a11f7679dd",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "11:30",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat viatja a Boston en una visita institucional."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "20feb28b4238",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "Raúl Moreno",
-  "titulo": "El conseller Moreno participa en la presentació del nou model i imatge del Carnet Jove."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "9f18117a0fe7",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó clou la presentació sobre les recomanacions de l'ús de la IA en l'entorn educatiu."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "6f7e2d2f4fae",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "14:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque signa el conveni d'adjudicació del nou servei de protecció integral en l'àmbit de l'habitatge ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "0d1121529e27",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "15:30",
-  "persona": "",
-  "titulo": "El conseller Vila visita Perpinyà."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "81a800b51d94",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "15:45",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig assisteix a la cloenda del dinar amb motiu de la XVI edició dels Premis Pronosporc."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "8670ec50a579",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "16:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler assisteix a la cerimònia de jura o promesa i Imposició de toga als nous col·legiats del Col·legi de Graduats Socials."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "d331102f7095",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "16:35",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor inaugura el 18è aniversari de l'Observatori contra l'LGTBI-fòbia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "4bfeacbb7c2d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "17:45",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig participa en el segon acte de la gira territorial de la futura Llei de l'Alimentació de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "c71fb7dcc4dd",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "17:45",
-  "persona": "Núria Parlon",
-  "titulo": "La consellera Parlon participa en l'acte de nomenament dels nous sergents i sergentes del Cos de Mossos d'Esquadra."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "badd2241b402",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "18:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler inaugura l'exposició 'Així és la guerra… Diaris personals de combatents (1936-1939)'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "08408d1ddd01",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "19:30",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno assisteix a la gala dels 40 anys del Carnet Jove."
  }
 ]

@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T07:02:52+00:00",
- "total": 2255,
+ "generado": "2026-12-14T09:12:09+00:00",
+ "total": 2262,
  "actos": [
   {
    "fuente": "diba",
@@ -42877,7 +42877,7 @@
    "hora": "08:30",
    "lugar": "Palau de la Generalitat., Barcelona",
    "notas": [
-    "El president de la Generalitat, Salvador Illa, farà una declaració institucional a les 8.30h des del Palau de la Generalitat per enviar una missatge de condol per la mort del president Pasqual Maragall i Mira."
+    "El president de la Generalitat, Salvador Illa, farà una declaració institucional a les 8.30h des del Palau de la Generalitat per enviar un missatge de condol per la mort del president Pasqual Maragall i Mira."
    ],
    "temas": [],
    "personas_vigiladas": [
@@ -42885,9 +42885,9 @@
    ],
    "relevante": true,
    "id": "c051caa169d8",
-   "estado": "nuevo",
+   "estado": "modificado",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "pp",
@@ -42904,9 +42904,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "0df6ce38a832",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -42925,7 +42925,7 @@
    "id": "abeb247dea5a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T20:19:05+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "pp",
@@ -42944,9 +42944,30 @@
    ],
    "relevante": true,
    "id": "8e373c126087",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-13",
+   "titulo": "Agenda institucional dels actes de comiat del president Pasqual Maragall i el dispositiu organitzatiu i operatiu.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "10:00",
+   "lugar": "Palau de la Generalitat (entrada per c. Sant Sever)., Barcelona",
+   "notas": [
+    "L'agenda institucional dels actes de comiat del president Pasqual Maragall i el dispositiu organitzatiu i operatiu previst per facilitar-ne la cobertura informativa del 15 de desembre al 17 de desembre serà el següent:"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d64d70448a54",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-14T09:12:08+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "pp",
@@ -42963,9 +42984,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "17ecea676f18",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -42987,7 +43008,7 @@
    "id": "69a84810b064",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T22:03:23+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43009,7 +43030,7 @@
    "id": "8e1a9445c84f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T22:03:23+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -43130,7 +43151,7 @@
    "id": "f6f572fbd5e0",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T22:03:23+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -43149,7 +43170,7 @@
    "id": "13f9ddf02fc3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T20:19:05+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43171,7 +43192,7 @@
    "id": "d8daa0ae3bd7",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T22:03:23+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "pp",
@@ -43188,9 +43209,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "e933ce5b462d",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -43231,7 +43252,7 @@
    "id": "a44ea9157d37",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T22:03:23+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43253,7 +43274,7 @@
    "id": "c210fc8af0bb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T22:03:23+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "pp",
@@ -43270,9 +43291,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "535396fbd727",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -43369,9 +43390,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "4f106a8c2139",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43393,7 +43414,7 @@
    "id": "18a4310bd010",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T22:03:23+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "pp",
@@ -43410,9 +43431,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "883606c257ab",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -43448,9 +43469,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "68e86749dea1",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "pp",
@@ -43467,9 +43488,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "3f0df7579f71",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -43488,7 +43509,7 @@
    "id": "2c5dbab2f6ac",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-12T20:19:05+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -43505,9 +43526,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "5835efc17bbb",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -43524,9 +43545,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "5c36b2c589f9",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -43545,7 +43566,7 @@
    "id": "8ea8e450c5de",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43567,7 +43588,7 @@
    "id": "43a4189b6e5a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
@@ -43611,7 +43632,7 @@
    "id": "3ede5688e17e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43633,7 +43654,7 @@
    "id": "355995a3533f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43655,7 +43676,7 @@
    "id": "8d6f8c62c69e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43677,7 +43698,7 @@
    "id": "1b6cc846822c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -43696,7 +43717,7 @@
    "id": "ce6920279227",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -43715,7 +43736,7 @@
    "id": "62bfc1c90ea7",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43737,7 +43758,7 @@
    "id": "445f258651e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43759,7 +43780,7 @@
    "id": "39f0068e3cd2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43781,7 +43802,7 @@
    "id": "ae9352d1c93b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43803,7 +43824,7 @@
    "id": "291278e68ab0",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43825,7 +43846,7 @@
    "id": "7acd30bad2fb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43847,7 +43868,7 @@
    "id": "8471fbf120f8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43869,7 +43890,7 @@
    "id": "60c1c0169ca5",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
@@ -43913,7 +43934,7 @@
    "id": "c806cac4cc28",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43935,7 +43956,7 @@
    "id": "0b59c8ff4e19",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43957,7 +43978,28 @@
    "id": "9fdb3da56c17",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-14",
+   "titulo": "Comissió d'Investigació sobre la Repressió Exercida contra Dones Menors d'Edat pel Patronato de Protección a la Mujer entre el 1941 i el 1981",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": "10:00",
+   "lugar": "(Desconvocat/ada: 14/12/2026)",
+   "notas": [],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "0560240da57b",
+   "estado": "modificado",
+   "visto_primera_vez": "2026-12-11T20:22:42+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -43979,7 +44021,7 @@
    "id": "398a0ce2ca23",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44001,7 +44043,7 @@
    "id": "f63a1910af95",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -44018,9 +44060,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "d19be70f7208",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -44041,7 +44083,7 @@
    "id": "411a0fba7b04",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44063,7 +44105,7 @@
    "id": "5b6f71d556ba",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44085,7 +44127,7 @@
    "id": "b32652b8d73a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44107,7 +44149,7 @@
    "id": "41391a075dab",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44129,7 +44171,7 @@
    "id": "df91a083c653",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44151,7 +44193,7 @@
    "id": "a095dbfd923b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44173,7 +44215,7 @@
    "id": "0d34df564224",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44195,7 +44237,7 @@
    "id": "c96b2920567f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44217,7 +44259,7 @@
    "id": "1e184b08bd83",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44239,7 +44281,7 @@
    "id": "47548e02ebd3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44261,7 +44303,7 @@
    "id": "8b8ec088dcb0",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44283,7 +44325,7 @@
    "id": "aec335368985",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44305,7 +44347,7 @@
    "id": "a5e39047fef2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44327,30 +44369,7 @@
    "id": "2c118feef275",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
-  },
-  {
-   "fuente": "parlament",
-   "organismo": "Parlament de Catalunya",
-   "persona": "",
-   "cargo": "",
-   "fecha": "2026-12-14",
-   "titulo": "Comissió d'Investigació sobre la Repressió Exercida contra Dones Menors d'Edat pel Patronato de Protección a la Mujer entre el 1941 i el 1981",
-   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
-   "hora": "10:00",
-   "lugar": "Sessió ordinària, Sala 1",
-   "notas": [
-    "Emissió en directe"
-   ],
-   "temas": [
-    "plenos"
-   ],
-   "personas_vigiladas": [],
-   "relevante": true,
-   "id": "0560240da57b",
-   "estado": "vigente",
-   "visto_primera_vez": "2026-12-11T20:22:42+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
@@ -44395,7 +44414,7 @@
    "id": "d19a9ac02f8f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -44412,9 +44431,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "e598642374bd",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44436,7 +44455,7 @@
    "id": "37f56e16f0d6",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44458,7 +44477,7 @@
    "id": "14ad8b891cee",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44480,7 +44499,7 @@
    "id": "d38378b40ef6",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44504,7 +44523,7 @@
    "id": "e6ab6c0fe25b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
@@ -44548,7 +44567,7 @@
    "id": "fca5c3c3b222",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -44565,9 +44584,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "933fda522899",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44589,7 +44608,7 @@
    "id": "04797735ec05",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44611,7 +44630,7 @@
    "id": "c8cb090a96de",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44633,7 +44652,7 @@
    "id": "c7f4188fe12c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -44650,9 +44669,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "ddc9e3925aed",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -44669,9 +44688,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "88898b404323",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44693,7 +44712,26 @@
    "id": "d0d155b8e2e3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "Josep Rull",
+   "cargo": "El president",
+   "fecha": "2026-12-14",
+   "titulo": "El president, Josep Rull, fa una declaració institucional amb motiu de la mort de Pasqual Maragall, 127è president de la Generalitat",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": "11:00",
+   "lugar": "Despatx d'audiències, Emissió en directe",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b7ef363683f2",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-14T09:12:08+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44715,7 +44753,7 @@
    "id": "e04c93b71d27",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44737,7 +44775,7 @@
    "id": "d0729a8d51aa",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44759,7 +44797,7 @@
    "id": "416b1ecff473",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44781,7 +44819,7 @@
    "id": "3706f015466b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -44800,9 +44838,9 @@
    "personas_vigiladas": [],
    "relevante": true,
    "id": "c30f419d97ae",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -44825,7 +44863,7 @@
    "id": "7a107f009243",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44847,7 +44885,7 @@
    "id": "0369fc59453e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44869,7 +44907,7 @@
    "id": "5838a9cac149",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44891,7 +44929,7 @@
    "id": "923dc760fbcd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44913,7 +44951,7 @@
    "id": "665579a9b6d3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44935,7 +44973,7 @@
    "id": "7d033c1f78f4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -44954,7 +44992,7 @@
    "id": "8bf633902fe8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44976,7 +45014,7 @@
    "id": "fe5368959a29",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -44998,7 +45036,7 @@
    "id": "25a6eab5b944",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -45015,9 +45053,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "3096dc2f91bf",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45039,7 +45077,7 @@
    "id": "3b70ae787a9a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45061,7 +45099,7 @@
    "id": "424a985f25a9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -45082,7 +45120,7 @@
    "id": "3cf0d67f0498",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45104,7 +45142,7 @@
    "id": "c571da9b07b2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45126,7 +45164,7 @@
    "id": "bd9ea6925669",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -45147,7 +45185,7 @@
    "id": "c6a635157582",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45169,7 +45207,7 @@
    "id": "b4b62a8ef0ca",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -45207,9 +45245,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "da70649c607c",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -45226,7 +45264,7 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "d3664cd3ba11",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
    "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
   },
@@ -45250,7 +45288,7 @@
    "id": "c97e0cac9d83",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45272,7 +45310,47 @@
    "id": "1a72e67674bc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-14",
+   "titulo": "Mesa del Parlament",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": "12:30",
+   "lugar": "Sessió ordinària, Sala de mesa",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "22c3e4ddc7d3",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-14T09:12:08+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-14",
+   "titulo": "Junta de Portaveus",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": "13:00",
+   "lugar": "Sessió ordinària, Sala de grups",
+   "notas": [],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "0e81ca6437ab",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-14T09:12:08+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45294,7 +45372,7 @@
    "id": "669de521b410",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -45311,9 +45389,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "f7ebe5d5efe3",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45335,7 +45413,7 @@
    "id": "1cad18dcd4aa",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -45358,7 +45436,7 @@
    "id": "392d12cf49e2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -45379,7 +45457,7 @@
    "id": "ce314a7c5351",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45401,7 +45479,7 @@
    "id": "0b19ab8c7b77",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45423,7 +45501,7 @@
    "id": "3b6e7512f3cf",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -45446,7 +45524,7 @@
    "id": "ea6491a86d79",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45469,7 +45547,7 @@
    "id": "a0325d56e236",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45492,7 +45570,7 @@
    "id": "d5dfa15d1fbd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -45511,9 +45589,9 @@
    "personas_vigiladas": [],
    "relevante": true,
    "id": "4ab4e7b35893",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45532,7 +45610,7 @@
    "id": "b2999e72a9e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45554,7 +45632,7 @@
    "id": "6faacedda6c1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45571,7 +45649,7 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "85336ff7b176",
-   "estado": "vigente",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
    "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
   },
@@ -45595,7 +45673,7 @@
    "id": "a093251b5915",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45614,7 +45692,7 @@
    "id": "339dbe77e054",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45633,7 +45711,7 @@
    "id": "4739d22773da",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45650,7 +45728,7 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "124d32753dda",
-   "estado": "vigente",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
    "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
   },
@@ -45695,7 +45773,7 @@
    "id": "a6111e5d0575",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45717,7 +45795,7 @@
    "id": "105835d5bc57",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -45734,9 +45812,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "495b06aa1f43",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45758,7 +45836,7 @@
    "id": "961efbf7db02",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "acn",
@@ -45775,9 +45853,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "750273e4d1bb",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45799,7 +45877,7 @@
    "id": "af0608cc3449",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45821,7 +45899,7 @@
    "id": "9bb8ed1cbe6c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -45840,7 +45918,7 @@
    "id": "2a01756af42b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "parlament",
@@ -45857,7 +45935,7 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "f59014778f4a",
-   "estado": "vigente",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-11T20:22:42+00:00",
    "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
   },
@@ -45876,9 +45954,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "d37b287af174",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45900,7 +45978,7 @@
    "id": "6df262df4d04",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45922,7 +46000,7 @@
    "id": "0086dcc185ca",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -45941,7 +46019,7 @@
    "id": "2735034c9a26",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45963,7 +46041,7 @@
    "id": "9b6a784087c9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -45985,7 +46063,7 @@
    "id": "6c6e90b187c4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -46023,9 +46101,9 @@
    "personas_vigiladas": [],
    "relevante": true,
    "id": "a3acf9828015",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-14T07:02:52+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "moncloa",
@@ -46044,7 +46122,7 @@
    "id": "36af4586d332",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T20:18:50+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -46066,7 +46144,7 @@
    "id": "7a6e6c637855",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -46088,7 +46166,7 @@
    "id": "b0fe172615e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-13T21:59:32+00:00",
-   "visto_ultima_vez": "2026-12-14T07:02:52+00:00"
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
@@ -46132,6 +46210,25 @@
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
    "visto_ultima_vez": "2026-12-11T20:22:42+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-15",
+   "titulo": "Mesa del Parlament",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": "09:30",
+   "lugar": "Sessió ordinària, Sala de mesa",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4ba856c8b2c6",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-14T09:12:08+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
@@ -46197,6 +46294,29 @@
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
    "visto_ultima_vez": "2026-12-11T20:22:42+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-15",
+   "titulo": "Ple del Parlament",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": "12:00",
+   "lugar": "Sessió ordinària, Saló de sessions",
+   "notas": [
+    "Emissió en directe"
+   ],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "5b7ddce469e6",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-14T09:12:08+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
@@ -46285,6 +46405,30 @@
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
    "visto_ultima_vez": "2026-12-11T20:22:42+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-17",
+   "titulo": "Ple del Parlament",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": null,
+   "lugar": "17:30 o en acabar la sessió plenària anterior, Sessió específica",
+   "notas": [
+    "Saló de sessions",
+    "Emissió en directe"
+   ],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "7eeec63e8b4f",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-14T09:12:08+00:00",
+   "visto_ultima_vez": "2026-12-14T09:12:08+00:00"
   },
   {
    "fuente": "diba",
