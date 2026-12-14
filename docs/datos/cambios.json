@@ -1,6 +1,74 @@
 [
  {
   "tipo": "modificacion",
+  "momento": "2026-12-14T09:34:04+00:00",
+  "id": "7a107f009243",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Comissió de Peticions",
+  "antes": {
+   "hora": "11:00",
+   "lugar": "Sessió ordinària, Sala de grups"
+  },
+  "despues": {
+   "hora": "11:00",
+   "lugar": "(Desconvocat/ada: 14/12/2026)"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:34:04+00:00",
+  "id": "abeb247dea5a",
+  "fuente": "moncloa",
+  "fecha": "2026-12-13",
+  "hora": "10:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Asiste a la 30.ª reunión ministerial entre la Unión Europea y el Consejo de Cooperación del Golfo, en Bruselas."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:34:04+00:00",
+  "id": "13f9ddf02fc3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-13",
+  "hora": "11:00",
+  "persona": "Sira Rego",
+  "titulo": "Interviene en una mesa redonda sobre la juventud en las sociedades europeas, en la sala Münzenberg-Hall del recinto principal FMP1, en Berlín."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:34:04+00:00",
+  "id": "2c5dbab2f6ac",
+  "fuente": "moncloa",
+  "fecha": "2026-12-13",
+  "hora": null,
+  "persona": "Sira Rego",
+  "titulo": "Continúa viaje en la República Federal de Alemania."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:34:04+00:00",
+  "id": "ddc9e3925aed",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El MNAC presenta ‘Jujol. 400 metres’, la primera gran exposició dedicada a l’arquitecte Josep Maria Jujol"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T09:34:04+00:00",
+  "id": "88898b404323",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Gremi d’Editors de Catalunya fa balanç del sector editorial"
+ },
+ {
+  "tipo": "modificacion",
   "momento": "2026-12-14T09:12:08+00:00",
   "id": "c051caa169d8",
   "fuente": "generalitat",
@@ -4962,65 +5030,5 @@
   "hora": "09:30",
   "persona": "Raúl Moreno Montaña",
   "titulo": "El conseller Moreno assisteix a la III Trobada anual d'entitats membres de la Fundació iSocial."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "783a4c988869",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor inaugura la jornada 'Salut mental i drets humans: l'impacte de les discriminacions'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "01d87d2a3ec7",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "09:45",
-  "persona": "Albert Dalmau",
-  "titulo": "El conseller Dalmau fa una visita institucional a Girona i a Camprodon."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "305bb351e6eb",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "10:00",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pané compareix davant de la Comissió de Salut."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "c28170178277",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "10:15",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig assisteix a la posada de la primera pedra de la nova planta NIPRO."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "785c3983c7fd",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "10:30",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno assisteix a l'Assemblea General de La Unió."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "72891354cf77",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "10:30",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor participa en Comissió Nacional per a una intervenció coordinada contra les Violències Masclistes (CNVM)."
  }
 ]
