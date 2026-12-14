@@ -1,5 +1,25 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-14T14:52:30+00:00",
+  "id": "9206ca7b801a",
+  "fuente": "parlament",
+  "fecha": "2026-12-15",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Comissió de l'Estatut dels Diputats"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T14:52:30+00:00",
+  "id": "e15a28f12dd1",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "Consol Cantenys Arbolí",
+  "titulo": "La secretaria segunda de la Diputación Permanente del Senado y senadora por Girona, Consol Cantenys Arbolí, asiste al acto de entrega de diplomas y clausura de los cursos de Defensa Nacional impartidos en el Centro Superior de Estudios de la Defensa Nacional presidido por S.M. el Rey (Sede del CESEDEN, Pº de la Castellana, 61). Madrid"
+ },
+ {
   "tipo": "recuperacion",
   "momento": "2026-12-14T12:34:47+00:00",
   "id": "abeb247dea5a",
@@ -5042,25 +5062,5 @@
   "hora": "12:30",
   "persona": "",
   "titulo": "Sara Belbeida participa en l’acte d’inauguració de les pistes esportives i entorns remodelats de l’Institut Ferran Tallada"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T12:33:24+00:00",
-  "id": "51f19f9d9110",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Sara Belbeida participa en la cloenda de l’exposició «10 anys de Pla de Barris»"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T12:33:24+00:00",
-  "id": "d3e8bb6ed8ef",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Jaume Collboni visita el pessebre del pati de carruatges de l’Ajuntament"
  }
 ]
