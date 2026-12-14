@@ -1,6 +1,306 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "c051caa169d8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-13",
+  "hora": "08:30",
+  "persona": "Salvador Illa",
+  "titulo": "Declaració del president de la Generalitat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "5835efc17bbb",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita una granja de Ribera d'Urgellet que fa pasturar les vaques amb tancats virtuals."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "5c36b2c589f9",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb la Cobla Lluïsos de Taradell amb motiu dels seus 150 anys"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "d19be70f7208",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Apartur presenta un nou estudi de GAD3 sobre l'impacte dels visitants a l'ecosistema cultural de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "e598642374bd",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Roda de premsa del Sindicat de Llogateres sobre un nou bloc en lluita contra New Amsterdam Developers"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "933fda522899",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "10:50",
+  "persona": "",
+  "titulo": "Acte d'inauguració del nou equip de tomografia computada TC Photon Counting de l'IDIBGI"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "ddc9e3925aed",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El MNAC presenta ‘Jujol. 400 metres’, la primera gran exposició dedicada a l’arquitecte Josep Maria Jujol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "88898b404323",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El Gremi d’Editors de Catalunya fa balanç del sector editorial"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "c30f419d97ae",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Concentració de suport als jutjats de Reus pel judici a dos activistes acusats d'impedir el transvasament del riu Siurana"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "3096dc2f91bf",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La consellera Montserrat i les cambres de comerç signen un conveni per impulsar la difusió dels Doctorats Industrials al teixit empresarial"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "da70649c607c",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "La consellera de Territori i l'alcalde de Barcelona presenten l'estratègia d'intercanviadors de bus urbà a Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "d3664cd3ba11",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Roda de premsa posterior a la reunió entre la Paeria, la Diputació de Lleida i la Diputació d'Osca"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "f7ebe5d5efe3",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "El conseller Òscar Ordeig atén els mitjans a Brussel·les"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "4ab4e7b35893",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Comissió Bilateral de la Generalitat amb l'Ajuntament de l'Hospitalet de Llobregat amb Albert Dalmau i Alícia Romero"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "750273e4d1bb",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Recepció institucional a Carles Puigdemont a la Diputació"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "495b06aa1f43",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Acte del Sindicat de Llogateres i la CGT per iniciar un procés de debat sobre com respondre al nou cicle polític"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "d37b287af174",
+  "fuente": "acn",
+  "fecha": "2026-12-14",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Rebuda institucional a Carles Puigdemont i salutació des del balcó de l'Ajuntament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "a3acf9828015",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-14",
+  "hora": null,
+  "persona": "",
+  "titulo": "CANCEL·LACIÓ DE CONVOCATÒRIES DE PREMSA"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "0df6ce38a832",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "09:00",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste al Pleno de la Junta General del Principado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "8e373c126087",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "10:00",
+  "persona": "Alberto Núñez Feijóo",
+  "titulo": "El presidente del Partido Popular, Alberto Núñez Feijóo, se reúne con el presidente del Gobierno en funciones, Pedro Sánchez."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "17ecea676f18",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "10:00",
+  "persona": "Alicia García",
+  "titulo": "La portavoz del PP en el Senado, Alicia García, recoge su credencial en la Junta Electoral de Zona como senadora electa por la provincia de Ávila."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "e933ce5b462d",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "12:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, interviene en el ciclo ‘Territorios circulares: el reto de la gestión local’, organizado por El Confidencial."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "535396fbd727",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "14:30",
+  "persona": "",
+  "titulo": "Álvaro Queipo asiste a la Junta de Portavoces de la Junta General del Principado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "4f106a8c2139",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "18:00",
+  "persona": "Juanma Moreno",
+  "titulo": "El presidente del PP de Andalucía, Juanma Moreno, preside la reunión de la Junta Directiva Autonómica del partido junto al secretario general del PP de Andalucía, Antonio Repullo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "883606c257ab",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "19:30",
+  "persona": "Alejandro Fernández",
+  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, interviene en la presentación de la candidata del PP de Sant Cugat, Estrella Salanova."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "68e86749dea1",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "20:00",
+  "persona": "Borja Sémper",
+  "titulo": "El portavoz nacional del PP y vicesecretario de Cultura y Deporte, Borja Sémper, asiste a la gala de entrega de los Premios AS del Deporte."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "3f0df7579f71",
+  "fuente": "pp",
+  "fecha": "2026-12-13",
+  "hora": "22:00",
+  "persona": "",
+  "titulo": "Borja Sémper es entrevistado en el programa La Linterna, de COPE"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "7f65ae9b9ed9",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-14",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Jaume Collboni i Sílvia Paneque presenten l’estratègia d’intercanviadors de bus interurbà"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "1d45335ab904",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-14",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Jaume Collboni i Carmen Zapata participen al Plenari del Consell de la Nit de Barcelona"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-14T07:02:52+00:00",
+  "id": "76e8dffdcbd6",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-14",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Lliurament dels guardons pel 27è Premi Comerç de Barcelona"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-13T21:59:32+00:00",
   "id": "0b59c8ff4e19",
   "fuente": "infobae_efe",
@@ -4706,305 +5006,5 @@
   "hora": "19:30",
   "persona": "Raúl Moreno Montaña",
   "titulo": "El conseller Moreno assisteix a la gala dels 40 anys del Carnet Jove."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "1a2d3542b78e",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "20:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler assisteix a la preestrena del documental 'La retirada'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "dcc74d51048a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "20:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor assisteix al Concert de Nadal dels cònsols del 'Grupo de Visegrado' a Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "4c3c6bb93591",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'Ajuntament d'Igualada i Salut expliquen a l'ACN el desplegament de la prescripció esportiva a l'Anoia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "3631b9da2c01",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "05:00",
-  "persona": "",
-  "titulo": "L'ACN analitza els assistents a la recepció del Parlament a l'expresident Carles Puigdemont"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "bdbd0a8bf997",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació de la ruta nova ruta 'La petjada de l'aigua a Tarragona'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "5286d85f4d53",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L'Associació de Càmpings de Girona presenta l'estudi del sector i accions de promoció"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "4f42093d063f",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació del projecte del gran parc de ciutat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "b885864a93a8",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Els majoristes d’aliments frescos de Mercabarna informen de les previsions de venda i tendències de cara a Nadal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "3c3c0f883c45",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Col·legi d’Economistes de Catalunya presentarà en roda de premsa els resultats de l'Enquesta de Situació Econòmica – Tardor 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "0ecbcb696a25",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "ACAVE presenta les previsions de viatges pel Nadal i Cap d’Any i una valoració de l’any 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "dda697a7f675",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Roda de premsa a Mercolleida amb motiu de la XVI edició dels premis PRONOSPORC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "7e8231349e78",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Enquesta de satisfacció ciutadana sobre la gestió del govern municipal de Badalona 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "ae638a38db9c",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació de l’estudi de Verificat d’anàlisi dels discursos polítics"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "4d03625ca068",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La Direcció General del Patrimoni Cultural i la Parròquia de Santa Maria del Mar presenten els resultats de la restauració arquitectònica culminada recentment a la façana del Fossar de les Moreres"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "2bd6fa64f01c",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació i signatura del protocol d'actuació per al reconeixement i l'impuls de l'àrea urbana de Girona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "675dd7e161c8",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Protecció Civil organitza el simulacre anual del Plaseqta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "b58cd59a1cd5",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Nausicaa Bonnín i Carlos Cuevas anuncien les nominacions als XIX Premis Gaudí a La Pedrera"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "4a05f3f93da1",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La consellera Niubó clou l'acte de presentació sobre les recomanacions de l'ús de la IA en l'entorn educatiu"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "2b21736680e5",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "L'ACN visita el carrer comercial Àngel Guimerà de Manresa després de la seva reforma integral"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "39a540d40b79",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Presentació de 'La retirada', un documental sobre l’exili republicà, centrat en la història familiar dels avis d’Eric Cantona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "35a69d4ba165",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "La consellera Paneque signa el conveni d'adjudicació del nou servei de protecció integral en l'àmbit de l'habitatge"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "35219a827013",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "El president de la Generalitat, Salvador Illa, es reuneix amb diversos responsables de la Universitat de Harvard i el Massachusetts Institute of Technology (MIT)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "df78b877f489",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Manifestació en rebuig a la resolució del TSJC per la retolació en castellà de l'IE El Pi Gros"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "2641cf0eb117",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Concentració d'entitats en defensa del dret a l'habitatge per denunciar la mort de quatre joves en l'incendi d'un pis"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "d8cc843d176c",
-  "fuente": "acn",
-  "fecha": "2026-12-10",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Arrels fa recompte de persones que dormen al carrer a Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "9de6c0cb8e07",
-  "fuente": "pp",
-  "fecha": "2026-12-09",
-  "hora": "09:10",
-  "persona": "Ester Muñoz",
-  "titulo": "La portavoz del Grupo Parlamentario Popular en el Congreso, Ester Muñoz, es entrevistada en el programa Herrera en Cope en la cadena COPE."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "cc9ecc20b753",
-  "fuente": "pp",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a las celebraciones de la patrona de Oviedo, Santa Eulalia, junto al alcalde de la ciudad, Alfredo Canteli."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "b941943404d0",
-  "fuente": "pp",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Álvaro Queipo participa en la Junta de Portavoces de la Junta General del Principado de Asturias."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "b1940ed01077",
-  "fuente": "pp",
-  "fecha": "2026-12-09",
-  "hora": "12:00",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, participa en la entrega de los Premios Catalejo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "eb7979ed8429",
-  "fuente": "pp",
-  "fecha": "2026-12-09",
-  "hora": "12:45",
-  "persona": "",
-  "titulo": "Álvaro Queipo asiste a los actos institucionales de la celebración de Santa Eulalia de Mérida, patrona de la ciudad y la Policía Local."
  }
 ]
