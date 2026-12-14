@@ -1,5 +1,43 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-14T18:15:01+00:00",
+  "id": "4ba856c8b2c6",
+  "fuente": "parlament",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Mesa del Parlament",
+  "antes": {
+   "hora": "09:30",
+   "lugar": "Sessió ordinària, Sala de mesa"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Sessió ordinària, Sala de mesa"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T18:15:01+00:00",
+  "id": "dfd89e58a6ca",
+  "fuente": "parlament",
+  "fecha": "2026-12-15",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Acte de comiat a Pasqual Maragall, 127è president de la Generalitat de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-14T18:15:01+00:00",
+  "id": "36e27bcc6a34",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-15",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "L’alcalde de Barcelona i la Corporació Municipal participen en l’acte de rebuda del fèretre de Pasqual Maragall al Palau de la Generalitat de Catalunya"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-14T16:34:57+00:00",
   "id": "407bfe6ddce7",
@@ -5032,35 +5070,5 @@
   "hora": "18:30",
   "persona": "Txema Oleaga Zalvidea",
   "titulo": "El senador por Bizkaia, Txema Oleaga Zalvidea, asiste a la XII Edición de los Premios por la Igualdad Lentxu Rubial, organizada por la Fundación Ramón Rubial (Fundación de Trabajadores de la Siderurgia Integral `Alhóndiga Municipal´, c/ Murrieta, 6-10). Barakaldo (Bizkaia)"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-10T14:56:02+00:00",
-  "id": "5ee8ae619026",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-10",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "L’alcalde explica noves mesures d’escut social a Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T12:33:24+00:00",
-  "id": "237165f3aa51",
-  "fuente": "parlament",
-  "fecha": "2026-12-12",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Recepció institucional a Carles Puigdemont, cent trentè president de la Generalitat i diputat al Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T12:33:24+00:00",
-  "id": "0c9f78784115",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "09:15",
-  "persona": "",
-  "titulo": "Jordi Valls participa en la presentació dels sis projectes guanyadors del repte d’innovació La Ciutat Proactiva"
  }
 ]
