@@ -1,5 +1,107 @@
 [
  {
+  "tipo": "recuperacion",
+  "momento": "2026-12-14T12:34:47+00:00",
+  "id": "abeb247dea5a",
+  "fuente": "moncloa",
+  "fecha": "2026-12-13",
+  "hora": "10:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Asiste a la 30.ª reunión ministerial entre la Unión Europea y el Consejo de Cooperación del Golfo, en Bruselas."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-14T12:34:47+00:00",
+  "id": "2c5dbab2f6ac",
+  "fuente": "moncloa",
+  "fecha": "2026-12-13",
+  "hora": null,
+  "persona": "Sira Rego",
+  "titulo": "Continúa viaje en la República Federal de Alemania."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-14T12:34:47+00:00",
+  "id": "13f9ddf02fc3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-13",
+  "hora": "11:00",
+  "persona": "Sira Rego",
+  "titulo": "Interviene en una mesa redonda sobre la juventud en las sociedades europeas, en la sala Münzenberg-Hall del recinto principal FMP1, en Berlín."
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-14T12:34:47+00:00",
+  "id": "d5dfa15d1fbd",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió d'Estudi per a l'Elaboració d'un Pacte Nacional contra l'Antigitanisme i per a la Inclusió del Poble Gitano",
+  "antes": {
+   "hora": "15:00",
+   "lugar": "Sessió ordinària, Sala de grups"
+  },
+  "despues": {
+   "hora": "15:00",
+   "lugar": "(Desconvocat/ada: 14/12/2026)"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-14T12:34:47+00:00",
+  "id": "a0325d56e236",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió del Síndic de Greuges",
+  "antes": {
+   "hora": "15:00",
+   "lugar": "Sessió ordinària, Sala 1"
+  },
+  "despues": {
+   "hora": "15:00",
+   "lugar": "(Desconvocat/ada: 14/12/2026)"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-14T12:34:47+00:00",
+  "id": "b2999e72a9e8",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Ponència: Projecte de llei de drets culturals de Catalunya",
+  "antes": {
+   "hora": "16:00",
+   "lugar": "Sessió ordinària, Sala 2"
+  },
+  "despues": {
+   "hora": "16:00",
+   "lugar": "(Desconvocat/ada: 14/12/2026)"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-14T12:34:47+00:00",
+  "id": "4739d22773da",
+  "fuente": "parlament",
+  "fecha": "2026-12-14",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Acte de cloenda de la Roma Political School",
+  "antes": {
+   "hora": "17:00",
+   "lugar": "Sala 10, Emissió en directe"
+  },
+  "despues": {
+   "hora": "17:00",
+   "lugar": "(Desconvocat/ada: 14/12/2026)"
+  }
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-14T09:34:04+00:00",
   "id": "7a107f009243",
@@ -4960,75 +5062,5 @@
   "hora": "17:30",
   "persona": "",
   "titulo": "Jaume Collboni visita el pessebre del pati de carruatges de l’Ajuntament"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-10T12:33:24+00:00",
-  "id": "0e8d16735874",
-  "fuente": "parlament",
-  "fecha": "2026-12-12",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Recepció institucional a Carles Puigdemont, 130è president de la Generalitat de Catalunya i diputat al Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T09:09:30+00:00",
-  "id": "f5605f2afe01",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "08:00",
-  "persona": "Salvador Illa",
-  "titulo": "(14.00 hora catalana) Trobada amb empresaris del sector de les ciències de la vida."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T09:09:30+00:00",
-  "id": "303e5067ab2b",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "Salvador Illa",
-  "titulo": "(15.30 hora catalana) Reunió amb el vicerector del MIT."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T09:09:30+00:00",
-  "id": "fbd6688327a1",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "10:30",
-  "persona": "Salvador Illa",
-  "titulo": "(16.30 hora catalana) Reunió amb el MIT Media Lab."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T09:09:30+00:00",
-  "id": "626306627baf",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "14:00",
-  "persona": "Salvador Illa",
-  "titulo": "(20.00 hora catalana) Reunió amb el degà de la Harvard Business School."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T09:09:30+00:00",
-  "id": "86eb1fc304e9",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "17:00",
-  "persona": "Salvador Illa",
-  "titulo": "(23.00 hora catalana) Reunió amb el Harvard Institute for Quantitative Social Science ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T06:45:51+00:00",
-  "id": "bf03c4344c93",
-  "fuente": "generalitat",
-  "fecha": "2026-12-09",
-  "hora": "09:30",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno assisteix a la III Trobada anual d'entitats membres de la Fundació iSocial."
  }
 ]
