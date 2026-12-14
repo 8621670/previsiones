@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-14T16:34:57+00:00",
+  "id": "407bfe6ddce7",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-16",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Sessió extraordinària del Plenari del Consell Municipal"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-14T14:52:30+00:00",
   "id": "9206ca7b801a",
   "fuente": "parlament",
@@ -5052,15 +5062,5 @@
   "hora": "09:15",
   "persona": "",
   "titulo": "Jordi Valls participa en la presentació dels sis projectes guanyadors del repte d’innovació La Ciutat Proactiva"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T12:33:24+00:00",
-  "id": "69d61cf6219d",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Sara Belbeida participa en l’acte d’inauguració de les pistes esportives i entorns remodelats de l’Institut Ferran Tallada"
  }
 ]
