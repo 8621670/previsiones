@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-15T12:23:39+00:00",
+  "id": "f77c0ce65b14",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T12:23:39+00:00",
+  "id": "cadc080edc10",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-16",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Sessió plenària del Consell de Ciutat"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-15T09:02:18+00:00",
   "id": "4375d24b1d56",
   "fuente": "generalitat",
@@ -5050,25 +5070,5 @@
   "hora": "18:00",
   "persona": "Ramon Espadaler",
   "titulo": "El conseller Espadaler inaugura l'exposició 'Així és la guerra… Diaris personals de combatents (1936-1939)'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "a6621d6d8b0c",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "19:30",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno assisteix a la gala dels 40 anys del Carnet Jove."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "f0f89f8c3387",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "20:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler assisteix a la preestrena del documental 'La retirada'."
  }
 ]
