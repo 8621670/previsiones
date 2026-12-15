@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-15T14:48:58+00:00",
+  "id": "ff094b000023",
+  "fuente": "parlament",
+  "fecha": "2026-12-15",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "La Mesa, encapçalada pel president Josep Rull, assisteix a la cerimònia de rebuda del fèretre de Pasqual Maragall al Palau de la Generalitat"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-15T12:23:39+00:00",
   "id": "f77c0ce65b14",
   "fuente": "parlament",
@@ -5060,15 +5070,5 @@
   "hora": "17:45",
   "persona": "Núria Parlon",
   "titulo": "La consellera Parlon participa en l'acte de nomenament dels nous sergents i sergentes del Cos de Mossos d'Esquadra."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "6dbc6d6be321",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "18:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler inaugura l'exposició 'Així és la guerra… Diaris personals de combatents (1936-1939)'."
  }
 ]
