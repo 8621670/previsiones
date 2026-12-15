@@ -1,6 +1,266 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "b98400c1bf6b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "15:15",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Atiende a los medios de comunicación en la cumbre del G20, en el International Briefing Center 2."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "275f409c4bb7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-14",
+  "hora": "08:30",
+  "persona": "Salvador Illa",
+  "titulo": "Declaració del president de la Generalitat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "d17228c0c361",
+  "fuente": "generalitat",
+  "fecha": "2026-12-14",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Agenda institucional dels actes de comiat del president Pasqual Maragall i el dispositiu organitzatiu i operatiu."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "498169174c84",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN assisteix als cursos de català que l'Ajuntament d'Olot fa a treballadors de residències de gent gran"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "4db905b1bc02",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "08:00",
+  "persona": "",
+  "titulo": "Seguiment de les afectacions pel tall de circulació ferroviària entre Vilanova i la Geltrú i Gavà"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "7aee0f2bf367",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El regidor de Cultura de Barcelona, Xavier Marcé, compareix a la Comissió de Cultura de l'Ajuntament per informar sobre 'Narrar Barcelona'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "01ada424033a",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Dades de la inflació del mes de novembre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "7f34f31730d0",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Anunci nominacions dels Premis Goya 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "0b89003f6351",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Roda de premsa de la portaveu del Govern, Sílvia Paneque, posterior a la reunió del Consell Executiu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "5a36c88479aa",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "13:15",
+  "persona": "",
+  "titulo": "Roda de premsa posterior a la Junta local de seguretat de Tàrrega"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "7602dc87643e",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "17:45",
+  "persona": "",
+  "titulo": "Arribada del féretre de Pasqual Maragall al Parlament de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "f1ccb810a057",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Seguiment del trasllat del féretre de Pasqual Maragall del Parlament de Catalunya al Palau de la Generalitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "bda0e4f581cf",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "18:15",
+  "persona": "",
+  "titulo": "Arribada del féretre de Pasqual Maragall al Palau de la Generalitat i instal·lació de la capella ardent"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "17b7e89e8021",
+  "fuente": "acn",
+  "fecha": "2026-12-15",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Entrega dels Premis Internacionals Ramon Llull"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "422d43263d34",
+  "fuente": "diba",
+  "fecha": "2027-04-13",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Curs 'Pressió estètica i social en l'adolescència: eines per a la prevenció i l'abordatge des de l'àmbit municipal'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "1219278e4d6f",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "09:00",
+  "persona": "Miguel Tellado",
+  "titulo": "El secretario general del PP, Miguel Tellado, presenta al presidente del PP Vasco, Javier De Andrés, en el desayuno informativo Fórum Europa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "70c089384504",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "09:00",
+  "persona": "Jaime de los Santos",
+  "titulo": "El vicesecretario de Educación e Igualdad, Jaime de los Santos, participa en la tertulia política de Espejo Público de Antena 3"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "714415dc1c0d",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "Carmen Fúnez",
+  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, visita las instalaciones de Bidafarma."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "ca3df1a15e2c",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "11:40",
+  "persona": "Ester Muñoz",
+  "titulo": "La portavoz del GPP en el Congreso, Ester Muñoz, es entrevistada en En boca de todos de Cuatro."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "5d6f290f57ca",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "12:00",
+  "persona": "Elías Bendodo",
+  "titulo": "El vicesecretario de Política Autonómica y Municipal y Análisis Electoral, Elías Bendodo, interviene en una de las mesas del XXV Aniversario de El Confidencial, en el acto “25 años de El Confidencial, 25 años de Málaga”."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "1f10dbf807a8",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "12:00",
+  "persona": "Ignacio Dancausa",
+  "titulo": "El Presidente de Nuevas Generaciones, Ignacio Dancausa, participa como jurado en el Premio Nacional Joven Empresario, otorgado por la Confederación Española de Asociaciones de Jóvenes Empresarios (CEAJE)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "d3d83c1007e5",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "17:30",
+  "persona": "Alejandro Fernández",
+  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, participa en el acto de despedida del ex presidente de la Generalitat y ex alcalde de Barcelona, Pasqual Maragall."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "3530407648e7",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Ignacio Dancausa participa en la Mesa Redonda sobre “Energía, sociedad civil y talento”, organizada por la Fundación Independiente en colaboración con TRIVU."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "355346f0e2bf",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "Elías Bendodo asiste a la XXVII edición de los Premios Malagueños del Año, organizados por Diario SUR y Unicaja."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "17bcf1c17df9",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "20:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en la gala de premios COPE de Castilla-La Mancha."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-15T06:36:21+00:00",
+  "id": "ef89e00628ce",
+  "fuente": "pp",
+  "fecha": "2026-12-14",
+  "hora": "20:30",
+  "persona": "Alberto Núñez Feijóo",
+  "titulo": "El presidente del Partido Popular, Alberto Núñez Feijóo, interviene en la cena de Navidad del PP de la Comunidad de Madrid junto a la presidenta del PP autonómico y de la comunidad autónoma, Isabel Díaz Ayuso, y el alcalde de la ciudad, José Luis Martínez Almeida."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-14T21:57:50+00:00",
   "id": "c658f82e0e27",
   "fuente": "infobae_efe",
@@ -4810,265 +5070,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "Primer dia de la temporada d'esquí a l'estació de Masella"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "fbb9c390290e",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Govern presenta el programa d'educació alimentària 'Tothom a taula'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "aad6279463d0",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació del balanç de l’exercici 2026 de Fira de Barcelona i previsions per al 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "ede3fe6e1e64",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La Cecot presenta eines per prevenir la discriminació LGBTI+ a les empreses i promoure entorns laborals més inclusius"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "da3ae91d2e4c",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Seguiment de la vaga del personal de les biblioteques a Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "f5484aee11d9",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La consellera d'Interior, Núria Parlon, visita els terrenys de la futura comissaria de la policia local"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "20825fd71929",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Presentació del desplegament de 400 nous sensors de qualitat arreu del sistema operatiu del Consorci d'Aigües de Tarragona (CAT)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "154cc8199d44",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Inauguració de la Unitat d’Investigació Clínica (UIC) de l'IRB CatSud"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "c6ac5498de93",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Presentació de la Llei de reconeixement i reparació de les víctimes que han sofert vulneracions de drets en contextos de motivació política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "b2fb6c48a2d4",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Presentació de la proposta per al pressupost municipal de Girona del 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "02c94b75982f",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "13:30",
-  "persona": "",
-  "titulo": "La consellera de Territori, Sílvia Paneque, visita l'inici de les obres del nou enllaç entre l'N-260 i la C-26"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "f05a555a2a82",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "15:30",
-  "persona": "",
-  "titulo": "El president de la Generalitat, Salvador Illa, es reuneix amb la governadora de Massachusetts, Maura Healy (hora catalana)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "35a09deacca6",
-  "fuente": "acn",
-  "fecha": "2026-12-11",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Presentació del pessebre tradicional de les Cotxeres de l'Ajuntament de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "c0c16ea8a424",
-  "fuente": "diba",
-  "fecha": "2027-04-09",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Lliçà d'Amunt: taller per a famílies d’habilitats educatives en el bon ús de les pantalles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "1ed86e6c46f3",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "09:30",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la inauguración del I Congreso Internacional de Quesos Asturianos."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "9aa96e80d368",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "09:30",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en la segunda jornada del Debate sobre el Estado de la Región."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "51f13942be8c",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "12:20",
-  "persona": "Ignacio Dancausa",
-  "titulo": "El presidente de NNGG, Ignacio Dancausa, interviene en el programa En boca de todos de Cuatro."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "9898e83cebcc",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Álvaro Queipo asiste junto a la Vicealcaldesa de Gijón, Ángela Pumariega, al izado de la gran bandera de España."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "416638906f9f",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "18:00",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, asiste a la presentación del libro de la presidenta de la comunidad de Madrid, Isabel Díaz Ayuso."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "4c3c7bbc9f40",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Álvaro Queipo y Ángela Pumariega asisten a la II gala de los Premios Gijón Social"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "5e5b678eb652",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Paco Núñez participa en el encuentro de afiliados del PP de Puertollano."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "5019b3a9235d",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Alejandro Fernández participa en el encuentro navideño del PP de la localidad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "642f5d8992a5",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "21:00",
-  "persona": "Cuca Gamarra",
-  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, asiste a la cena de Navidad del PP de La Rioja."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "6c5c9e8ca7ad",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "Álvaro Queipo y el senador electo, Silverio Argüelles participan en el tradicional encuentro navideño de Llanera."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "85f39f6916f3",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "Paco Núñez participa en el encuentro de Navidad del PP de Almagro."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "b6c020236df0",
-  "fuente": "pp",
-  "fecha": "2026-12-10",
-  "hora": "22:30",
-  "persona": "",
-  "titulo": "Paco Núñez participa en el encuentro de afiliados y simpatizantes."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-10T22:06:52+00:00",
-  "id": "6b16af51f8cd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-11",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Segunda jornada del tercer y último debate sobre el estado de la región de Castilla-La Mancha de la legislatura, en la que se debatirán y votarán las resoluciones de los grupos parlamentarios. Cortes"
  }
 ]
