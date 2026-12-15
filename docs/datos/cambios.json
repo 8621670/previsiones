@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "baja",
+  "momento": "2026-12-15T18:17:28+00:00",
+  "id": "d469fb0f4a86",
+  "fuente": "moncloa",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "Yolanda Díaz",
+  "titulo": "Asiste a la presentación del libro 'Revés', de Jesús Ruiz Mantilla, en la Fundación Ortega-Marañón, en Madrid."
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-15T16:26:07+00:00",
   "id": "72cd89801bc6",
@@ -5060,15 +5070,5 @@
   "hora": "16:00",
   "persona": "Ramon Espadaler",
   "titulo": "El conseller Espadaler assisteix a la cerimònia de jura o promesa i Imposició de toga als nous col·legiats del Col·legi de Graduats Socials."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "7b8b5a7c9b02",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "16:35",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor inaugura el 18è aniversari de l'Observatori contra l'LGTBI-fòbia."
  }
 ]
