@@ -1,5 +1,23 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-15T20:16:12+00:00",
+  "id": "407bfe6ddce7",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-16",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Sessió extraordinària del Plenari del Consell Municipal",
+  "antes": {
+   "hora": "12:00",
+   "lugar": "(Saló de Cent, Ajuntament de Barcelona). Cal acreditació mitjans gràfics"
+  },
+  "despues": {
+   "hora": "12:00",
+   "lugar": "(Saló de Cent, Ajuntament de Barcelona)"
+  }
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-15T18:17:28+00:00",
   "id": "d469fb0f4a86",
@@ -5060,15 +5078,5 @@
   "hora": "15:45",
   "persona": "Òscar Ordeig i Molist",
   "titulo": "El conseller Ordeig assisteix a la cloenda del dinar amb motiu de la XVI edició dels Premis Pronosporc."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T06:34:37+00:00",
-  "id": "f33f1167ff76",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "16:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler assisteix a la cerimònia de jura o promesa i Imposició de toga als nous col·legiats del Col·legi de Graduats Socials."
  }
 ]
