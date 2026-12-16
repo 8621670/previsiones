@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-16T11:41:19+00:00",
+  "id": "4cad684f2277",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "L’alcalde de Barcelona assisteix al comiat del fèretre de Pasqual Maragall del Palau de la Generalitat"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-16T09:41:42+00:00",
   "id": "89ecc0d1344c",
@@ -5068,15 +5078,5 @@
   "hora": "18:15",
   "persona": "",
   "titulo": "La secretària tercera de la Mesa, Rosa Maria Ibarra, assisteix a la gala de la tercera edició dels Premis als Millors Olis d'Oliva Verge Extra de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T18:22:28+00:00",
-  "id": "e7c385192310",
-  "fuente": "parlament",
-  "fecha": "2026-12-13",
-  "hora": "11:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita l'Ajuntament de Preixana i inaugura la tretzena edició de la Fira Gastronòmica DE PROP"
  }
 ]
