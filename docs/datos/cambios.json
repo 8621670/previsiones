@@ -1,6 +1,56 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-16T13:51:32+00:00",
+  "id": "936065b9ba72",
+  "fuente": "moncloa",
+  "fecha": "2026-12-16",
+  "hora": "14:25",
+  "persona": "Pedro Sánchez",
+  "titulo": "Asiste a la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T13:51:32+00:00",
+  "id": "d225734d6970",
+  "fuente": "moncloa",
+  "fecha": "2026-12-16",
+  "hora": "08:30",
+  "persona": "Jordi Hereu",
+  "titulo": "Asiste a la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-16T13:51:32+00:00",
+  "id": "5bbabc0c9945",
+  "fuente": "moncloa",
+  "fecha": "2026-12-16",
+  "hora": "08:30",
+  "persona": "Jordi Hereu",
+  "titulo": "Asiste a la capilla ardiente de Pasqual Margall en el Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-16T13:51:32+00:00",
+  "id": "407bfe6ddce7",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-16",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Sessió extraordinària del Plenari del Consell Municipal"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-16T13:51:32+00:00",
+  "id": "148a68c62abf",
+  "fuente": "moncloa",
+  "fecha": "2026-12-16",
+  "hora": "14:25",
+  "persona": "Pedro Sánchez",
+  "titulo": "Asiste a la capilla ardiente de Pasqual Margall en el Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-16T11:41:19+00:00",
   "id": "4cad684f2277",
   "fuente": "ajbcn",
@@ -5028,55 +5078,5 @@
   "hora": "17:00",
   "persona": "",
   "titulo": "Acte de cloenda de la Roma Political School"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "339dbe77e054",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Intergrup del Poble Gitano"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "124d32753dda",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "18:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a l'acte d'homenatge a Josep Maria Sans Travé"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "f59014778f4a",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "19:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a l'acte de celebració de la vuitena edició dels Premis Inclusius de l'Esport Català"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T18:22:28+00:00",
-  "id": "7e9a93287543",
-  "fuente": "parlament",
-  "fecha": "2026-12-12",
-  "hora": "17:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, visita l'Ajuntament de Bonastre i assisteix a la presentació d'un projecte de recerca arqueològica sobre esglésies del Baix Penedès"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T18:22:28+00:00",
-  "id": "41f9df4ac5cb",
-  "fuente": "parlament",
-  "fecha": "2026-12-12",
-  "hora": "18:15",
-  "persona": "",
-  "titulo": "La secretària tercera de la Mesa, Rosa Maria Ibarra, assisteix a la gala de la tercera edició dels Premis als Millors Olis d'Oliva Verge Extra de Catalunya"
  }
 ]
