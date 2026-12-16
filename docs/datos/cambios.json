@@ -1,5 +1,33 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-16T09:41:42+00:00",
+  "id": "89ecc0d1344c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-16",
+  "hora": "10:30",
+  "persona": "Luis Planas",
+  "titulo": "Comparece en rueda de prensa al término del Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas.",
+  "antes": {
+   "hora": "09:30",
+   "lugar": "Bruselas"
+  },
+  "despues": {
+   "hora": "10:30",
+   "lugar": "Bruselas"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-16T09:41:42+00:00",
+  "id": "180da82af7b8",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-16",
+  "hora": "08:45",
+  "persona": "",
+  "titulo": "L’alcalde de Barcelona participen en l’inici de la vetlla a Pasqual Maragall al Palau de la Generalitat de Catalunya"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-16T07:55:00+00:00",
   "id": "89ecc0d1344c",
@@ -5050,25 +5078,5 @@
   "hora": "11:00",
   "persona": "Josep Rull",
   "titulo": "El president, Josep Rull, visita l'Ajuntament de Preixana i inaugura la tretzena edició de la Fira Gastronòmica DE PROP"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T18:22:28+00:00",
-  "id": "ec2fff27da6a",
-  "fuente": "parlament",
-  "fecha": "2026-12-13",
-  "hora": "20:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, participa en La Marató de 3Cat, dedicada aquest any a les malalties neurogeneratives i neuromusculars."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "8dc621f04427",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-12",
-  "hora": "11:45",
-  "persona": "",
-  "titulo": "L’alcalde rep el guardó de Firaire d’Honor 2026 de la Fira de Santa Llúcia"
  }
 ]
