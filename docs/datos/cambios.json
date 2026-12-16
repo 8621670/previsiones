@@ -1,6 +1,26 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-16T07:55:00+00:00",
+  "id": "89ecc0d1344c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-16",
+  "hora": "09:30",
+  "persona": "Luis Planas",
+  "titulo": "Comparece en rueda de prensa al término del Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-16T07:55:00+00:00",
+  "id": "72cd89801bc6",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-16",
+  "hora": "08:00",
+  "persona": "",
+  "titulo": "L’alcalde de Barcelona signa el llibre de condol de l’Ajuntament de Barcelona en record de Pasqual Maragall"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-16T05:37:36+00:00",
   "id": "09e087feca61",
   "fuente": "acn",
@@ -5050,25 +5070,5 @@
   "hora": "11:45",
   "persona": "",
   "titulo": "L’alcalde rep el guardó de Firaire d’Honor 2026 de la Fira de Santa Llúcia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "880bd30d94cb",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-12",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Jaume Collboni participa en el dinar de Nadal de la Fundació Amics de la Gent Gran"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "c8b4eea08968",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-13",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "L’alcalde participa en la cloenda de Barcelona 2026, Capital Mundial de l’Arquitectura"
  }
 ]
