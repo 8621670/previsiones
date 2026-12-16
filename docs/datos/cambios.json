@@ -1,6 +1,236 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "09e087feca61",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita un projecte intergeneracional a Sant Fruitós de Bages"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "a283175f3854",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L’ACN avança les estrenes cinematogràfiques i en plataformes de la setmana"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "e299c71deed1",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Capella ardent de Pasqual Maragall al Palau de la Generalitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "24caf771da33",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Roda de premsa del Casal dels Infants per reclamar més recursos i compromís polític contra la pobresa infantil"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "928712099bd1",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Presentació de l'exposició ‘Jujol. 400 metres’ al MNAC"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "a4cc451e7a26",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Ambient de l'exterior de la capella ardent de Pasqual Maragall al Palau de la Generalitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "b8d9ec7016e4",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Roda de premsa de balanç de la 35a edició del festival Temporada Alta"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "5bf79a29f596",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Renovació dels pous d'Aigües de Tortosa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "526c9ff72aa4",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La Fundació Modest Cuixart inaugura un nou espai museístic permanent"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "0b712415a077",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Ple de l'Ajuntament de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "f0d3983cf830",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "La Beckett presenta 'A cada pas (Oh, els dies perfectes!)' de Pepa Plana i Roger Julià"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "7d43106f4bc3",
+  "fuente": "acn",
+  "fecha": "2026-12-16",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "Presentació del Barnasants 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "17ff97d43cda",
+  "fuente": "diba",
+  "fecha": "2027-04-14",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Fiscalitat per a entitats i projectes culturals"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "bec1217958ba",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "09:10",
+  "persona": "Alma Ezcurra",
+  "titulo": "La vicesecretaria de Coordinación Sectorial, Alma Ezcurra, es entrevistada en Herrera en Cope de la Cadena COPE."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "86d210f3d685",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "09:30",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, participa en el Debate de totalidad del Proyecto de Ley del Principado de Asturias de Presupuestos Generales para 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "d8a61b7ddb7e",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "Carmen Fúnez",
+  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, visita los laboratorios Novartis."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "a2a37260e28e",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en el pleno de presupuestos de las Cortes Regionales."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "7e4622918154",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "11:20",
+  "persona": "Borja Sémper",
+  "titulo": "El portavoz del PP y vicesecretario de Cultura y Deporte, Borja Sémper, es entrevistado en el programa Espejo Público de Antena 3."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "00e16289c824",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Queipo participa en el acto institucional por el Día Internacional del Migrante junto a representantes de la entidad Nuevos Asturianos."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "bc818cd37585",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "19:00",
+  "persona": "Alejandro Fernández",
+  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, asiste al diálogo sobre política internacional entre Ana Palacio y Florentino Portero."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "86ce540cc222",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "19:30",
+  "persona": "Miguel Tellado",
+  "titulo": "El secretario general del PP, Miguel Tellado, presenta a la vicesecretaria de Regeneración Institucional, Cuca Gamarra, en el coloquio del Club Siglo XXI."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "272ec186320c",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Carmen Fúnez asiste a los Premios PAM 2026 y Medallas de la Profesión Farmacéutica."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T05:37:36+00:00",
+  "id": "653c15a43b45",
+  "fuente": "pp",
+  "fecha": "2026-12-15",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Queipo asiste al concierto de Navidad de la Sociedad Filarmónica de Gijón."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-15T22:05:49+00:00",
   "id": "148a68c62abf",
   "fuente": "moncloa",
@@ -4840,243 +5070,5 @@
   "hora": "18:00",
   "persona": "",
   "titulo": "L’alcalde participa en la cloenda de Barcelona 2026, Capital Mundial de l’Arquitectura"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "1d45335ab904",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-14",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Jaume Collboni i Carmen Zapata participen al Plenari del Consell de la Nit de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "76e8dffdcbd6",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-14",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Lliurament dels guardons pel 27è Premi Comerç de Barcelona"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "1fcf9cd209cc",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "10:30",
-  "persona": "Sira Rego",
-  "titulo": "Interviene en un coloquio, en la Sala Europasaal del Parlamento Federal alemán, en Berlín."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "90a02e8db8c2",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": "13:00",
-  "persona": "Sira Rego",
-  "titulo": "Interviene en una rueda de prensa, en el Parlamento Federal alemán, en Berlín."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "51f19f9d9110",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "Sara Belbeida participa en la cloenda de l’exposició «10 anys de Pla de Barris»"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-11T16:29:00+00:00",
-  "id": "3ec6fdd9cd38",
-  "fuente": "moncloa",
-  "fecha": "2026-12-11",
-  "hora": null,
-  "persona": "Sira Rego",
-  "titulo": "Viaja a la República Federal de Alemania."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T14:46:24+00:00",
-  "id": "9c6a68f3fc14",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-12",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "Jordi Valls participa a la descoberta de la placa en memòria de l’antic tramvia Horta-Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T14:46:24+00:00",
-  "id": "476602dfd578",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-12",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Jordi Valls intervé a la presentació del llibre ‘Memòria de botigues i oficies que han fet barri. La Dreta de l’Eixample’"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T14:46:24+00:00",
-  "id": "7f65ae9b9ed9",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-14",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Jaume Collboni i Sílvia Paneque presenten l’estratègia d’intercanviadors de bus interurbà"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T12:21:53+00:00",
-  "id": "1a8aa37c5730",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "15:45",
-  "persona": "Juli Fernàndez",
-  "titulo": "El secretari segon de la Mesa, Juli Fernàndez, visita l'Ajuntament d'El Poal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T12:21:53+00:00",
-  "id": "a6ff77d27622",
-  "fuente": "parlament",
-  "fecha": "2026-12-11",
-  "hora": "18:00",
-  "persona": "Juli Fernàndez",
-  "titulo": "El secretari segon de la Mesa, Juli Fernàndez, participa en la inauguració de la 1a Fira de l'Oli Nou de la DOP Les Garrigues"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T12:21:53+00:00",
-  "id": "d395a506aa94",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-13",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "David Escudé assisteix a les finals de les Qatar Airways Premier Padel Finals Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T12:21:53+00:00",
-  "id": "ab907470409e",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-13",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "David Escudé assisteix a l’activitat Bicicleta en Família als Jardins Clot de la Mel"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-11T12:21:53+00:00",
-  "id": "69d61cf6219d",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Sara Belbeida participa en l’acte d’inauguració de les pistes esportives i entorns remodelats de l’Institut Ferran Tallada"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-11T10:38:58+00:00",
-  "id": "f23be3d59e92",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Laia Bonet fa balanç de Barcelona 2026, Capital Mundial de l’Arquitectura"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-11T10:38:58+00:00",
-  "id": "0f4220394a4a",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Jaume Collboni participa a la presentació del balanç de l’exercici 2025 de Fira de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T08:56:14+00:00",
-  "id": "eb8c3b8593af",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "09:00",
-  "persona": "Salvador Illa",
-  "titulo": "(15.00 hora catalana) Reunió amb la governadora de Massachusetts."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T08:56:14+00:00",
-  "id": "73c9683b5522",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "Salvador Illa",
-  "titulo": "(17.00 hora catalana) Reunió amb el Center for European Studies de la Harvard University."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T08:56:14+00:00",
-  "id": "8ccc6c499fe0",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "09:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque visita el nou pont de la C-38 entre Sant Pau de Segúries i Camprodon."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T08:56:14+00:00",
-  "id": "2ff27ec3787a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "09:15",
-  "persona": "Òscar Ordeig",
-  "titulo": "Els consellers Ordeig i Niubó presenten el programa d'educació alimentària 'Tothom a Taula'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T08:56:14+00:00",
-  "id": "bbf7c2a6dcbc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "10:15",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch continua el seu viatge institucional a Nova York i Boston."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-11T08:56:14+00:00",
-  "id": "fb1fd5e7341d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "10:20",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat viatja a Boston en una visita institucional.",
-  "antes": {
-   "hora": "11:30",
-   "lugar": null
-  },
-  "despues": {
-   "hora": "10:20",
-   "lugar": null
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T08:56:14+00:00",
-  "id": "dc2c988d8b50",
-  "fuente": "generalitat",
-  "fecha": "2026-12-10",
-  "hora": "11:00",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero intervé en la roda de premsa de presentació del balanç de l'exercici 2026 de Fira de Barcelona i de les previsions per al 2027."
  }
 ]
