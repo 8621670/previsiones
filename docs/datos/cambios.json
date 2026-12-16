@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "baja",
+  "momento": "2026-12-16T15:37:32+00:00",
+  "id": "ac60d8b25f90",
+  "fuente": "moncloa",
+  "fecha": "2026-12-16",
+  "hora": "18:00",
+  "persona": "Elma Saiz",
+  "titulo": "Asiste a la XXI Gala Anual de Homenaje a los deportistas españoles 2026, organizada por el Comité Olímpico Español (COE), en la sede de la institución, en Madrid."
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-16T13:51:32+00:00",
   "id": "936065b9ba72",
@@ -5068,15 +5078,5 @@
   "hora": "16:30",
   "persona": "Josep Rull",
   "titulo": "El president, Josep Rull, rep en audiència representants del programa INSERLAB, de la Universitat Rovira i Virgili"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "4739d22773da",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Acte de cloenda de la Roma Political School"
  }
 ]
