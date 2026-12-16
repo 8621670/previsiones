@@ -1,6 +1,206 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "ec09fec52b6d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Preside el Pleno del Consejo Superior de Estadística, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "15b8d91d6517",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "13:30",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Preside la reunión del Consejo Asesor de Asuntos Económicos, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "1c55fb1e107e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "09:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Preside la 26º Reunión de Seguimiento de Mercados Energéticos, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "69e73ed38016",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Asiste a la reunión del Patronato de la Fundación Biodiversidad, en la sede de la institución, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "aa4ff54076e4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "19:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Asiste a la Gala de Navidad 2026, en el Teatro Real de Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "52c280adf22b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "4b71e37eb2c3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "16:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Participa en la reunión para el traspaso de poderes junto al director de gabinete del presidente del Gobierno en funciones, Diego Rubio, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "f9cada252f4f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:30",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene una reunión con el Teniente General José María Millán Martínez, director general del Centro de Sistemas y Tecnologías de la Información y las Comunicaciones (CESTIC), en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "f0974b4edf43",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "11:30",
+  "persona": "Margarita Robles",
+  "titulo": "Preside la segunda parte de la reunión del Consejo Superior de la Armada (CSA), en el Cuartel General de la Armada, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "20b52b82f163",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:00",
+  "persona": "Margarita Robles",
+  "titulo": "Preside el concierto de Navidad a cargo de la Unidad de Música de la Agrupación de Infantería de Marina de Madrid y del Coro Infantil del Colegio de Huérfanos de la Armada, en el Cuartel General de la Armada, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "594e59f36bcd",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "18:30",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene una reunión con el jefe de Estado Mayor del Ejército del Aire y del Espacio, general del aire Francisco Braco Carbó, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "449711e0df32",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:30",
+  "persona": "Milagros Tolón",
+  "titulo": "Entrega los Premios de la Alianza STEAM 2026, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "788f14bd240d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Asiste al acto de despedida de Pasqual Maragall, en el Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "17dced7eaf5e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "19:00",
+  "persona": "Luis Planas",
+  "titulo": "Asiste al coloquio '50 aniversario abogados de Atocha', en el Ateneo de Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "2fb9b5fc86c3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "14:30",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Asiste al almuerzo de Navidad de la Confederación Canaria de Empresarios, en el Hotel Santa Catalina, en Las Palmas de Gran Canaria."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "17d3ce03ca84",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "05bd42e91d1f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Ana Redondo",
+  "titulo": "Asiste, por vía telemática, a la X reunión del pleno del Consejo Nacional de Protección Civil (CNPC)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "a42f12f5c1cf",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "09:00",
+  "persona": "Elma Saiz",
+  "titulo": "Asiste al desayuno informativo del presidente de CIDOB y Alto Representante de la Unión Europea para Asuntos Exteriores y Política de Seguridad y vicepresidente de la Comisión Europea Josep Borrell, organizado por Fórum Europa, en el The Palace Hotel Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "37c88d2db092",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "Elma Saiz",
+  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y a la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-16T19:36:13+00:00",
+  "id": "24e6bee1efe7",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "14:00",
+  "persona": "Elma Saiz",
+  "titulo": "Acompaña a SS.MM. los Reyes, que visitan el Gastronomy Open Ecosystem del Basque Culinary Center, en Donostia / San Sebastián."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-16T17:32:52+00:00",
   "id": "712e8cfa91ea",
   "fuente": "parlament",
@@ -4878,205 +5078,5 @@
   "hora": "21:00",
   "persona": "",
   "titulo": "Álvaro Queipo participa en el tradicional encuentro navideño de la Junta Local del PP de la localidad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "f9efd03bd484",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El expresidente de la Generalitat Carles Puigdemont toma un vuelo de regreso a Cataluña, tras nueve años residiendo en Bélgica, después de haber sido amnistiado. Aeropuerto de Bruselas-Zaventem"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "f194dc85e2e3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El Congreso celebra la segunda de las dos Jornadas de Puertas Abiertas Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "7a9b95badac5",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Reunión de la Coordinadora Federal de IU"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "e84462f49a5f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Òmnium Cultural, la ANC, la Asociación de Municipios por la Independencia y el Consell de la República atienden a los medios antes del acto de recibimiento al expresidente catalán Carles Puigdemont. Entrada del Parque de la Ciutadella (Av. Marquès de l'Argentera-Passeig Picasso)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "732bfdc96874",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El expresidente catalán Carles Puigdemont tiene prevista una visita a su localidad natal, Amer (Girona)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "dfb96bd89322",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": null,
-  "persona": "",
-  "titulo": "El operativo de salvamento del mercante Med Emre aproxima el buque al muelle de Cartagena para extraer las 7.000 toneladas de gasóleo que transporta. Escombreras"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "7a1f267309f2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Rueda de prensa convocada por Sare con juristas que apoyan la manifestación del 9 de enero en apoyo a los presos de ETA.Colegio de Abogados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "4f8abe040215",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Primera edición del Congreso Internacional del Queso Asturiano. Auditorio Príncipe Felipe"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "5a38fe45db4e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La consejera vasca de Justicia y Derechos Humanos, María Jesús San José, acude al acto de homenaje organizado por el Ayuntamiento de Zambrana, Gogora y La Pilastra a las 34 personas asesinadas en el localidad por el bando franquista en 1936 y 1937. C/ Zadorra, 14"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "ee727c437777",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Medio centenar de expertos y comunidades que siguen manteniendo viva la cultura del lino en Galicia se reúnen en el 'Encontro do Liño' que organiza la Fundación Adolfo Domínguez. Museo do Pobo Galego"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "ffe6099bfcd2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Vitoria acoge este viernes y sábado la tercera edición del Mercado del Cortometraje Vasco, que reúne a cineastas, productoras, distribuidoras y programadores de festivales. Villasuso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "736451d529ea",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Rueda de prensa con motivo de la asamblea general del Grupo de Ciudades Patrimonio de la Humanidad de España (GCPHE). Casa del Corregidor"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "2c929436670d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Celebración del XXV Concurso de Cante Flamenco de San Sebastián. Teatro Principal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T22:02:02+00:00",
-  "id": "c19908cd4461",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-12",
-  "hora": "22:00",
-  "persona": "",
-  "titulo": "Concierto del cantante Miguel Ríos, en su gira 'El último vals'. Plaza de San Juan"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "f4e560033727",
-  "fuente": "moncloa",
-  "fecha": "2026-12-12",
-  "hora": null,
-  "persona": "Sira Rego",
-  "titulo": "Continua viaje en la República Federal de Alemania."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "070926439cf0",
-  "fuente": "moncloa",
-  "fecha": "2026-12-12",
-  "hora": "11:00",
-  "persona": "Sira Rego",
-  "titulo": "Participa en una charla junto a la secretaria general de la Confederación Europea de Sindicatos, Esther Lynch, en la sala de prensa del recinto principal FMP 1, en Berlín."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "0560240da57b",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió d'Investigació sobre la Repressió Exercida contra Dones Menors d'Edat pel Patronato de Protección a la Mujer entre el 1941 i el 1981"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "7a107f009243",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Comissió de Peticions"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "d5dfa15d1fbd",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió d'Estudi per a l'Elaboració d'un Pacte Nacional contra l'Antigitanisme i per a la Inclusió del Poble Gitano"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "a0325d56e236",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió del Síndic de Greuges"
  }
 ]
