@@ -1,5 +1,25 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-16T17:32:52+00:00",
+  "id": "712e8cfa91ea",
+  "fuente": "parlament",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, i els membres de la Mesa assisteixen a la cerimònia de comiat de Pasqual Maragall, 127è president de la Generalitat"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-16T17:32:52+00:00",
+  "id": "7eeec63e8b4f",
+  "fuente": "parlament",
+  "fecha": "2026-12-17",
+  "hora": null,
+  "persona": "",
+  "titulo": "Ple del Parlament"
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-16T15:37:32+00:00",
   "id": "ac60d8b25f90",
@@ -5058,25 +5078,5 @@
   "hora": "15:00",
   "persona": "",
   "titulo": "Comissió del Síndic de Greuges"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "b2999e72a9e8",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Ponència: Projecte de llei de drets culturals de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-11T20:22:42+00:00",
-  "id": "85336ff7b176",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "16:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, rep en audiència representants del programa INSERLAB, de la Universitat Rovira i Virgili"
  }
 ]
