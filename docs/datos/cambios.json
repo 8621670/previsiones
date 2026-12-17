@@ -1,6 +1,246 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "ae7cddb91bf8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "Elma Saiz",
+  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "2872f750e1be",
+  "fuente": "generalitat",
+  "fecha": "2026-12-16",
+  "hora": "10:00",
+  "persona": "Salvador Illa",
+  "titulo": "Cermònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "34f1e0f42cdc",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN aborda la situació actual un any després del desallotjament de l'antic institut B9"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "3b8c86d1a8a5",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Presentació de la 45a edició de la Càtedra Cervera Emili Pujol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "2dae31ef87fc",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Roda de premsa de les persones del B9 sobre l'obertura de la nau Farafina un any després del desallotjament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "2e9d415ebb93",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Roda de premsa de Càritas sobre soledat no desitjada"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "7b68602891d5",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Acte institucional de comiat del president Maragall al Saló Sant Jordi del Palau de la Generalitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "32ba0a262c73",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Presentació del projecte 'Sagàs, les tres cares de l'altar. Un conjunt romànic excepcional'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "6ee4df2c26a6",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "Consell plenari ordinari de l'Ajuntament de Tarragona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "056c45ca2d04",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "Signatura de la declaració institucional de suport al ramal ferroviari del polígon Catalunya Sud"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "39926eafd9cc",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "14:15",
+  "persona": "",
+  "titulo": "Decisió del BCE sobre els tipus d'interès"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "8fec7e044350",
+  "fuente": "acn",
+  "fecha": "2026-12-17",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Assemblea electoral per votar la presidència de la Comunitat General de Regants dels Canals d'Urgell"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "3c51ceb866b4",
+  "fuente": "diba",
+  "fecha": "2027-04-15",
+  "hora": null,
+  "persona": "",
+  "titulo": "Gestió de les emocions i aprèn a relaxar-te [Ripollet]"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "36e410548be6",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "10:00",
+  "persona": "Ester Muñoz",
+  "titulo": "La portavoz del GPP en el Congreso, Ester Muñoz, es entrevistada en El Programa de Ana Rosa de Telecinco."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "7069b002ae0d",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "12:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, junto al presidente de la Xunta de Galicia, Alfonso Rueda, y el alcalde de Toledo, Carlos Velázquez, asiste al acto de instalación de un Hito conmemorativo del Camino de Santiago."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "35722e0f8049",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "19:00",
+  "persona": "Cuca Gamarra",
+  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, asiste a la Gala de Navidad del Teatro Real."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "2f1379741cf8",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "19:00",
+  "persona": "Carmen Fúnez",
+  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, asiste al acto por el 80 aniversario de UNICEF."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "cbb2d1322445",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "19:00",
+  "persona": "Sergio Sayas",
+  "titulo": "El presidente del PP de Navarra, Sergio Sayas, y el vicesecretario de Educación e Igualdad del PP, Jaime de los Santos, participan en un coloquio previo a la copa de Navidad."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "d543de36dbfa",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Sergio Sayas y Jaime de los Santos presiden la copa de Navidad del PP de Navarra."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "3aba249f4ed6",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Ester Muñoz interviene en la cena de Navidad del PP local."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "5cea45d1fcfa",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "20:30",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la tradicional copa de Navidad del PP de Oviedo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "f2e8dab4c837",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Núñez, junto al alcalde de Hellín, Manuel Serena, clausuran el Congreso local del PP de Hellín."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "2d0b6292ddce",
+  "fuente": "pp",
+  "fecha": "2026-12-16",
+  "hora": "21:30",
+  "persona": "Alfonso Rueda",
+  "titulo": "El presidente del PPdeG, Alfonso Rueda, participa en la cena de Navidad del PP de la ciudad de A Coruña."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-17T05:40:01+00:00",
+  "id": "37c88d2db092",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "Elma Saiz",
+  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y a la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-16T21:35:42+00:00",
   "id": "53cd73c5adff",
   "fuente": "infobae_efe",
@@ -4838,245 +5078,5 @@
   "hora": "16:45",
   "persona": "Xavier Quinquillà",
   "titulo": "El conseller Vila lliura les beques als estudiants de Filologia Catalana per al curs 26-27."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "14e9ec54d2fd",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "17:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a la presentació de la rehabilitació de la Masia Freixa."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "7a88f4db51ff",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "17:05",
-  "persona": "Òscar Ordeig",
-  "titulo": "El conseller Ordeig inaugura la 40a Mostra de Vins i Caves de Catalunya."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "e61e1f615ac6",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "17:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler inaugura l'exposició 'Pagesos contra Franco: 50 anys d'Unió de Pagesos'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "61ba2901ba79",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "18:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque presideix la presentació del llibre 'Mira la Bola'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "a9349cb5b676",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "18:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix al lliurament dels Guardons VEC (Valors, Esport i Ciutadania) 2026."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "12393a3f05e8",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "18:50",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque assisteix a la presentació de l'àlbum il·lustrat 'Visitants. Coneixements i constel·lacions del Museu d'Art de Girona'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "b5600d7355f7",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "19:15",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a la inauguració de l'exposició 'Diorames de Nadal 2026'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "9c6a68f3fc14",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-12",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "Jordi Valls participa a la descoberta de la placa en memòria de l’antic tramvia Horta-Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "4e9e680fe043",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "09:00",
-  "persona": "Salvador Illa",
-  "titulo": "(15.00 hora catalana) Reunió amb la governadora de Massachusetts."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "918d2c6a2941",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "Salvador Illa",
-  "titulo": "(17.00 hora catalana) Reunió amb el Center for European Studies de la Harvard University."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "c87249be2ecc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "09:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque visita el nou pont de la C-38 entre Sant Pau de Segúries i Camprodon."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "ef666cfe690f",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "09:15",
-  "persona": "Òscar Ordeig",
-  "titulo": "Els consellers Ordeig i Niubó presenten el programa d'educació alimentària 'Tothom a Taula'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "09f44fadbd17",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "10:15",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch continua el seu viatge institucional a Nova York i Boston."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "3808675a5e38",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "10:20",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat viatja a Boston en una visita institucional."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "2a3dc04cbe4a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero intervé en la roda de premsa de presentació del balanç de l'exercici 2026 de Fira de Barcelona i de les previsions per al 2027."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "c1da943ae61d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:10",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor intervé en la inauguració del bust d'Ernest Lluch."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "fdea4e48b5c2",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pané assisteix a la inauguració del Catalunya Sud comprehensive cancer center."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "d1c652948720",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "13:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque visita l'inici de les obres del nou enllaç entre l'N-260 i la C-26 a Ordis."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "db0b844dd62a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "16:00",
-  "persona": "Olga Pané",
-  "titulo": "La consellera Pané assisteix a la signatura del conveni de traspàs del Centre Sanitari del Solsonès a Althaia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "eea8c078bbc6",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "16:30",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque visita l'estand de FGC Turisme a l'espai Gironès."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "85e8b8e5b122",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "16:45",
-  "persona": "Xavier Quinquillà",
-  "titulo": "El conseller Vila lliura les beques als estudiants de Filologia Catalana per al curs 26-27."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "14e9ec54d2fd",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "17:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a la presentació de la rehabilitació de la Masia Freixa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "7a88f4db51ff",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "17:05",
-  "persona": "Òscar Ordeig",
-  "titulo": "El conseller Ordeig inaugura la 40a Mostra de Vins i Caves de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-12T08:45:03+00:00",
-  "id": "e61e1f615ac6",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "17:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler inaugura l'exposició 'Pagesos contra Franco: 50 anys d'Unió de Pagesos'."
  }
 ]
