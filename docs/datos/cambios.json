@@ -1,6 +1,56 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-17T17:25:33+00:00",
+  "id": "2908731f5ebc",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "12:45",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grups de Junts, ERC, els Comuns i la CUP-DT amb una representació d'Amnistia Internacional per valorar la sentència del cas de Roger Español"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T17:25:33+00:00",
+  "id": "0364a9eb74c8",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "19:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix a l'acte de presa de possessió d'Octavi Vilà com a nou arquebisbe de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T17:25:33+00:00",
+  "id": "627996fbb6b0",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-18",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Estrena de l’espectacle Tornar, a la Plaça de Nadal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T17:25:33+00:00",
+  "id": "e81bc4b76a6f",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-18",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Jaume Collboni participa a la inauguració de la nova seu de Casa Àsia"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-17T17:25:33+00:00",
+  "id": "b4f25eabcfc5",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "12:45",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grup de Junts, ERC, Comuns i CUP-DT amb una representació d'Amnistia Internacional per valorar la sentència pel cas de Roger Español"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-17T11:32:40+00:00",
   "id": "b4f25eabcfc5",
   "fuente": "parlament",
@@ -5036,55 +5086,5 @@
   "hora": "09:00",
   "persona": "Salvador Illa",
   "titulo": "(15.00 hora catalana) Reunió amb la governadora de Massachusetts."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "ef666cfe690f",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "09:15",
-  "persona": "Òscar Ordeig",
-  "titulo": "Els consellers Ordeig i Niubó presenten el programa d'educació alimentària 'Tothom a Taula'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "09f44fadbd17",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "10:15",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch continua el seu viatge institucional a Nova York i Boston."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "3808675a5e38",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "10:20",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat viatja a Boston en una visita institucional."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "918d2c6a2941",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "Salvador Illa",
-  "titulo": "(17.00 hora catalana) Reunió amb el Center for European Studies de la Harvard University."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "2a3dc04cbe4a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero intervé en la roda de premsa de presentació del balanç de l'exercici 2026 de Fira de Barcelona i de les previsions per al 2027."
  }
 ]
