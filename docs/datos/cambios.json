@@ -1,6 +1,114 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "610bfeddbd5d",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "08:45",
+  "persona": "",
+  "titulo": "Junta de Portaveus"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "f3e18c8e8c9d",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "(Acte anul·lat) Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "a0bad837e9aa",
+  "fuente": "diba",
+  "fecha": "2027-01-21",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Jornada d'habitatge"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "b24b81a51afe",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "(Acte anul·lat) Presentació de l'estudi de l'Estructura Empresarial de la província de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "0e7785aaa0f1",
+  "fuente": "diba",
+  "fecha": "2027-02-18",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Dones artistes a Catalunya. Aproximació històrica crítica i marc conceptual per a la seva exposició"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "cac1eedee20a",
+  "fuente": "diba",
+  "fecha": "2026-12-19",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Lluïsa Moret inaugura la biblioteca Joana Raspall de Vilafranca del Penedès"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "c1550bcea6a8",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "5ª Jornada del Cercle de Comparació Intermunicipal dels Serveis d'Igualtat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "b387ab62f368",
+  "fuente": "diba",
+  "fecha": "2026-12-14",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació d'un sistema intel·ligent de detecció de fauna a les carreteres"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "c8f1974bc45a",
+  "fuente": "diba",
+  "fecha": "2027-01-19",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "34è Fòrum Local d'Educació. Mirem al futur: reptes compartits, respostes col·lectives",
+  "antes": {
+   "hora": "09:00",
+   "lugar": "Auditori Campus Poblenou UPF, Barcelona"
+  },
+  "despues": {
+   "hora": "09:00",
+   "lugar": "Auditori Campus Poblenou UPF, Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-17T19:39:55+00:00",
+  "id": "b36f6fbdeb43",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-17T17:25:33+00:00",
   "id": "2908731f5ebc",
   "fuente": "parlament",
@@ -4986,105 +5094,5 @@
   "hora": "11:00",
   "persona": "Raúl Moreno",
   "titulo": "El conseller Moreno inaugura l'ampliació de la Fundació Gandhi."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "d89beefeb992",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera N-260."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "69c236f88be9",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a la celebració ciutadana de la declaració de les catifes de flors, l'espart i la jota com a Patrimoni Cultural Immaterial de la Humanitat ."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "691a2e004f2b",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "12:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler inaugura deu llambordes Stolpersteine a l'Escala en record dels veïns deportats als camps nazis."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "8af5f365212a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "12:10",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor inaugura l'Espai Social Plurals."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "8618f470409c",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "18:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler participa en l'acte commemoratiu del setge de Cambrils de 1640."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "300fbaef4f2e",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "18:15",
-  "persona": "Òscar Ordeig",
-  "titulo": "El conseller Ordeig presideix la Gala dels Premis Nacionals Millors Olis d'Oliva Verge Extra de Catalunya."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "8ef07ac5035e",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "19:30",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor clou l'acte de commemoració del Dia Internacional dels Drets Humans a la vegueria de Barcelona."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "89a01dea2241",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "19:30",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a la Nit de la Cultura i els Premis 31 de Desembre de l'Obra Cultural Balear ."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "c87249be2ecc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "09:00",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque visita el nou pont de la C-38 entre Sant Pau de Segúries i Camprodon."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "4e9e680fe043",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "09:00",
-  "persona": "Salvador Illa",
-  "titulo": "(15.00 hora catalana) Reunió amb la governadora de Massachusetts."
  }
 ]
