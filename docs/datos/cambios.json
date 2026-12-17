@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-17T07:55:11+00:00",
+  "id": "9d866ee84062",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Asiste a la ceremonia de despedida del féretro de Pasqual Maragall del Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-17T07:55:11+00:00",
+  "id": "edb6bad7eb27",
+  "fuente": "generalitat",
+  "fecha": "2026-12-16",
+  "hora": "10:00",
+  "persona": "Salvador Illa",
+  "titulo": "Cerimònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-17T07:55:11+00:00",
+  "id": "2872f750e1be",
+  "fuente": "generalitat",
+  "fecha": "2026-12-16",
+  "hora": "10:00",
+  "persona": "Salvador Illa",
+  "titulo": "Cermònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-17T07:55:11+00:00",
+  "id": "788f14bd240d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Asiste al acto de despedida de Pasqual Maragall, en el Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-17T05:40:01+00:00",
   "id": "ae7cddb91bf8",
   "fuente": "moncloa",
@@ -5038,45 +5078,5 @@
   "hora": "11:30",
   "persona": "Olga Pané Mena",
   "titulo": "La consellera Pané assisteix a la inauguració del Catalunya Sud comprehensive cancer center."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "d1c652948720",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "13:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque visita l'inici de les obres del nou enllaç entre l'N-260 i la C-26 a Ordis."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "db0b844dd62a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "16:00",
-  "persona": "Olga Pané",
-  "titulo": "La consellera Pané assisteix a la signatura del conveni de traspàs del Centre Sanitari del Solsonès a Althaia."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "eea8c078bbc6",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "16:30",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque visita l'estand de FGC Turisme a l'espai Gironès."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "85e8b8e5b122",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "16:45",
-  "persona": "Xavier Quinquillà",
-  "titulo": "El conseller Vila lliura les beques als estudiants de Filologia Catalana per al curs 26-27."
  }
 ]
