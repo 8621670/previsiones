@@ -1,5 +1,23 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-17T09:42:07+00:00",
+  "id": "712e8cfa91ea",
+  "fuente": "parlament",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, i els membres de la Mesa assisteixen a la cerimònia de comiat de Pasqual Maragall, 127è president de la Generalitat",
+  "antes": {
+   "hora": "13:00",
+   "lugar": "Palau de la Generalitat"
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Palau de la Generalitat"
+  }
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-17T07:55:11+00:00",
   "id": "9d866ee84062",
@@ -5068,15 +5086,5 @@
   "hora": "11:10",
   "persona": "Eva Menor Cantador",
   "titulo": "La consellera Menor intervé en la inauguració del bust d'Ernest Lluch."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "fdea4e48b5c2",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:30",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pané assisteix a la inauguració del Catalunya Sud comprehensive cancer center."
  }
 ]
