@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-17T11:32:40+00:00",
+  "id": "b4f25eabcfc5",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "12:45",
+  "persona": "",
+  "titulo": "Conferència de premsa dels grup de Junts, ERC, Comuns i CUP-DT amb una representació d'Amnistia Internacional per valorar la sentència pel cas de Roger Español"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-17T09:42:07+00:00",
   "id": "712e8cfa91ea",
@@ -5076,15 +5086,5 @@
   "hora": "11:00",
   "persona": "Alícia Romero",
   "titulo": "La consellera Romero intervé en la roda de premsa de presentació del balanç de l'exercici 2026 de Fira de Barcelona i de les previsions per al 2027."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-12T10:14:22+00:00",
-  "id": "c1da943ae61d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-11",
-  "hora": "11:10",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor intervé en la inauguració del bust d'Ernest Lluch."
  }
 ]
