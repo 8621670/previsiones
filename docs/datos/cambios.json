@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-18T19:40:27+00:00",
+  "id": "408dbab8739e",
+  "fuente": "psoe_general",
+  "fecha": "2026-12-19",
+  "hora": "11:30",
+  "persona": "Salvador Illa",
+  "titulo": "El primer secretari del PSC y president de la Generalitat de Catalunya, Salvador Illa, interviene en el Consell Nacional del PSC. Santa Coloma de Gramanet. Teatro Sagarra. (C/ del President Companys, 27). Con satélite y por el canal del PSOE en Youtube"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-18T17:25:23+00:00",
   "id": "14baf4a8a62a",
   "fuente": "parlament",
@@ -5164,15 +5174,5 @@
   "hora": "18:30",
   "persona": "",
   "titulo": "Recepció institucional a Carles Puigdemont a la Diputació"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "495b06aa1f43",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Acte del Sindicat de Llogateres i la CGT per iniciar un procés de debat sobre com respondre al nou cicle polític"
  }
 ]
