@@ -1,6 +1,232 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "e884038214e0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El PSC celebra un consejo nacional en el que homenajeará al exalcalde de Barcelona y expresidente catalán Pasqual Maragall y se aprobarán las candidaturas de más de un centenar de alcaldables para las próximas elecciones municipales. Teatre Sagarra de Santa Coloma de Gramenet (carrer del President Companys, 27)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "e4a77be081a9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "La vicesecretaria de regeneración institucional del PP, Cuca Gamarra, participa en la comida de Navidad que organiza el PP de Álava. Hotel Ciudad de Vitoria"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "4ab0a16da8e7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "El presidente del PP de Castilla y León, Alfonso Fernández Mañueco, participa en la tradicional comida de Navidad del PP de Salamanca, junto al presidente provincial del partido, Carlos García Carbayo Hotel Corona Sol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "f3080269919d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Representantes del ámbito de la cultura, el deporte o la música comparecen en una rueda de prensa para mostrar su apoyo a la manifestación convocada por Sare el 9 de enero en Bilbao en apoyo a los presos de ETA. Miramón (edificio central)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "fa6b550f899c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Una entidad vecinal organiza una marcha por el municipio cántabro de Villaescusa para mostrar y reivindicar que no se construya en esa zona el proyecto del centro de datos Altamira. Senda Verde de la Ría de Solía"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "e20dba69cf1d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "10:45",
+  "persona": "",
+  "titulo": "La plataforma Stop Desahucios ofrece una rueda de prensa para pedir al posible Gobierno central de PP y Vox que no derogue el denominado 'Decreto Maricarmen' ni la legislación actual en materia de vivienda. Quiosco del Boulevard"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "ea2498916b76",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El secretario de Estado de Memoria Democrática, Fernando Martínez, hará entrega de los restos de dos víctimas de la Guerra de España exhumadas del Valle de Cuelgamuros (Madrid), Hilario Martín Intxaurrondo y Ángel Omar Olaeta, a sus familiares. Subdelegación del Gobierno en Bizkaia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "637da523a871",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Los vecinos del edificio del barrio de Campanar de València que sufrió un incendio el 22 de febrero de 2023, en el que perecieron 10 personas, reciben las llaves de sus viviendas una vez finalizada la reforma integral del inmueble. C/ Rafael Alberti, 2"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "ad7fe5a81865",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La Red Estatal de Apoyo No Olvidar la DANA celebra la segunda edición de sus premios, con más de 60 nominados y con la asistencia del coreógrafo Nacho Duato y el director de teatro Lluís Pasqual, entre otros, para entregar los galardones. C/ Literato Azorín, 13"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "9b4643aa438c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "La basílica de la Sagrada Familia celebra la Navidad con un programa que incluye un evento de luz y música en la fachada del Nacimiento acompañado por una narración para descubrir el significado de los diferentes grupos escultóricos, que se estrena este sábado. Sagrada Familia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "1c3af40feb96",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": null,
+  "persona": "",
+  "titulo": "Ceremonia de entrega de la 32ª edición de los Premios Forqué, impulsados por la Entidad de Gestión de Derechos de los Productores Audiovisuales (Egeda), con los que comienza la temporada de premios de cine y televisión en España. Palacio Municipal Ifema de Madrid"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "7650d71399c0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El actor Antonio Dechent recibe el Premio Asecan de Honor 2026 en el marco de los 39 Premios Asecan del Audiovisual Andaluz Real Fábrica de Artillería de Sevilla"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "497fc9fdd019",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "Pase fotográfico previo al concierto benéfico Así Canta Nuestra Tierra en Navidad, organizado por la Fundación Cajasol con Pastora Soler y la Banda Municipal de Sevilla. Los medios gráficos pueden tomar imágenes de las dos primeras canciones del espectáculo, que comienza a las 20.00 horas. Teatro de la Maestranza"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "6c281bc5e875",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "El cantaor Diego 'El Gigala' presenta en Zaragoza su espectáculo \"Aura\". Palacio de Congresos de Zaragoza"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "051ef5676fe4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Los Sabandeños ofrecen un concierto en Valle San Lorenzo como cierre de las actuaciones musicales del mercado \"Sabor y Comercio por Navidad\", organizado por el Ayuntamiento de Arona para fomentar el comercio y la restauración local durante las fiestas navideñas. Plaza de Valle San Lorenzo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "6b32ae5516d1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "La cantante Rosana intenta reunir desde su isla natal, Lanzarote, a más de 25.000 personas cantando al unísono en diferentes ciudades del mundo su villancico 'En Navidad'. Plaza de Las Palmas y Recova Municipal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "54ce30f329c6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "El cantante Litus y la Perinké Big Band llevan a las canciones de Fito, Bunbury, Robe y Rosendo en El Rincón del Jazz. Auditorio Alfredo Kraus"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "0598547f4898",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "«Buscando la Luz», el espectáculo con el que La Trova celebra la XXIII edición de su Concierto de Navidad, se pone en escena en Las Palmas de Gran Canaria Trasera del parque Santa Catalina"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "cd67fd5f2e47",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-19",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "Concierto de Macaco en el Mercado de Navidad de Costa Teguise (Lanzarote)"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "a0bad837e9aa",
+  "fuente": "diba",
+  "fecha": "2027-01-21",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Jornada d'habitatge",
+  "antes": {
+   "hora": "09:30",
+   "lugar": "Barcelona"
+  },
+  "despues": {
+   "hora": "09:30",
+   "lugar": "Carrer Badajoz, 49-51. 08005 - Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T21:31:22+00:00",
+  "id": "684ddf19933b",
+  "fuente": "diba",
+  "fecha": "2027-02-15",
+  "hora": null,
+  "persona": "",
+  "titulo": "Activitat 20270215",
+  "antes": {
+   "hora": null,
+   "lugar": null
+  },
+  "despues": {
+   "hora": null,
+   "lugar": "Barcelona"
+  }
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-18T19:40:27+00:00",
   "id": "408dbab8739e",
   "fuente": "psoe_general",
@@ -4964,215 +5190,5 @@
   "hora": "09:30",
   "persona": "",
   "titulo": "Mesa del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "5b7ddce469e6",
-  "fuente": "parlament",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Ple del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "7eeec63e8b4f",
-  "fuente": "parlament",
-  "fecha": "2026-12-17",
-  "hora": null,
-  "persona": "",
-  "titulo": "Ple del Parlament"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "d3664cd3ba11",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Roda de premsa posterior a la reunió entre la Paeria, la Diputació de Lleida i la Diputació d'Osca"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "85336ff7b176",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "16:30",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, rep en audiència representants del programa INSERLAB, de la Universitat Rovira i Virgili"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "124d32753dda",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "18:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a l'acte d'homenatge a Josep Maria Sans Travé"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "f59014778f4a",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "19:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a l'acte de celebració de la vuitena edició dels Premis Inclusius de l'Esport Català"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "c051caa169d8",
-  "fuente": "generalitat",
-  "fecha": "2026-12-13",
-  "hora": "08:30",
-  "persona": "Salvador Illa",
-  "titulo": "Declaració del president de la Generalitat."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "5835efc17bbb",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN visita una granja de Ribera d'Urgellet que fa pasturar les vaques amb tancats virtuals."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "5c36b2c589f9",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN parla amb la Cobla Lluïsos de Taradell amb motiu dels seus 150 anys"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "d19be70f7208",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Apartur presenta un nou estudi de GAD3 sobre l'impacte dels visitants a l'ecosistema cultural de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "e598642374bd",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Roda de premsa del Sindicat de Llogateres sobre un nou bloc en lluita contra New Amsterdam Developers"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "933fda522899",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "10:50",
-  "persona": "",
-  "titulo": "Acte d'inauguració del nou equip de tomografia computada TC Photon Counting de l'IDIBGI"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "ddc9e3925aed",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El MNAC presenta ‘Jujol. 400 metres’, la primera gran exposició dedicada a l’arquitecte Josep Maria Jujol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "88898b404323",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Gremi d’Editors de Catalunya fa balanç del sector editorial"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "c30f419d97ae",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Concentració de suport als jutjats de Reus pel judici a dos activistes acusats d'impedir el transvasament del riu Siurana"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "3096dc2f91bf",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La consellera Montserrat i les cambres de comerç signen un conveni per impulsar la difusió dels Doctorats Industrials al teixit empresarial"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "da70649c607c",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La consellera de Territori i l'alcalde de Barcelona presenten l'estratègia d'intercanviadors de bus urbà a Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "d3664cd3ba11",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Roda de premsa posterior a la reunió entre la Paeria, la Diputació de Lleida i la Diputació d'Osca"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "f7ebe5d5efe3",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "El conseller Òscar Ordeig atén els mitjans a Brussel·les"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "4ab4e7b35893",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Comissió Bilateral de la Generalitat amb l'Ajuntament de l'Hospitalet de Llobregat amb Albert Dalmau i Alícia Romero"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "750273e4d1bb",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Recepció institucional a Carles Puigdemont a la Diputació"
  }
 ]
