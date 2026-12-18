@@ -1,6 +1,316 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "b89446ab3d2d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "09:00",
+  "persona": "Salvador Illa",
+  "titulo": "Ple del Parlament."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "29103ef97626",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "14:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió amb l'expresident Carles Puigdemont."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "077f32090278",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "Inauguració de la nova seu de Casa Asia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "56de6774e92a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "19:00",
+  "persona": "Salvador Illa",
+  "titulo": "Presa de possessió del nou arquebisbe de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "0554a121b24c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El Govern respon preguntes orals al Ple del Parlament."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "7871d39a1773",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "11:00",
+  "persona": "Núria Montserrat",
+  "titulo": "Les conselleres Montserrat i Pané encapçalen una jornada sobre teràpies avançades."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "f7088a460a4c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "12:30",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó clou la presentació dels resultats de les avaluacions educatives."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "9ff3a866bbee",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "12:30",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch intervé en la reunió del Consell d'Acció Exterior i de Relacions amb la Unió Europea."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "5cae39046090",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque visita l'emplaçament de la futura potabilitzadora de Montcada i Reixac."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "237f491a9c7b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El conseller Vila participa en el lliurament del Premi Agustí Juandó i Royo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "d91d7f7b254a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la presentació de l'acord de col·laboració entre el Club Natació Sabadell i les federacions catalana i espanyola de natació."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "ac22c8a341c8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "16:00",
+  "persona": "Raúl Moreno",
+  "titulo": "El conseller Moreno i la consellera Paneque inauguren la Residència Sant Daniel."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "43cc117145cc",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "18:30",
+  "persona": "Núria Parlon",
+  "titulo": "La consellera Parlon assisteix al XVII Guardó al Mèrit del Voluntariat 2026."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "3da2e0282930",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "18:30",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al lliurament del Guardó Princesa de Girona als Valors de Joves Esportistes 2026."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "4306203b924f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "18:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque participa en la presentació del llibre 'La Plaça de Catalunya, connexió urbana sobre l'Onyar'."
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "b24b81a51afe",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "(Acte anul·lat) Presentació de l'estudi de l'Estructura Empresarial de la província de Barcelona",
+  "antes": {
+   "hora": "12:00",
+   "lugar": "Barcelona"
+  },
+  "despues": {
+   "hora": "12:00",
+   "lugar": "Sala de Premsa de Can Serra, seu central de la Diputació de Barcelona (Rambla de Catalunya, 126) de Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "0e7785aaa0f1",
+  "fuente": "diba",
+  "fecha": "2027-02-18",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Dones artistes a Catalunya. Aproximació històrica crítica i marc conceptual per a la seva exposició",
+  "antes": {
+   "hora": "09:00",
+   "lugar": "Barcelona"
+  },
+  "despues": {
+   "hora": "09:00",
+   "lugar": "Pati Manning (CERC) - Carrer de Montalegre, 7 (Barcelona), Barcelona"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "ebad08cddad4",
+  "fuente": "diba",
+  "fecha": "2026-12-19",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Inauguració de la biblioteca Joana Raspall de Vilafranca del Penedès"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "8ccb40b7319e",
+  "fuente": "diba",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament de Folgueroles",
+  "antes": {
+   "hora": "10:00",
+   "lugar": null
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Ajuntament de Folgueroles"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "f185e1433cff",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament del Brull",
+  "antes": {
+   "hora": "10:00",
+   "lugar": null
+  },
+  "despues": {
+   "hora": "10:00",
+   "lugar": "Ajuntament del Brull"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "c39f040ea8a3",
+  "fuente": "diba",
+  "fecha": "2027-01-14",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "AG_desembre01_Parlem de"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "200ca4aa3799",
+  "fuente": "diba",
+  "fecha": "2026-12-16",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Quan generar ja no és suficient: optimització de la fotovoltaica municipal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "6ad66cced932",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Els centres de recursos. Un nou repte en la gestió municipal"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "facf19fa896f",
+  "fuente": "diba",
+  "fecha": "2027-02-26",
+  "hora": null,
+  "persona": "",
+  "titulo": "Gestió de les emocions i aprèn a relaxar-te [Manresa]",
+  "antes": {
+   "hora": "10:30",
+   "lugar": "Sala de reunions el Casino Pg. Pere III, 27, Manresa, Manresa"
+  },
+  "despues": {
+   "hora": null,
+   "lugar": "Sala de reunions el Casino Pg. Pere III, 27, Manresa, Manresa"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "2d81996c4b72",
+  "fuente": "diba",
+  "fecha": "2026-12-15",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "AG_desembre01_Parlem de"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "640c2f67b4d2",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Salvador Illa",
+  "titulo": "Cerimònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-18T07:58:02+00:00",
+  "id": "cac1eedee20a",
+  "fuente": "diba",
+  "fecha": "2026-12-19",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Lluïsa Moret inaugura la biblioteca Joana Raspall de Vilafranca del Penedès"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-18T05:36:51+00:00",
   "id": "640c2f67b4d2",
   "fuente": "generalitat",
@@ -4824,275 +5134,5 @@
   "hora": "09:30",
   "persona": "",
   "titulo": "La Conferencia Episcopal Española (CEE) presenta la guía de trabajo de la XLV Semana Social, que se celebrará en Zaragoza el 5 y 6 de noviembre, con el lema 'La crisis de la democracia'. C/ Añastro, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "445f258651e8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La Agència Catalana de Turisme y Turisme de Barcelona presenta las iniciativas vinculadas a la celebración del evento The Best Chef Awards, un evento gastronómico internacional que Barcelona acogerá en enero de 2027. Antigua Fábrica Estella Damm. Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "2c118feef275",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Asociación de Empresarios de Hostelería de Salamanca presenta las novedades de la nueva edición del popular Fin de Año Universitario de Salamanca, que este jueves volverá a adelantar las campanadas en la plaza Mayor en el último jueves antes de que los estudiantes regresen a casa por Navidad. Cámara de Comercio"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "e6ab6c0fe25b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Representantes de operadoras, tecnológicas, ingenierías, instituciones e investigación del sector del agua se reúnen en las jornadas IDWS 2026 en Green Patio (Madrid) entre el 14 y el 16 de diciembre, como antesala de la conferencia principal que se celebrará en Yeda (Arabia Saudí) a principios de 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "0369fc59453e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La jueza del Tribunal Europeo de Derechos Humanos Canòlic Mingorance participa en la tercera jornada 'Liderazgo de mujeres: una reflexión sobre retos y oportunidades' de Zona Franca Vigo. Auditorio de Zona Franca, acceso por rúa Oporto 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "d0d155b8e2e3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Constitución de la ponencia de la Comisión de Asuntos Generales e Institucionales, de la Unión Europea y Derechos Humanos de la Asamblea Regional de Murcia para el debate de enmiendas a la proposición de ley de reforma de la de 2020 de recuperación y protección del Mar Menor. Parlamento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "c571da9b07b2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Acto de inauguración de la exposición 'Momentos icónicos de la historia reciente de Extremadura' con la que la Agencia EFE en Extremadura celebra su 40 aniversario en esta comunidad autónoma. Asamblea de Extremadura"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "105835d5bc57",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "La Asociación de la Prensa de Madrid (APM) presenta el Informe Anual de la Profesión Periodística 2026, que este año pone el foco también en el impacto de la inteligencia artificial y las nuevas formas de acceder a las noticias, la relación de los creadores independientes con los medios y la visión de los jóvenes sobre el futuro del periodismo. Salón de Actos de la APM (calle de Claudio Coello, 98, Madrid)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "0086dcc185ca",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La Academia de Televisión entrega los Premios Talento 2026, que reconocen la excelencia profesional detrás de las cámaras Auditorio Caja de Música de CentroCentro del Ayuntamiento de Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "b0fe172615e8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": null,
-  "persona": "",
-  "titulo": "El Festival Internacional de Cine de San Sebastián informa sobre su nuevo organigrama, que encabezará Mialen Beloki tras la salida de su director, José Luis Rebordinos"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "a5e39047fef2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Museo del Prado presenta la restauración de 'Danza de niños con el dios Pan', un relieve de marfil realizado en el siglo XVII por el escultor flamenco Lucas Faydherbé, discípulo de Rubens. Museo del Prado (Acceso gráficos, Puerta de Goya a las 10:00 horas. Redactores, a las 10:45 horas por la misma puerta)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "f63a1910af95",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Apartur presenta un informe elaborado con GAD3 sobre turismo cultural en Barcelona, con una encuesta a visitantes a puntos emblemáticos de la ciudad, con la presencia del director del Palau de la Música, Joan Oller. Foment del Treball"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "fca5c3c3b222",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La exposición fotográfica 'Fly me to the Moon. España, Estados Unidos y la carrera espacial' recupera una faceta poco conocida de las relaciones hispano-estadounidenses durante la Guerra Fría: la cooperación científica y tecnológica en el ámbito espacial. Vestíbulo primera planta del Edificio Multiusos I+D+I"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "c7f4188fe12c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Museu Nacional d'Art de Catalunya presenta la exposición 'Jujol. 400 metros', la primera gran muestra dedicada al arquitecto modernista Josep Maria Jujol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "5838a9cac149",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El consejero de Cultura, Turismo y Deporte, Alberto Díaz Pico, participa en la inauguración de la exposición 'En el Camino. Colección MUSAC' Fórum Evolución. Paseo Sierra de Atapuerca"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "b4b62a8ef0ca",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El cantante zaragozano Enrique Bunbury recoge el Premio Aragón 2026. Sala de la Corona del Edificio Pignatelli"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "669de521b410",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "13:30",
-  "persona": "",
-  "titulo": "La reina Sofía preside el concierto benéfico \"Invertimos en Fesbal\" en apoyo a los Bancos de Alimentos. Espacio Cultural CajaCanarias"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "a6111e5d0575",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Estrella Galicia y el Xacobeo 2027 reúnen en A Coruña a cinco chefs de Galicia, Reino Unido y Brasil para ofrecer un recorrido gastronómico por cinco rutas del Camino de Santiago, con propuestas inspiradas en la identidad de cada itinerario. MEGA"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "d19a9ac02f8f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "Pedro Sánchez",
-  "titulo": "Se reúne con el presidente del Partido Popular, Alberto Núñez Feijóo, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "392d12cf49e2",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "14:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Participa en las reuniones del G20, en Miami."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "3cf0d67f0498",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Inaugura las obras de modernización de la sede del Ministerio para la Transición Ecológica y el Reto Demográfico, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "ce314a7c5351",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "14:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Recibe la medalla honorífica de la Ordem do Infante Don Henrique de la Republica Portuguesa, en la Embajada de Portugal, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "8ea8e450c5de",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "08:30",
-  "persona": "José Manuel Albares",
-  "titulo": "Participa la reunión del Consejo de Asuntos Exteriores, en la sede de la Unión Europea, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "8bf633902fe8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "11:30",
-  "persona": "Félix Bolaños",
-  "titulo": "Acompaña a S.M. el Rey, que preside el acto de entrega de despachos a la 64.ª promoción de la Carrera Fiscal, en el Paraninfo de la Universidad Complutense de Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "36af4586d332",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": null,
-  "persona": "Margarita Robles",
-  "titulo": "Viaja a la República de Corea."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "c6a635157582",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "Margarita Robles",
-  "titulo": "Visita el Ministerio de Defensa Nacional y la Zona Desmilitarizada de Corea (DMZ), en Seúl."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "2a01756af42b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "18:30",
-  "persona": "Arcadi España",
-  "titulo": "Acompaña a S.M. el Rey, que visita la exposición 'Cinco siglos del Consejo de Estado en España', con motivo del V centenario de la institución, en la Biblioteca Nacional de España, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "411a0fba7b04",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "Luis Planas",
-  "titulo": "Participa en el Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas."
  }
 ]
