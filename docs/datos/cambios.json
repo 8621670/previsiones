@@ -1,6 +1,24 @@
 [
  {
   "tipo": "modificacion",
+  "momento": "2026-12-18T11:33:19+00:00",
+  "id": "875eed7ea722",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Minut de silenci en record de la darrera víctima de violència masclista",
+  "antes": {
+   "hora": "12:00",
+   "lugar": "(En acabar el ple al migdia), Façana del Palau del Parlament"
+  },
+  "despues": {
+   "hora": "12:00",
+   "lugar": "(En acabar la sessió plenària al migdia), Façana del Palau del Parlament"
+  }
+ },
+ {
+  "tipo": "modificacion",
   "momento": "2026-12-18T09:34:56+00:00",
   "id": "74f9cc0db939",
   "fuente": "moncloa",
@@ -5132,15 +5150,5 @@
   "hora": null,
   "persona": "",
   "titulo": "Celebración de la gala Guía Michelin España y Andorra 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "8d6f8c62c69e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La candidata española a dirigir la OMS, María Neira, participa en el desayuno informativo de Nueva Economía Fórum que será inaugurado por la ministra de Sanidad, Mónica García. Hotel Mandarin Oriental Ritz"
  }
 ]
