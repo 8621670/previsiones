@@ -1,5 +1,335 @@
 [
  {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "ec09fec52b6d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Preside el Pleno del Consejo Superior de Estadística, en la sede del Ministerio."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "15b8d91d6517",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "13:30",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Preside la reunión del Consejo Asesor de Asuntos Económicos, en la sede del Ministerio."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "1c55fb1e107e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "09:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Preside la 26º Reunión de Seguimiento de Mercados Energéticos, en la sede del Ministerio."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "69e73ed38016",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Asiste a la reunión del Patronato de la Fundación Biodiversidad, en la sede de la institución, en Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "aa4ff54076e4",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "19:00",
+  "persona": "Sara Aagesen",
+  "titulo": "Asiste a la Gala de Navidad 2026, en el Teatro Real de Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "52c280adf22b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "4b71e37eb2c3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "16:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Participa en la reunión para el traspaso de poderes junto al director de gabinete del presidente del Gobierno en funciones, Diego Rubio, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "f9cada252f4f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:30",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene una reunión con el Teniente General José María Millán Martínez, director general del Centro de Sistemas y Tecnologías de la Información y las Comunicaciones (CESTIC), en la sede del Ministerio."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "f0974b4edf43",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "11:30",
+  "persona": "Margarita Robles",
+  "titulo": "Preside la segunda parte de la reunión del Consejo Superior de la Armada (CSA), en el Cuartel General de la Armada, en Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "20b52b82f163",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:00",
+  "persona": "Margarita Robles",
+  "titulo": "Preside el concierto de Navidad a cargo de la Unidad de Música de la Agrupación de Infantería de Marina de Madrid y del Coro Infantil del Colegio de Huérfanos de la Armada, en el Cuartel General de la Armada, en Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "594e59f36bcd",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "18:30",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene una reunión con el jefe de Estado Mayor del Ejército del Aire y del Espacio, general del aire Francisco Braco Carbó, en la sede del Ministerio."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "449711e0df32",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:30",
+  "persona": "Milagros Tolón",
+  "titulo": "Entrega los Premios de la Alianza STEAM 2026, en la sede del Ministerio."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "9d866ee84062",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Jordi Hereu",
+  "titulo": "Asiste a la ceremonia de despedida del féretro de Pasqual Maragall del Palau de la Generalitat, en Barcelona."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "17dced7eaf5e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "19:00",
+  "persona": "Luis Planas",
+  "titulo": "Asiste al coloquio '50 aniversario. Abogados de Atocha', en el Ateneo de Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "2fb9b5fc86c3",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "14:30",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Asiste al almuerzo de Navidad de la Confederación Canaria de Empresarios, en el Hotel Santa Catalina, en Las Palmas de Gran Canaria."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "17d3ce03ca84",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "12:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "05bd42e91d1f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Ana Redondo",
+  "titulo": "Asiste, por vía telemática, a la X reunión del pleno del Consejo Nacional de Protección Civil (CNPC)."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "a42f12f5c1cf",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "09:00",
+  "persona": "Elma Saiz",
+  "titulo": "Asiste al desayuno informativo del presidente de CIDOB y Alto Representante de la Unión Europea para Asuntos Exteriores y Política de Seguridad y vicepresidente de la Comisión Europea Josep Borrell, organizado por Fórum Europa, en el The Palace Hotel Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "ae7cddb91bf8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "13:00",
+  "persona": "Elma Saiz",
+  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "24e6bee1efe7",
+  "fuente": "moncloa",
+  "fecha": "2026-12-17",
+  "hora": "14:00",
+  "persona": "Elma Saiz",
+  "titulo": "Acompaña a SS.MM. los Reyes, que visitan el Gastronomy Open Ecosystem del Basque Culinary Center, en Donostia / San Sebastián."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "74f9cc0db939",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "09:30",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Preside la reunión del Comité de Asesoramiento Técnico del Sistema Ferroviario para abordar el Plan de Acción del Sistema Ferroviario, en la sede del Ministerio de Transportes y Movilidad Sostenible."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "a766f43c2853",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "17:30",
+  "persona": "José Manuel Albares",
+  "titulo": "Interviene en el acto de inauguración de la nueva sede de Casa Asia, en Barcelona."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "0fb67ea6a663",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "10:30",
+  "persona": "Margarita Robles",
+  "titulo": "Visita el Hospital Central de la Defensa 'Gómez Ulla, Centro Sanitario de Vida y Esperanza', en Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "cc037cef10d8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "11:30",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene un encuentro con los caballeros y damas cadetes, con motivo del acto de Jura o Promesa de la Bandera, en la Academia Central de la Defensa, en Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "dba788c0c716",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "13:00",
+  "persona": "Margarita Robles",
+  "titulo": "Preside el acto de imposición de condecoraciones al personal perteneciente a la brigada internacional BRILIB XLV tras completar su misión en este país, en el Cuartel General de Tierra, en Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "252d7ae6b79a",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "10:00",
+  "persona": "Mónica García",
+  "titulo": "Participa en la apertura del 70º aniversario de la Sociedad Española de Medicina y Seguridad del Trabajo (SEMST), en la sede del Ministerio."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "e9a90869e6d8",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "09:00",
+  "persona": "Elma Saiz",
+  "titulo": "Es entrevistada en el programa 'Las Mañanas de RNE'."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "3e3cc07c6bcd",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "13:40",
+  "persona": "Elma Saiz",
+  "titulo": "Es entrevistada en el programa 'Al Rojo Vivo', de La Sexta."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "d649a3c7e611",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "12:30",
+  "persona": "Óscar López",
+  "titulo": "Es entrevistado en el programa 'El Pulso', de La Séptima."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "28ce5fe14f40",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Raquel Gil participa en l’acte “20 Anys de Prou Feminicidis” de la Plataforma Unitària Contra les Violències de Gènere"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "509a4b10ad8b",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Laia Bonet presideix la sessió plenària del Pacte per la Mobilitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "bc24fe8a9d32",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Maria Eugènia Gay assisteix al Canta Gran! el concert de  les persones grans de Barcelona a les portes de Nadal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T15:36:13+00:00",
+  "id": "b4cd01fba4b8",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "L’alcalde participa en l’acte de signatura de l’Acord de país per a l’abordatge del sensellarisme"
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-18T13:46:14+00:00",
   "id": "a42f12f5c1cf",
@@ -4820,335 +5150,5 @@
   "hora": "10:00",
   "persona": "Alicia García",
   "titulo": "La portavoz del PP en el Senado, Alicia García, recoge su credencial en la Junta Electoral de Zona como senadora electa por la provincia de Ávila."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "e933ce5b462d",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "12:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, interviene en el ciclo ‘Territorios circulares: el reto de la gestión local’, organizado por El Confidencial."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "535396fbd727",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "14:30",
-  "persona": "",
-  "titulo": "Álvaro Queipo asiste a la Junta de Portavoces de la Junta General del Principado."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "4f106a8c2139",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "18:00",
-  "persona": "Juanma Moreno",
-  "titulo": "El presidente del PP de Andalucía, Juanma Moreno, preside la reunión de la Junta Directiva Autonómica del partido junto al secretario general del PP de Andalucía, Antonio Repullo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "883606c257ab",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "19:30",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, interviene en la presentación de la candidata del PP de Sant Cugat, Estrella Salanova."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "68e86749dea1",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "20:00",
-  "persona": "Borja Sémper",
-  "titulo": "El portavoz nacional del PP y vicesecretario de Cultura y Deporte, Borja Sémper, asiste a la gala de entrega de los Premios AS del Deporte."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "3f0df7579f71",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "22:00",
-  "persona": "",
-  "titulo": "Borja Sémper es entrevistado en el programa La Linterna, de COPE"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "7f65ae9b9ed9",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-14",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Jaume Collboni i Sílvia Paneque presenten l’estratègia d’intercanviadors de bus interurbà"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "1d45335ab904",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-14",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Jaume Collboni i Carmen Zapata participen al Plenari del Consell de la Nit de Barcelona"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "76e8dffdcbd6",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-14",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Lliurament dels guardons pel 27è Premi Comerç de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "0b59c8ff4e19",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El presidente de la Junta de Andalucía, Juanma Moreno, participa en el Foro ABC y en el posterior coloquio con el director de ABC de Sevilla, Alberto García Reyes. La Galería. Plaza de Cuba, 10"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "5b6f71d556ba",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Reunión entre el presidente del Gobierno en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, para abordar el traspaso de poderes Palacio de la Moncloa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "04797735ec05",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Societat Civil Catalana presenta en rueda de prensa su propuesta para una \"organización territorial estable\" de España y de \"fortalecimiento de la calidad democrática e institucional\". Sede de SCC (Passeig de Gràcia, 26, 4º 2ª)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "d0729a8d51aa",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentación de la decimonovena edición del Informe sobre la Democracia en España, que elabora anualmente la Fundación Alternativas. Fundación Alternativas (Don Ramón de la Cruz, 39, 1-izq)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "c8cb090a96de",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El expresidente catalán Carles Puigdemont asiste a la reunión de la dirección ejecutiva de Junts en Barcelona y, posteriormente, el secretario general del partido, Jordi Turull, atiende a los medios. Casa Capell (Rambla de Prat, 27). Mudo a las 11:30 horas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "923dc760fbcd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El rey entrega los despachos a la 64 promoción de la carrera fiscal Paraninfo de la Universidad Complutense de Madrid.C/San Bernardo 49"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "fe5368959a29",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Rueda de prensa de ERC para valorar la actualidad política. Sede de ERC (C/ Calàbria, 166)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "25a6eab5b944",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El conseller de Unión Europea y Acción Exterior, Jaume Duch, participa en un acto con las 29 entidades beneficiarias de la convocatoria de subvenciones INTER'26, destinada a proyectos de internacionalización. Centre de Producció Artística i Cultural Palo Alto (C/ Pellaires, 30-38)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "424a985f25a9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Reunión de la Mesa de la Diputación Permanente del Congreso. Salón de Ministros del Congreso de los Diputados"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "1a72e67674bc",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La reina Sofía preside el concierto benéfico de los Bancos de Alimentos de Tenerife y Gran Canaria Espacio Cultural CajaCanarias. Plaza del Patriotismo, 1. Santa Cruz de Tenerife"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "9bb8ed1cbe6c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "El presidente de Castilla-La Mancha y secretario general del PSOE en la comunidad autónoma, Emiliano García-Page, presenta su libro 'Luces de emergencia. Contra los populismos y el frentismo'. Auditorio Eurocaja Rural"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "961efbf7db02",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "El Ayuntamiento de Girona ofrece una recepción institucional a Carles Puigdemont, que fue alcalde de la ciudad antes de asumir la presidencia de la Generalitat catalana. Ayuntamiento. Plaça del Vi, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "af0608cc3449",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "El rey visita la exposición CInco siglos del Consejo de Estado Biblioteca Nacional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "6df262df4d04",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La ministra de Juventud e Infancia en funciones, Sira Rego, asiste al acto 'Humanidad o barbarie en Palestina', organizado por Agencia de Naciones Unidas para los Refugiados de Palestina en Oriente Próximo (UNRWA), en la sala Ramón Gómez de la Serna del Círculo de Bellas Artes, en Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "9b6a784087c9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "El expresidente del Gobierno José María Aznar presenta en Las Palmas de Gran Canaria su libro 'Orden y libertad', en una semana en la que su partido, el PP, negocia con Vox los términos de su regreso a La Moncloa con Alberto Núñez Feijóo. Gabinete Literario"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "6c6e90b187c4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "El portavoz nacional del PP, Borja Sémper, asiste a la gala de entrega de los Premios AS del Deporte. Hotel Palace (Plaza de las Cortes, 7)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "43a4189b6e5a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "08:45",
-  "persona": "",
-  "titulo": "Presentan los detalles de la ampliación de Campus Donostia del Parque Tecnológico de Euskadi hacia el ámbito de Zabalegi. Zabalegi"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "3ede5688e17e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica el índice de producción de la construcción correspondiente a octubre de 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "355995a3533f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Urbanitae y KPMG presentan el II Observatorio de la Financiación a la Promoción Inmobiliaria en España. Torre de Cristal de KPMG (planta 50), Paseo de la Castellana, 259C"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "291278e68ab0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "ASAJA convoca a los medios de comunicación a un desayuno informativo para desgranar los entresijos de la negociación del Marco Financiero Plurianual 2028-2034. Sede de Asaja. Calle Agustín de Bethencourt, 17, séptima planta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "9fdb3da56c17",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La comisión de Economía, Trabajo y Empleo del Parlamento Vasco debate el Plan de Economía Social 2026-2029 aprobado en mayo por el Gobierno Vasco, que busca reforzar este modelo productivo. Parlamento Vasco"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "c806cac4cc28",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El economista Miguel Anxo Bastos imparte una conferencia sobre los desafíos y problemas del nuevo gobierno, en el foro económico que organiza El Diario Montañés. Hotel Bahía"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "39f0068e3cd2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El lehendakari, Imanol Pradales, participa en el Foro Expectativas Económicas organizado por El Correo. Palacio Euskalduna"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "b32652b8d73a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El presidente y el director general del Instituto de Estudios Económicos (IEE), Íñigo Fernández de Mesa y Gregorio Izquierdo, presentan el informe semestral de Coyuntura Económica. Sede del IEE (C/Diego de León, 50)"
  }
 ]
