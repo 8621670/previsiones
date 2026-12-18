@@ -1,5 +1,79 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-18T17:25:23+00:00",
+  "id": "14baf4a8a62a",
+  "fuente": "parlament",
+  "fecha": "2026-12-19",
+  "hora": "19:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix al concert «Un Quart de Banda», amb motiu del 25è aniversari de la Banda de Terrassa"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T17:25:23+00:00",
+  "id": "509a4b10ad8b",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Laia Bonet presideix la sessió plenària del Pacte per la Mobilitat",
+  "antes": {
+   "hora": "17:30",
+   "lugar": "(Saló de Cròniques, Ajuntament de Barcelona)"
+  },
+  "despues": {
+   "hora": "17:30",
+   "lugar": "(Saló de Cròniques, Ajuntament de Barcelona)"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T17:25:23+00:00",
+  "id": "28ce5fe14f40",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Raquel Gil participa en l’acte “20 Anys de Prou Feminicidis” de la Plataforma Unitària Contra les Violències de Gènere",
+  "antes": {
+   "hora": "17:30",
+   "lugar": "(plaça de Sants Jaume)"
+  },
+  "despues": {
+   "hora": "17:30",
+   "lugar": "(plaça de Sants Jaume)"
+  }
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T17:25:23+00:00",
+  "id": "bc24fe8a9d32",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Maria Eugènia Gay assisteix al Canta Gran! el concert de  les persones grans de Barcelona a les portes de Nadal",
+  "antes": {
+   "hora": "18:00",
+   "lugar": "(L’Auditori de Barcelona, sala 1 – Pau Casals, c/ Lepant, 150)"
+  },
+  "despues": {
+   "hora": "18:00",
+   "lugar": "(L’Auditori de Barcelona, sala 1 – Pau Casals, c/ Lepant, 150)"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-18T17:25:23+00:00",
+  "id": "e81bc4b76a6f",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-18",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Jaume Collboni participa a la inauguració de la nova seu de Casa Àsia"
+ },
+ {
   "tipo": "recuperacion",
   "momento": "2026-12-18T15:36:13+00:00",
   "id": "ec09fec52b6d",
@@ -5100,55 +5174,5 @@
   "hora": "18:30",
   "persona": "",
   "titulo": "Acte del Sindicat de Llogateres i la CGT per iniciar un procés de debat sobre com respondre al nou cicle polític"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "d37b287af174",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Rebuda institucional a Carles Puigdemont i salutació des del balcó de l'Ajuntament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "a3acf9828015",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-14",
-  "hora": null,
-  "persona": "",
-  "titulo": "CANCEL·LACIÓ DE CONVOCATÒRIES DE PREMSA"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "0df6ce38a832",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "09:00",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste al Pleno de la Junta General del Principado."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "8e373c126087",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "10:00",
-  "persona": "Alberto Núñez Feijóo",
-  "titulo": "El presidente del Partido Popular, Alberto Núñez Feijóo, se reúne con el presidente del Gobierno en funciones, Pedro Sánchez."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T07:02:52+00:00",
-  "id": "17ecea676f18",
-  "fuente": "pp",
-  "fecha": "2026-12-13",
-  "hora": "10:00",
-  "persona": "Alicia García",
-  "titulo": "La portavoz del PP en el Senado, Alicia García, recoge su credencial en la Junta Electoral de Zona como senadora electa por la provincia de Ávila."
  }
 ]
