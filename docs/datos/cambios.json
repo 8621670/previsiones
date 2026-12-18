@@ -1,6 +1,196 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "640c2f67b4d2",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "10:00",
+  "persona": "Salvador Illa",
+  "titulo": "Cerimònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "6e505ce2b3ff",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN assisteix a l'assaig general de l'obra 'El Rescat dels Minairons'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "75c4032f7cb7",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "Reunió de l'expresident de la Generalitat i president de Junts, Carles Puigdemont, amb el grup parlamentari"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "0e7a97b08fc7",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Ple del Parlament de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "8e7ccd6dc5b7",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Presentació de la programació del primer semestre de 2027 de la Filmoteca"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "e2841980c011",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Presentació de la temporada d'Arts Escèniques de Primavera i avançament de l'estiu 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "e0870e385f80",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Presentació del programa 2027 del CCCB"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "de5611b76c32",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Presentació dels resultats de les avaluacions del sistema educatiu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "68033eac112f",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "12:45",
+  "persona": "",
+  "titulo": "Roda de premsa de Junts, ERC, Comuns i CUP amb Amnistia Internacional sobre el judici pel cas de Roger Español"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "299313ee0403",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "Reunió del president de la Generalitat, Salvador Illa, i l'expresident Carles Puigdemont"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "0510b66ea128",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Acte d'inauguració de la nova seu de Casa Àsia amb la participació de l'alcalde de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "b5b392f7c040",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Recepció institucional a Carles Puigdemont a la Diputació"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "d4feb542018a",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Rebuda institucional a Carles Puigdemont i salutació des del balcó de l'Ajuntament"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "15663456347c",
+  "fuente": "acn",
+  "fecha": "2026-12-18",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Presa de possessió de fra Octavi Vilà com a arquebisbe de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "787d4a202c0f",
+  "fuente": "pp",
+  "fecha": "2026-12-17",
+  "hora": "09:00",
+  "persona": "Alejandro Fernández",
+  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, interviene en la sesión de control al Govern en el Pleno del Parlamento catalán."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "7c17d9d64fa3",
+  "fuente": "pp",
+  "fecha": "2026-12-17",
+  "hora": "09:30",
+  "persona": "Javier De Andrés",
+  "titulo": "El presidente del PP del País Vasco, Javier De Andrés, pregunta al Lehendakari sobre el balance del año."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "2354b70f803d",
+  "fuente": "pp",
+  "fecha": "2026-12-17",
+  "hora": "20:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, asiste al pregón y concierto de la Fundación Siglo Futuro y Ayuntamiento de Guadalajara."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "395bdf1e4a39",
+  "fuente": "pp",
+  "fecha": "2026-12-17",
+  "hora": "20:30",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP, Álvaro Queipo, asiste al tradicional encuentro de Navidad del PP de Avilés"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T05:36:51+00:00",
+  "id": "694d9b8145fc",
+  "fuente": "pp",
+  "fecha": "2026-12-17",
+  "hora": "22:00",
+  "persona": "",
+  "titulo": "Paco Núñez asiste al encuentro navideño del PP de Guadalajara."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-17T21:34:47+00:00",
   "id": "74f9cc0db939",
   "fuente": "moncloa",
@@ -4904,195 +5094,5 @@
   "hora": "10:00",
   "persona": "Luis Planas",
   "titulo": "Participa en el Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "ea6491a86d79",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "14:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Participa en el acto de entrega de las medallas al Mérito Civil de Protección Civil, en el Auditorio de La Peña, en El Hierro."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "ce6920279227",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "09:00",
-  "persona": "Mónica García",
-  "titulo": "Interviene en el desayuno de Nueva Economía Fórum y presenta a la candidata a directora general de la Organización Mundial de la Salud (OMS) María Neira González, en el Hotel Mandarín Oriental Ritz, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "62bfc1c90ea7",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "Óscar López",
-  "titulo": "Es entrevistado en el programa 'Hoy por hoy', de Cadena SER."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T20:18:50+00:00",
-  "id": "2735034c9a26",
-  "fuente": "moncloa",
-  "fecha": "2026-12-14",
-  "hora": "19:00",
-  "persona": "Sira Rego",
-  "titulo": "Asiste al acto 'Humanidad o barbarie en Palestina', organizado por Agencia de Naciones Unidas para los Refugiados de Palestina en Oriente Próximo (UNRWA), en la sala Ramón Gómez de la Serna del Círculo de Bellas Artes, en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-13T16:01:19+00:00",
-  "id": "d395a506aa94",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-13",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "David Escudé assisteix a les finals de les Qatar Airways Premier Padel Finals Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T12:04:48+00:00",
-  "id": "586d4e750130",
-  "fuente": "pp",
-  "fecha": "2026-12-12",
-  "hora": "13:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, junto al secretario general del PP, Miguel Tellado, y el alcalde de Toledo y presidente provincial del PP, Carlos Velázquez, realizan una intervención a medios previa a la comida de Navidad del PP de Toledo."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-13T10:16:35+00:00",
-  "id": "ab907470409e",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-13",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "David Escudé assisteix a l’activitat Bicicleta en Família als Jardins Clot de la Mel"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "1a66de1741cb",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Govern participa a la Marató de 3Cat."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "b70265f9e362",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "10:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández visita la Fundació Toni Catany."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "5098c5f96334",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "10:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler participa en la presentació de la primera maqueta tàctil de la Sagrada Família."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "e1319c29153c",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "12:00",
-  "persona": "Olga Pané Mena",
-  "titulo": "La consellera Pané inaugura una plaça a Sant Feliu de Codines ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "e957ee166e0e",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "13:30",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor participa en el lliurament de premis de la 'Xa edició de la Milla Solidària de Valldoreix'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "882d73d05188",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "14:00",
-  "persona": "Raúl Moreno Montaña",
-  "titulo": "El conseller Moreno assisteix a la celebració de Santa Llúcia de l'ONCE."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "6543c5685809",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "16:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix a les finals del circuit Premier Padel."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "9e933dd71d0f",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "17:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler assisteix a l'eucaristia de gràcies pel ministeri episcopal del Cardenal Joan Josep Omella."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "906284a3ea20",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "18:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández assisteix a l'espectacle 'L'allau' ."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "2ed2da1367fc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "10:00",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó visita Sant Martí de Riucorb."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "dbcc125629f8",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "11:00",
-  "persona": "Raúl Moreno",
-  "titulo": "El conseller Moreno inaugura l'ampliació de la Fundació Gandhi."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-13T09:00:18+00:00",
-  "id": "d4bc7e679002",
-  "fuente": "generalitat",
-  "fecha": "2026-12-12",
-  "hora": "11:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque presenta el projecte de condicionament de la carretera N-260."
  }
 ]
