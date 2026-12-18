@@ -1,5 +1,43 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-18T09:34:56+00:00",
+  "id": "74f9cc0db939",
+  "fuente": "moncloa",
+  "fecha": "2026-12-18",
+  "hora": "09:30",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Preside la reunión del Comité de Asesoramiento Técnico del Sistema Ferroviario para abordar el Plan de Acción del Sistema Ferroviario, en la sede del Ministerio de Transportes y Movilidad Sostenible.",
+  "antes": {
+   "hora": "09:30",
+   "lugar": "la sede del Ministerio de Transportes y Movilidad Sostenible"
+  },
+  "despues": {
+   "hora": "09:30",
+   "lugar": "la sede del Ministerio de Transportes y Movilidad Sostenible"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-18T09:34:56+00:00",
+  "id": "875eed7ea722",
+  "fuente": "parlament",
+  "fecha": "2026-12-18",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Minut de silenci en record de la darrera víctima de violència masclista"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-18T09:34:56+00:00",
+  "id": "43cc117145cc",
+  "fuente": "generalitat",
+  "fecha": "2026-12-17",
+  "hora": "18:30",
+  "persona": "Núria Parlon",
+  "titulo": "La consellera Parlon assisteix al XVII Guardó al Mèrit del Voluntariat 2026."
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-18T07:58:02+00:00",
   "id": "b89446ab3d2d",
@@ -5104,35 +5142,5 @@
   "hora": "09:00",
   "persona": "",
   "titulo": "La candidata española a dirigir la OMS, María Neira, participa en el desayuno informativo de Nueva Economía Fórum que será inaugurado por la ministra de Sanidad, Mónica García. Hotel Mandarin Oriental Ritz"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "60c1c0169ca5",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Presentación en SCRATS del tradicional calendario del dibujante Puebla y encuentro con los medios de comunicación para repasar el año hidrológico. sede SCRATS"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "7acd30bad2fb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La Asociación Española Contra el Cáncer y la Sociedad Española de Hematología y Oncología Pediátricas (SEHOP) reúnen a expertos en cáncer infantil para abordar los retos de la investigación clínica y el acceso a tratamientos innovadores. Colegio de Médicos de Madrid. Santa Isabel, 51"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-13T21:59:32+00:00",
-  "id": "8471fbf120f8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-14",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La Conferencia Episcopal Española (CEE) presenta la guía de trabajo de la XLV Semana Social, que se celebrará en Zaragoza el 5 y 6 de noviembre, con el lema 'La crisis de la democracia'. C/ Añastro, 1"
  }
 ]
