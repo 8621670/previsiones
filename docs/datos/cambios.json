@@ -1,6 +1,126 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "2999f4bfd4b1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El secretario general del PSdeG-PSOE, José Ramón Gómez Besteiro, hace declaraciones a los medios. Calle San Marcos, 13 y 'streaming' en las redes sociales del PSOE"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "5ebc65d4950e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El secretario general del Grupo Parlamentario Socialista y senador autonómico vasco, Alfonso Gil, y el senador por Bizkaia, Txema Oleaga Zalvidea, asisten al acto de presentación del cómic '120 aniversario del nacimiento de Ramón Rubial', que contará con la intervención de Patxi López. Bizkaia Aretoa. Abandoibarra Etorb, 3"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "95b91a778173",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Acto de homenaje a Juan Miguel Gervilla, el agente de la Guardia Urbana de Barcelona asesinado por ETA el 20 de diciembre del año 2000. Diagonal/Numancia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "eeede2d541b7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": null,
+  "persona": "",
+  "titulo": "El tradicional 'belén del Ejército', una monumental instalación con 119 escenas y 2.500 figuras diseñada por la Asociación Belenista Regimiento de Transmisiones 22, se muda al claustro del Monasterio de San Juan para jugar con la luz, los reflejos y la perspectiva bajo la cúpula acristalada de su patio"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "1a78be53830c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Celebración de una nueva edición de la iniciativa solidaria “Mou-te per l’Esclerosi Múltiple” en el Circuito de Barcelona-Cataluña con el propósito de concienciar a la ciudadanía sobre la esclerosis múltiple, que afecta a cerca de 12.000 personas en Cataluña"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "e4fc686b8fe4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "11:45",
+  "persona": "",
+  "titulo": "Mensajeros de la Paz Comunidad Valenciana presenta el Proyecto Robin Hood, una iniciativa que incorpora al sector de la restauración en la atención y dignificación de las personas en situación de sinhogarismo, en un acto con asistencia del padre Ángel, fundador de Mensajeros de la Paz. Restaurante Veles e Vents. La Marina"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "d4f9562cdc92",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La Coordinadora por la Defensa de la Casa de Campo convoca una marcha contra el recorte en la protección de la Casa de Campo, a la que asiste la portavoz del Grupo Municipal Socialista, Reyes Maroto, que atiende a los medios de comunicación antes del inicio de la marcha, a las 11:45 horas. Del Paseo de Extremadura hasta el Puente del Rey"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "3aff6a7a7d3b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "La asociación agroganadera ATACA se moviliza con una tractorada contra el proyecto de parque eólico de Azáceta"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "fe8c3915e50c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "XIV edición de “Te Invito a Cenar “, con más de 1.000 personas en situación de vulnerabilidad social y económica para compartir una cena de Navidad. Mirador de Cuatro Vientos"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "e8608bd9d0b7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Diputación Provincial de Cáceres propone una actividad para acercarse a su patrimonio museístico con 'Voces de un museo', una visita lírico-dramática a cargo de la Asociación Cultural La Voz Cantante. Museo de Historia y Cultura Casa Pedrilla y Casa Museo Guayasamín"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "0d5f4ac2d9b1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Representación de la obra de teatro musical infantil/familiar 'Peter Pan y la caracola de las sirenas', producida y presentada por la compañía Sibila Teatro. Teatro Kursaal Fernando Arrabal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T21:25:48+00:00",
+  "id": "6808613a9b29",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-20",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "Amaia cierra este domingo su primera gira por grandes recintos con un concierto en el Palau Sant Jordi de Barcelona, en una noche en la que pondrá fin a una serie de seis actuaciones por España en las que ha presentado su disco 'Si abro los ojos no es real'. Palau Sant Jordi"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-19T17:25:19+00:00",
   "id": "6f7ee34898bb",
   "fuente": "psoe_general",
@@ -5006,133 +5126,5 @@
   "hora": "14:00",
   "persona": "Carlos Cuerpo",
   "titulo": "Participa en las reuniones del G20, en Miami."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "d469fb0f4a86",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "persona": "Yolanda Díaz",
-  "titulo": "Asiste a la presentación del libro 'Revés', de Jesús Ruiz Mantilla, en la Fundación Ortega-Marañón, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "9b893cce9904",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Acompaña a S.M. el Rey, que preside la clausura de los cursos de Defensa Nacional, en el Centro Superior de Estudios de la Defensa Nacional, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "813aac54dd57",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Preside la Mesa de Valoración de la Amenaza Terrorista, en la sede del Ministerio del Interior."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "965de68d1e2d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "16:30",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Asiste al pleno del Consejo Superior de Tráfico, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "cd7609c06892",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "13:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Participa en la presentación del libro 'Industria y territorio: imaginarios, política e historia del turismo español', en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "f316d4aca38c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "Luis Planas",
-  "titulo": "Participa en el Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "70807a67eb68",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "11:30",
-  "persona": "Ernest Urtasun",
-  "titulo": "Entrega, junto a SS. MM. los Reyes, los Premios Nacionales de Cultura 2024 y 2025, en el Museo Nacional Centro de Arte Reina Sofía (MNCARS)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "2a1b9c8bb831",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "Ana Redondo",
-  "titulo": "Preside la reunión del Comité de crisis institucional para analizar los últimos asesinatos por violencia de género, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "46eb1f7727a9",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "17:30",
-  "persona": "Sira Rego",
-  "titulo": "Interviene, por vía telemática, en la Asamblea del Consejo Estatal de Participación de la Infancia y de la Adolescencia (CEPIA)."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "5b7ddce469e6",
-  "fuente": "parlament",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Ple del Parlament"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T18:15:01+00:00",
-  "id": "4ba856c8b2c6",
-  "fuente": "parlament",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Mesa del Parlament",
-  "antes": {
-   "hora": "09:30",
-   "lugar": "Sessió ordinària, Sala de mesa"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Sessió ordinària, Sala de mesa"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T18:15:01+00:00",
-  "id": "dfd89e58a6ca",
-  "fuente": "parlament",
-  "fecha": "2026-12-15",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Acte de comiat a Pasqual Maragall, 127è president de la Generalitat de Catalunya"
  }
 ]
