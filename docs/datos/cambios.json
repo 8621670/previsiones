@@ -1,6 +1,236 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "f085626bdd69",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "Inauguració de l'espai \"Coffee Experience\" de Cafès Novell."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "424b6afb9b0e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "18:00",
+  "persona": "Salvador Illa",
+  "titulo": "Inauguració de la biblioteca Joana Raspall."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "6e24a5f20d75",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "10:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque visita l'inici de les obres de condicionament d'un nou tram de l'Eix de Comiols."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "63a26b3b396c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "11:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler, la consellera Montserrat i el conseller Duch assisteixen a l'eucaristia d'inici del ministeri episcopal del nou Arquebisbe de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "c7fe94f9b235",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "11:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó signa el conveni per a la construcció del nou Institut Els Alfacs."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "5ef4bb248c05",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "13:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque participa en l'acte de col·locació de la primera pedra de 48 habitatges de lloguer assequible de l'INCASÒL."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "89c7d66586cb",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "16:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig assisteix al programa \"La gran final de El reto Masterchef\"."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "7648b713f079",
+  "fuente": "generalitat",
+  "fecha": "2026-12-18",
+  "hora": "21:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al partit de futbol FC Barcelona-Reial Societat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "f4086de8d262",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "07:00",
+  "persona": "",
+  "titulo": "L'Agència de Ciberseguretat de Catalunya explica una nova eina per ajudar la ciutadania a detectar ciberestafes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "cdbf9ab7ee87",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Arrenca la 362a edició de la Fira del Gall"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "c4c000d77332",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "'Bureo’ tradicional al Casal Tortosí"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "dc094e10ea45",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La basílica de la Sagrada Família acull la missa diocesana d'acció de gràcies per l'inici del ministeri episcopal de fra Ocatvi Vilà, nou arquebisbe de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "83103510b7ce",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Consell Nacional del PSC"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "4ca5939b5e15",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Primer dia de la temporada d’esquí a l’estació de Baqueira Beret"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "18ad96da17f1",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "La consellera Paneque col·loca la primera pedra d'un bloc de lloguer assequible"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "1cc3a319401e",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "L'ACN visita el pessebre vivent de Vilavenut"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "6ea41d62051e",
+  "fuente": "acn",
+  "fecha": "2026-12-19",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "La Sagrada Família il·lumina per Nadal la faça del Naixement"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "cc2e1035a38d",
+  "fuente": "pp",
+  "fecha": "2026-12-18",
+  "hora": "14:00",
+  "persona": "Cuca Gamarra",
+  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, interviene en la comida navideña del PP de Álava junto al presidente del PP Vasco, Javier De Andrés, y el presidente del PP provincial, Iñaki Oyarzábal."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "e984f0e0ae73",
+  "fuente": "pp",
+  "fecha": "2026-12-18",
+  "hora": "14:00",
+  "persona": "Carmen Fúnez",
+  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, interviene en la comida navideña del PP de Argamasilla de Alba. Posteriormente, participará en la del PP de Pozuelo de Calatrava."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "dc71d84c5afc",
+  "fuente": "pp",
+  "fecha": "2026-12-18",
+  "hora": "14:00",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la tradicional comida de Navidad del PP de Llanes."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "8c0a61ad4873",
+  "fuente": "pp",
+  "fecha": "2026-12-18",
+  "hora": "14:00",
+  "persona": "Alfonso Fernández Mañueco",
+  "titulo": "El presidente del PP de Castilla y León, Alfonso Fernández Mañueco, participa en la tradicional comida de Navidad del PP de Salamanca, junto al presidente del PP provincial, Carlos García Carbayo y afiliados de la provincia salmantina."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "18c72c6c0e11",
+  "fuente": "pp",
+  "fecha": "2026-12-18",
+  "hora": "14:00",
+  "persona": "Jaime de los Santos",
+  "titulo": "El vicesecretario de Educación e Igualdad del PP, Jaime de los Santos, asiste a un encuentro con afiliados y simpatizantes del PP de Lanzarote."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-19T05:29:29+00:00",
+  "id": "87882125d7f3",
+  "fuente": "pp",
+  "fecha": "2026-12-18",
+  "hora": "20:30",
+  "persona": "Alejandro Fernández",
+  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, mantiene un encuentro navideño con los vecinos de Roda de Berà."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-18T21:31:22+00:00",
   "id": "e884038214e0",
   "fuente": "infobae_efe",
@@ -4904,291 +5134,5 @@
   "hora": "18:00",
   "persona": "",
   "titulo": "L’alcalde de Barcelona i la Corporació Municipal participen en l’acte de rebuda del fèretre de Pasqual Maragall al Palau de la Generalitat de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T16:34:57+00:00",
-  "id": "407bfe6ddce7",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Sessió extraordinària del Plenari del Consell Municipal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T14:52:30+00:00",
-  "id": "9206ca7b801a",
-  "fuente": "parlament",
-  "fecha": "2026-12-15",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Comissió de l'Estatut dels Diputats"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T14:52:30+00:00",
-  "id": "e15a28f12dd1",
-  "fuente": "psoe_senado",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "persona": "Consol Cantenys Arbolí",
-  "titulo": "La secretaria segunda de la Diputación Permanente del Senado y senadora por Girona, Consol Cantenys Arbolí, asiste al acto de entrega de diplomas y clausura de los cursos de Defensa Nacional impartidos en el Centro Superior de Estudios de la Defensa Nacional presidido por S.M. el Rey (Sede del CESEDEN, Pº de la Castellana, 61). Madrid"
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-14T12:34:47+00:00",
-  "id": "abeb247dea5a",
-  "fuente": "moncloa",
-  "fecha": "2026-12-13",
-  "hora": "10:00",
-  "persona": "José Manuel Albares",
-  "titulo": "Asiste a la 30.ª reunión ministerial entre la Unión Europea y el Consejo de Cooperación del Golfo, en Bruselas."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-14T12:34:47+00:00",
-  "id": "2c5dbab2f6ac",
-  "fuente": "moncloa",
-  "fecha": "2026-12-13",
-  "hora": null,
-  "persona": "Sira Rego",
-  "titulo": "Continúa viaje en la República Federal de Alemania."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-14T12:34:47+00:00",
-  "id": "13f9ddf02fc3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-13",
-  "hora": "11:00",
-  "persona": "Sira Rego",
-  "titulo": "Interviene en una mesa redonda sobre la juventud en las sociedades europeas, en la sala Münzenberg-Hall del recinto principal FMP1, en Berlín."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T12:34:47+00:00",
-  "id": "d5dfa15d1fbd",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió d'Estudi per a l'Elaboració d'un Pacte Nacional contra l'Antigitanisme i per a la Inclusió del Poble Gitano",
-  "antes": {
-   "hora": "15:00",
-   "lugar": "Sessió ordinària, Sala de grups"
-  },
-  "despues": {
-   "hora": "15:00",
-   "lugar": "(Desconvocat/ada: 14/12/2026)"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T12:34:47+00:00",
-  "id": "a0325d56e236",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió del Síndic de Greuges",
-  "antes": {
-   "hora": "15:00",
-   "lugar": "Sessió ordinària, Sala 1"
-  },
-  "despues": {
-   "hora": "15:00",
-   "lugar": "(Desconvocat/ada: 14/12/2026)"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T12:34:47+00:00",
-  "id": "b2999e72a9e8",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "16:00",
-  "persona": "",
-  "titulo": "Ponència: Projecte de llei de drets culturals de Catalunya",
-  "antes": {
-   "hora": "16:00",
-   "lugar": "Sessió ordinària, Sala 2"
-  },
-  "despues": {
-   "hora": "16:00",
-   "lugar": "(Desconvocat/ada: 14/12/2026)"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T12:34:47+00:00",
-  "id": "4739d22773da",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Acte de cloenda de la Roma Political School",
-  "antes": {
-   "hora": "17:00",
-   "lugar": "Sala 10, Emissió en directe"
-  },
-  "despues": {
-   "hora": "17:00",
-   "lugar": "(Desconvocat/ada: 14/12/2026)"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T09:34:04+00:00",
-  "id": "7a107f009243",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Comissió de Peticions",
-  "antes": {
-   "hora": "11:00",
-   "lugar": "Sessió ordinària, Sala de grups"
-  },
-  "despues": {
-   "hora": "11:00",
-   "lugar": "(Desconvocat/ada: 14/12/2026)"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:34:04+00:00",
-  "id": "abeb247dea5a",
-  "fuente": "moncloa",
-  "fecha": "2026-12-13",
-  "hora": "10:00",
-  "persona": "José Manuel Albares",
-  "titulo": "Asiste a la 30.ª reunión ministerial entre la Unión Europea y el Consejo de Cooperación del Golfo, en Bruselas."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:34:04+00:00",
-  "id": "13f9ddf02fc3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-13",
-  "hora": "11:00",
-  "persona": "Sira Rego",
-  "titulo": "Interviene en una mesa redonda sobre la juventud en las sociedades europeas, en la sala Münzenberg-Hall del recinto principal FMP1, en Berlín."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:34:04+00:00",
-  "id": "2c5dbab2f6ac",
-  "fuente": "moncloa",
-  "fecha": "2026-12-13",
-  "hora": null,
-  "persona": "Sira Rego",
-  "titulo": "Continúa viaje en la República Federal de Alemania."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:34:04+00:00",
-  "id": "ddc9e3925aed",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El MNAC presenta ‘Jujol. 400 metres’, la primera gran exposició dedicada a l’arquitecte Josep Maria Jujol"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-14T09:34:04+00:00",
-  "id": "88898b404323",
-  "fuente": "acn",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Gremi d’Editors de Catalunya fa balanç del sector editorial"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "c051caa169d8",
-  "fuente": "generalitat",
-  "fecha": "2026-12-13",
-  "hora": "08:30",
-  "persona": "Salvador Illa",
-  "titulo": "Declaració del president de la Generalitat.",
-  "antes": {
-   "hora": "08:30",
-   "lugar": "Palau de la Generalitat., Barcelona"
-  },
-  "despues": {
-   "hora": "08:30",
-   "lugar": "Palau de la Generalitat., Barcelona"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "d64d70448a54",
-  "fuente": "generalitat",
-  "fecha": "2026-12-13",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Agenda institucional dels actes de comiat del president Pasqual Maragall i el dispositiu organitzatiu i operatiu."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "0560240da57b",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió d'Investigació sobre la Repressió Exercida contra Dones Menors d'Edat pel Patronato de Protección a la Mujer entre el 1941 i el 1981",
-  "antes": {
-   "hora": "10:00",
-   "lugar": "Sessió ordinària, Sala 1"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "(Desconvocat/ada: 14/12/2026)"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "b7ef363683f2",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, fa una declaració institucional amb motiu de la mort de Pasqual Maragall, 127è president de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "22c3e4ddc7d3",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Mesa del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "0e81ca6437ab",
-  "fuente": "parlament",
-  "fecha": "2026-12-14",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Junta de Portaveus"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T09:12:08+00:00",
-  "id": "4ba856c8b2c6",
-  "fuente": "parlament",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Mesa del Parlament"
  }
 ]
