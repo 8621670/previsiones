@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-19T17:25:19+00:00",
+  "id": "6f7ee34898bb",
+  "fuente": "psoe_general",
+  "fecha": "2026-12-20",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Declaraciones a los medios del secretario del PSdG-PSOE, José Ramón Gómez Besteiro. Lugo. (Calle San Marcos, 13). Con satélite y por el canal del PSOE en Youtube"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-19T05:29:29+00:00",
   "id": "f085626bdd69",
   "fuente": "generalitat",
@@ -5124,15 +5134,5 @@
   "hora": "17:30",
   "persona": "",
   "titulo": "Acte de comiat a Pasqual Maragall, 127è president de la Generalitat de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T18:15:01+00:00",
-  "id": "36e27bcc6a34",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-15",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "L’alcalde de Barcelona i la Corporació Municipal participen en l’acte de rebuda del fèretre de Pasqual Maragall al Palau de la Generalitat de Catalunya"
  }
 ]
