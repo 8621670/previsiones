@@ -1,6 +1,106 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "e518b9747f72",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "12:45",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor assisteix a la Missa en honor de Maria Santíssima de l'Esperança Macarena de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "0c6cd81a34ef",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "18:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix al pessebre vivent de Sant Fost de Campsentelles."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "b305f19e8990",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "10:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque visita l'inici de les obres de condicionament d'un nou tram de l'Eix de Comiols."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "39a08b17c5b7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó signa el conveni per a la construcció del nou Institut Els Alfacs."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "2524163f2c6f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler, la consellera Montserrat i el conseller Duch assisteixen a l'eucaristia d'inici del ministeri episcopal del nou Arquebisbe de Barcelona."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "4a485ce6aac8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "13:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque participa en l'acte de col·locació de la primera pedra de 48 habitatges de lloguer assequible de l'INCASÒL."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "701031309786",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "16:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig assisteix al programa \"La gran final de El reto Masterchef\"."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "173059d78fd0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "Inauguració de l'espai \"Coffee Experience\" de Cafès Novell."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "9ee4e5713cdf",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "18:00",
+  "persona": "Salvador Illa",
+  "titulo": "Inauguració de la biblioteca Joana Raspall."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-20T07:46:56+00:00",
+  "id": "ef846a2b03de",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "21:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al partit de futbol FC Barcelona-Reial Societat."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-20T05:30:58+00:00",
   "id": "173059d78fd0",
   "fuente": "generalitat",
@@ -5026,105 +5126,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "El Tribunal Supremo revisa la sentencia que condenó al expresidente de la Federación Española de Fútbol Luis Rubiales por un beso no consentido a la jugadora Jenni Hermoso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "d94141b9a42e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La defensa del exasesor ministerial Koldo García y varios empresarios investigados por presuntas irregularidades en contratos públicos de mascarillas están citados en la Audiencia Nacional para recoger presencialmente los discos duros y dispositivos electrónicos que les intervino la Guardia Civil en el marco del denominado caso Koldo. C/García Gutiérrez s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "de20b6d32f64",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Nacional continúa juzgando a seis acusados de captación de yihadistas y adoctrinamiento terrorista que fueron absueltos en un principio, pero respecto a quienes un tribunal ordenó repetir el juicio a petición de la Fiscalía. C/García Gutiérrez s/n"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "38367b62b687",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Audiencia de Las Palmas juzga a dos ciudadanos de Senegal acusados de ser los patrones de una neumática con 26 inmigrantes a bordo rescatada al sur de Gran Canaria el pasado 14 de enero. Audiencia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "a9840c6efd0b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El ministro del Interior Fernando Grande-Marlaska, preside la Mesa de Valoración de la Amenaza Terrorista. Ministerio del Interior"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "7d2a49d0a920",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "El ministro del Interior, Fernando Grande-Marlaska, asiste al pleno del Consejo Superior de Tráfico. Ministerio"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "b4477da9b6b1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "El rey clausura los cursos de defensa nacional impartidos en el Centro Superior de Estudios de la Defensa Nacional (CESEDEN) en 2026. Asiste el ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones, Félix Bolaños"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "2eb0501e1f4c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La Conferencia Episcopal Española (CEE) presenta los resultados de la asignación tributaria en favor de a Iglesia católica 2025, correspondientes a la campaña de la renta de 2026. C/ Añastro, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "b42a29fed590",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Nationale-Nederlanden San Silvestre Vallecana presenta oficialmente su edición de 2026 en un acto que contará con la presencia del alcalde de Madrid, José Luis Martínez-Almeida. Auditorio de Madrid in Game, en la Casa de Campo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "eeeb7950b17f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Asociación Española de Vacunología (AEV) presenta su primer Barómetro de confianza vacunal en España. C/Santa Isabel, 51"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "ef3440c5a208",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Desayuno informativo sobre 'las puertas secretas al porno y a la pederastia que tienen Youtube, Instagram y Tik Tok', que convoca la Plataforma Control Z y clausura la fiscal de Sala Coordinadora de Menores, María Teresa Vicente Calvo. Avenida de América, 24"
  }
 ]
