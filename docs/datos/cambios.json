@@ -1,6 +1,76 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-20T21:40:07+00:00",
+  "id": "b95b08882c2d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "08:45",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Seguridad Nacional, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T21:40:07+00:00",
+  "id": "94be95513418",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "09:30",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T21:40:07+00:00",
+  "id": "0689c1090fae",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "19:00",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Preside el acto de imposición de condecoraciones del Ministerio del Interior, en el Auditorio Mutua Madrileña, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T21:40:07+00:00",
+  "id": "ae81fa02e794",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "08:15",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Preside la reunión del Comité Especializado de Situación sobre Ceuta, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T21:40:07+00:00",
+  "id": "8f9a403ff516",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "13:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Comparece ante los medios de comunicación para presentar el informe de la Autoridad Funcional sobre la acción del Gobierno de España ante la crisis migratoria de Ceuta, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T21:40:07+00:00",
+  "id": "aaf35577e19c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "20:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Participa en el acto 'Marisa, un espíritu libre', en homenaje a la actriz Marisa Paredes (1946-2024), en el Teatro María Guerrero de Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T21:40:07+00:00",
+  "id": "21247798a88e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "17:00",
+  "persona": "Mónica García",
+  "titulo": "Presenta la iniciativa 'Menuda curiosidad, proyecto de salud sexual y afectiva para familias', en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-20T11:25:04+00:00",
   "id": "1ed39a6073cf",
   "fuente": "ajbcn",
@@ -5056,75 +5126,5 @@
   "hora": "09:00",
   "persona": "",
   "titulo": "El Instituto Nacional de Estadística (INE) publica el índice de referencia de arrendamientos de vivienda correspondiente a noviembre de 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "c7a16342e17e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El presidente de CEOE, Antonio Garamendi, inaugura la IV Cumbre del Sector Turístico que reúne a directivos y profesionales del sector bajo el título 'Turismo 2035. Gestionar para seguir liderando'. C/Diego de León, 50"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "76146dbb3c47",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El consejero de Obras Públicas, Vivienda y Movilidad del Gobierno de Canarias, Pablo Rodríguez Valido, participa en un desayuno informativo de Executive Forum. Hotel Puerta América (Av. de América, 41)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "be6a441f3f8e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El ministro de Industria y Turismo, Jordi Hereu, participa en la presentación del libro 'Industria y territorio: imaginarios, política e historia del turismo español'. Ministerio"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "0b6baedb3122",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La jueza que investiga la muerte del fundador de Mango Isak Andic interroga a varios testigos, entre ellos el abogado Miquel Roca. Juzgado de instrucción número 5"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "95192ed8c9eb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Segunda y última sesión de un juicio contra un hombre que se enfrenta a una petición de cárcel de 28 años por ofrecer a su pareja para que otros la agredieran sexualmente mientras ella se encontraba \"dormida o inconsciente\", totalmente ajena a los hechos. Audiencia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "fdb060743424",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El condenado por el asesinato machista de Can Pastilla cuando María del Rosario Díaz, de 30 años, fue asesinada a puñaladas dentro de un coche ante su hija menor por su pareja, afronta un nuevo juicio en la Audiencia de Palma por intento de homicidio junto a otros cinco acusados. Audiencia Provincial"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "6ce4d20c7cac",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Nacional reanuda el juicio de una rama del caso 3 % por supuestas irregularidades en adjudicaciones públicas de la Generalitat de Cataluña a un presunto cártel de empresas para proyectos de infraestructuras con los informes finales de las defensas. C/ Génova"
  }
 ]
