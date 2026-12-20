@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-20T11:25:04+00:00",
+  "id": "1ed39a6073cf",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "L’alcalde participa en l’acte de presentació del concurs internacional de projectes i del pla funcional i d’espais del futur Campus de Salut Clínic – Universitat de Barcelona"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-20T07:46:56+00:00",
   "id": "e518b9747f72",
   "fuente": "generalitat",
@@ -5116,15 +5126,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "La Audiencia Nacional reanuda el juicio de una rama del caso 3 % por supuestas irregularidades en adjudicaciones públicas de la Generalitat de Cataluña a un presunto cártel de empresas para proyectos de infraestructuras con los informes finales de las defensas. C/ Génova"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "261a5306d354",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Tribunal Supremo revisa la sentencia que condenó al expresidente de la Federación Española de Fútbol Luis Rubiales por un beso no consentido a la jugadora Jenni Hermoso"
  }
 ]
