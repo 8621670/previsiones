@@ -1,6 +1,196 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "173059d78fd0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "Inauguració de l'espai \"Coffee Experience\" de Cafès Novell."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "9ee4e5713cdf",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "18:00",
+  "persona": "Salvador Illa",
+  "titulo": "Inauguració de la biblioteca Joana Raspall."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "b305f19e8990",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "10:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque visita l'inici de les obres de condicionament d'un nou tram de l'Eix de Comiols."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "2524163f2c6f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler, la consellera Montserrat i el conseller Duch assisteixen a l'eucaristia d'inici del ministeri episcopal del nou Arquebisbe de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "39a08b17c5b7",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
+  "persona": "Esther Niubó",
+  "titulo": "La consellera Niubó signa el conveni per a la construcció del nou Institut Els Alfacs."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "4a485ce6aac8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "13:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque participa en l'acte de col·locació de la primera pedra de 48 habitatges de lloguer assequible de l'INCASÒL."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "701031309786",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "16:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig assisteix al programa \"La gran final de El reto Masterchef\"."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "ef846a2b03de",
+  "fuente": "generalitat",
+  "fecha": "2026-12-19",
+  "hora": "21:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al partit de futbol FC Barcelona-Reial Societat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "a4cb841be2b8",
+  "fuente": "acn",
+  "fecha": "2026-12-20",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb els Mossos d'Esquadra sobre un pla pilot per treure de la carretera conductors multireincidents"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "3433b1cbbe07",
+  "fuente": "acn",
+  "fecha": "2026-12-20",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb la Fundació Mona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "b3e3b124738f",
+  "fuente": "acn",
+  "fecha": "2026-12-20",
+  "hora": "06:00",
+  "persona": "",
+  "titulo": "El Govern valora l'evolució de les exportacions catalanes aquest 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "f63fa3a445cf",
+  "fuente": "acn",
+  "fecha": "2026-12-20",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "L'ACN visita la 19a edició de la Fira de la Tòfona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "15a0840d9942",
+  "fuente": "acn",
+  "fecha": "2026-12-20",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "L’ACN visita la primera iniciativa conjunta dels set municipis que conformen 'El Cor de l’Oest’"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "7072154450fd",
+  "fuente": "acn",
+  "fecha": "2026-12-20",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Concert de la cantant Amaia al Palau Sant Jordi"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "a6f601e7a440",
+  "fuente": "pp",
+  "fecha": "2026-12-19",
+  "hora": "10:00",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, y el alcalde de Proaza, Fernado Figaredo, asisten a la salida de la prueba deportiva Oso Trail Proaza."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "cab05cb44d83",
+  "fuente": "pp",
+  "fecha": "2026-12-19",
+  "hora": "12:00",
+  "persona": "Ignacio Dancausa",
+  "titulo": "El presidente de Nuevas Generaciones, Ignacio Dancausa, clausura la IV Cumbre Ibérica de la Juventud."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "e93733975ad4",
+  "fuente": "pp",
+  "fecha": "2026-12-19",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "Queipo asiste a la tradicional comida de Navidad del PP de Las Regueras."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "9fd3c88128fc",
+  "fuente": "pp",
+  "fecha": "2026-12-19",
+  "hora": "14:30",
+  "persona": "Carmen Fúnez",
+  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, el presidente del PP de Castilla-La Mancha, Paco Núñez, el presidente del PP de Ciudad Real, Miguel Ángel Valverde, y el alcalde de la ciudad, Francisco Cañizares, intervienen en la Comida de Navidad del PP de Ciudad Real. Previamente, atienden a los medios de comunicación."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-20T05:30:58+00:00",
+  "id": "eb57cf99d196",
+  "fuente": "pp",
+  "fecha": "2026-12-19",
+  "hora": "19:30",
+  "persona": "Alfonso Rueda",
+  "titulo": "El presidente del PPdeG, Alfonso Rueda, participa en el acto de homenaje y recuerdo a María Fe Ramos."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-19T21:25:48+00:00",
   "id": "2999f4bfd4b1",
   "fuente": "infobae_efe",
@@ -4936,195 +5126,5 @@
   "hora": "10:30",
   "persona": "",
   "titulo": "Desayuno informativo sobre 'las puertas secretas al porno y a la pederastia que tienen Youtube, Instagram y Tik Tok', que convoca la Plataforma Control Z y clausura la fiscal de Sala Coordinadora de Menores, María Teresa Vicente Calvo. Avenida de América, 24"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "0646a5eb3016",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El Centro de Investigación Ageingnomics de Fundación Mapfre presenta la séptima edición del 'Barómetro del Consumidor Sénior'. Paseo de Recoletos, 23"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "3906cc495e53",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La ministra de Igualdad, Ana Redondo, preside la reunión del Comité de crisis institucional para analizar los últimos asesinatos por violencia de género. Ministerio de Igualdad"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "65da519c99de",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El comité de huelga en la educación pública no universitaria madrileña convoca una manifestación desde la Consejería de Educación hasta la de Hacienda en la décima semana de paro indefinida. C/Alcalá, 32"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "0d945071c123",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "La ministra de Juventud e Infancia, Sira Rego, interviene, por vía telemática, en la Asamblea del Consejo Estatal de Participación de la Infancia y de la Adolescencia (CEPIA)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "f872c352228e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "Los Reyes entregan de los Premios Nacionales de Cultura 2024 y 2025, un acto en el que también participará el ministro de Cultura en funciones, Ernest Urtasun. Museo Reina Sofía"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "52843c0a13d7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Lectura de nominaciones de los Premios Goya 2027, que darán a conocer los actores Irene Escolar y Ricardo Gómez. Academia de Cine (C/ Zurbano, 3)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "5417dfbef997",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La Fundación Alternativas publica su informe sobre el estado de la cultura en España que bajo el título 'El impacto disruptivo de la IA' analiza los grandes dilemas del cine, la literatura, la música y las artes escénicas. En línea"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "dbfc3abaf81c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Isabel Coixet recibe el Premio Antonio de Sancha 2026, que concede la Asociación de Editores de Madrid. Instituto Cervantes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "26970387c60b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "El Ballet de Kiev presenta el clásico 'El Cascanueces'. Teatro Coliseum (Gran Vía de les Corts Catalanes, 595)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "865c72c6e443",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "El Basque Culinary Center acoge '300 HARITZ | Landu. Moztu. Elkartu', una experiencia sobre las raíces y el futuro de la cocina vasca. Basque Culinary"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "5b49392a3bcf",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "El actor José Sacristán protagoniza la nueva sesión del ciclo 'La 'buena estrella' alrededor de la función 'El hijo de la cómica'. Paraninfo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "d14b96570a33",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Ceremonia de entrega de los Premios de la Academia de las Artes Digitales en el ámbito catalán. C/ Doctor Trueta, 196"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "f47d04ab0dab",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La vicepresidenta segunda y ministra de Trabajo y Economía Social en funciones, Yolanda Díaz, asiste a la presentación del libro 'Revés', de Jesús Ruiz Mantilla. Fundación Ortega-Marañón"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "5a23e1977314",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "20:30",
-  "persona": "",
-  "titulo": "Tercera edición de La Nit de LOS40 con la participación de Els Catarres, Nil Moliner, Miki Núñez, The Tyets, Ginestà o Flashy Ice Cream, mientras Estopa recibirá el premio Icona. Teatre Victòria"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T21:57:50+00:00",
-  "id": "13fdcee9ebaa",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-15",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Concierto del cantante Álex Ubago en la gira '¿Qué pides tú?'. Auditorio de Tenerife. EFE"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "610de0ac1d5f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "09:00",
-  "persona": "Pedro Sánchez",
-  "titulo": "Preside la reunión del Consejo de Política Exterior, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "8567d2654d3c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "Pedro Sánchez",
-  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "1bd33a14fcc8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": null,
-  "persona": "Carlos Cuerpo",
-  "titulo": "Continua viaje en los Estados Unidos de América."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-14T20:12:56+00:00",
-  "id": "5f0e9e373f7b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-15",
-  "hora": "14:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Participa en las reuniones del G20, en Miami."
  }
 ]
