@@ -1,5 +1,223 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "ba5f0d3b9b54",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Comissió de Recerca i Universitats",
+  "antes": {
+   "hora": "15:00",
+   "lugar": "Sessió ordinària, Sala 4"
+  },
+  "despues": {
+   "hora": "15:00",
+   "lugar": "(Desconvocat/ada: 21/12/2026)"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "ee012d0b27b3",
+  "fuente": "diba",
+  "fecha": "2027-01-21",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "AG_gener01_27_jornada Joves i participació"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "47c2a186dfe0",
+  "fuente": "diba",
+  "fecha": "2026-12-21",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Signatura de l'acord institucional per l'abordatge del sensellarisme"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "6d969b4fbbcf",
+  "fuente": "diba",
+  "fecha": "2026-12-18",
+  "hora": null,
+  "persona": "",
+  "titulo": "Inauguració Mercat de Nadal de Les Masies de Voltregà- agenda gerent Sergi Vilamala-activitat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "d29df5ab4394",
+  "fuente": "diba",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Activitat 20261222"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "02326e2c0558",
+  "fuente": "diba",
+  "fecha": "2026-12-19",
+  "hora": null,
+  "persona": "",
+  "titulo": "Visita al Mercat de Nadal de les Masies de Voltregà - agenda coordinador Josep Pena Sant"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "b2040d2bee47",
+  "fuente": "diba",
+  "fecha": "2027-02-25",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "VI Fòrum d'Acció Climàtica i Món Local - Municipis resilients, societats més justes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "3fd322eaf76e",
+  "fuente": "diba",
+  "fecha": "2027-02-10",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Jornada 'L'Esport que suma. Reptes i futur de l'esport local'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "56e8706bf6fb",
+  "fuente": "diba",
+  "fecha": "2027-03-01",
+  "hora": null,
+  "persona": "",
+  "titulo": "Activitat 20270301"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "1c9a207c5250",
+  "fuente": "diba",
+  "fecha": "2026-12-18",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Reunió amb LARSA-Montserrat i Vivential Value - Agenda Soledad Bravo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "a6befb43ef51",
+  "fuente": "diba",
+  "fecha": "2026-12-18",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Reunió amb la consultora Noema Consulting - Agenda Soledad Bravo- reunió"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "13be593c3749",
+  "fuente": "diba",
+  "fecha": "2027-02-15",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Jornada d'habitatge"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "d0948fd9d778",
+  "fuente": "diba",
+  "fecha": "2027-01-14",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "5fc334c2762c",
+  "fuente": "diba",
+  "fecha": "2026-12-18",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Inauguració de la plaça del Castell de Cubelles"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "54b54f7ae398",
+  "fuente": "diba",
+  "fecha": "2027-02-02",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Espai de la Xarxa de Serveis Locals d'Habitatge 01/27"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "d9cce69f9b0a",
+  "fuente": "diba",
+  "fecha": "2027-01-28",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Ple ordinari de la Diputació de Barcelona de gener de 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "314a8b95b06a",
+  "fuente": "diba",
+  "fecha": "2027-03-25",
+  "hora": null,
+  "persona": "",
+  "titulo": "Persones usuàries, persones savies [Sant Iscle de Vallalta]"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "798c7f592626",
+  "fuente": "diba",
+  "fecha": "2027-03-17",
+  "hora": null,
+  "persona": "",
+  "titulo": "Al teu costat, fem un entorn més segur, prevenció de robatoris i estafes [El Masnou]"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "1df6f6bc8d16",
+  "fuente": "diba",
+  "fecha": "2027-02-25",
+  "hora": null,
+  "persona": "",
+  "titulo": "Mantenir una ment activa [Sant Iscle de Vallalta]"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "e89de7a0b1d4",
+  "fuente": "diba",
+  "fecha": "2027-01-28",
+  "hora": null,
+  "persona": "",
+  "titulo": "Gestió de les emocions i aprèn a relaxar-te [Sant Iscle de Vallalta]"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T15:43:00+00:00",
+  "id": "c051cbd080fd",
+  "fuente": "diba",
+  "fecha": "2027-01-21",
+  "hora": null,
+  "persona": "",
+  "titulo": "Coneix el Servei Local de Teleassistència [Moià]"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-21T13:57:40+00:00",
   "id": "537c5108d407",
@@ -4916,215 +5134,5 @@
   "hora": "20:00",
   "persona": "Pedro Sánchez",
   "titulo": "Asiste a la cena oficial de los miembros del Consejo Europeo con el primer ministro de la República de la India, Narendra Modi, en el edificio Europa, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "1e63a0aa52e5",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "21:45",
-  "persona": "Pedro Sánchez",
-  "titulo": "Participa en la reunión del Consejo Europeo, en Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "34f756497ee1",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "16:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Se reúne con el Comité de Asesoramiento Técnico del Sistema Ferroviario para hacerle entrega del Plan de Acción del Sistema Ferroviario, en la sede del Ministerio de Tranportes y Movilidad Sostenible."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "c1e1cf8614ff",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Inaugura el acto de entrega de"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "50905143a549",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Inaugura el nuevo edificio del Tribunal de Instancia de Lorca (Murcia)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "7407a5f66e13",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "17:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene una videoconferencia con el contingente español desplegado en Líbano (BRILIB XLVI), desde las instalaciones del Centro de Conducción de la Defensa (CECOD)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "5bbabc0c9945",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "08:30",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste a la capilla ardiente de Pasqual Margall en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "befb94a5b024",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "11:45",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste al pleno extraordinario en memoria de Pasqual Maragall, en el Ayuntamiento de Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "e1be9a2a5a4c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Participa en el acto de homenaje a los abogados de Atocha, en el Monumento de 'El Abrazo', de Juan Genovés, en la plaza de Antón Martín, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "6dd1ff9eaef9",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Presenta el libro ‘Mondiacult 2025’, en el Círculo de Bellas Artes de Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "efce09244ff4",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "Mónica García",
-  "titulo": "Participa en la inauguración del acto 'Presentación de las actuaciones en Atención Temprana', organizada conjuntamente con el Ministerio de Derechos Sociales, Consumo y Agenda 2030, en la sede del Ministerio de Sanidad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "ac60d8b25f90",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "18:00",
-  "persona": "Elma Saiz",
-  "titulo": "Asiste a la XXI Gala Anual de Homenaje a los deportistas españoles 2026, organizada por el Comité Olímpico Español (COE), en la sede de la institución, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "e2f683718490",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "Óscar López",
-  "titulo": "Es entrevistado en el programa 'Mañaneros 360', de TVE."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "6a26581a977c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": null,
-  "persona": "",
-  "titulo": "Reunión del grupo Frente Amplio en el Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "98b54c8e6f45",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Segundo día de los actos en memoria de Pasqual Maragall, en el que los ciudadanos y los representantes institucionales que lo deseen podrán visitar la capilla ardiente del exalcalde y expresident. Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "3b0e51530bad",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "10:50",
-  "persona": "",
-  "titulo": "El rey celebra audiencias militares en el Palacio de El Pardo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "2f1eea50fbcf",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Los cuatro diputados electos de Adelante Andalucía en el Congreso atienden a la prensa antes de entregar sus credenciales para formalizar su condición de parlamentarios. Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "89b46587b6e8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El presidente de Ceuta, Juan Jesús Vivas, recibe el Premio Diálogos al Servicio Público y la Convivencia, en un acto con el expresidente del Gobierno Mariano Rajoy. C/ Jorge Juan, 30"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "560e726fd52a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El presidente de la Xunta de Galicia, Alfonso Rueda, visita el Ayuntamiento de Cádiz y posteriormente a las 13:00 horas inaugura el Mojón Indicativo del Camino de Santiago. Ayuntamiento Cádiz"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "d7640ca1c656",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "14:15",
-  "persona": "",
-  "titulo": "El presidente del Gobierno en funciones, Pedro Sánchez, visita la capilla ardiente del expresidente de la Generalitat Pasqual Maragall. Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "29a0f07effc8",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "La líder del Frente Amplio, Ada Colau, interviene al inicio de la reunión del grupo Frente Amplio en el Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "2b5a5cc0e235",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "La vicesecretaria de regeneración institucional del PP, Cuca Gamarra, participa en un coloquio organizado por el Club Siglo XXI, presentada por el secretario general del partido, Miguel Tellado. C/ Padre Damián, 23"
  }
 ]

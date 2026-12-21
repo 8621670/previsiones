@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T13:57:40+00:00",
- "total": 2775,
+ "generado": "2026-12-21T15:43:00+00:00",
+ "total": 2795,
  "actos": [
   {
    "fuente": "diba",
@@ -52819,6 +52819,28 @@
    "visto_ultima_vez": "2026-12-19T21:25:48+00:00"
   },
   {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-18",
+   "titulo": "Reunió amb la consultora Noema Consulting - Agenda Soledad Bravo- reunió",
+   "url": "https://www.diba.cat/web/agenda/-/reuni%C3%B3-amb-la-consultora-noema-consulting-agenda-soledad-bravo-reuni%C3%B3",
+   "hora": "09:30",
+   "lugar": "Microsoft Teams, Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "Col·laboració entre destinacions i allotjaments turístics i maduresa digital dels ens locals."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "a6befb43ef51",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
    "fuente": "moncloa",
    "organismo": "Gobierno de España",
    "persona": "Carlos Cuerpo",
@@ -53161,6 +53183,28 @@
    "visto_ultima_vez": "2026-12-19T21:25:48+00:00"
   },
   {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-18",
+   "titulo": "Inauguració de la plaça del Castell de Cubelles",
+   "url": "https://www.diba.cat/web/el-diari/-/inaugura-placa-castell-cubelles-agenda",
+   "hora": "11:00",
+   "lugar": "Plaça del Castell de Cubelles",
+   "notas": [
+    "Sostenibilitat social",
+    "L’actuació, finançada per la Diputació de Barcelona amb un cost estimat de 850.000 euros, ha permès recuperar l’espai públic, millorar-ne l’accessibilitat i les connexions amb el nucli antic i posar en valor el patrimoni històric i arqueològic de l’entorn del castell.Durant les o"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "5fc334c2762c",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
    "fuente": "infobae_efe",
    "organismo": "Agencia EFE",
    "persona": "",
@@ -53369,6 +53413,28 @@
    "estado": "vigente",
    "visto_primera_vez": "2026-12-17T21:34:47+00:00",
    "visto_ultima_vez": "2026-12-19T21:25:48+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-18",
+   "titulo": "Reunió amb LARSA-Montserrat i Vivential Value - Agenda Soledad Bravo",
+   "url": "https://www.diba.cat/web/agenda/-/reuni%C3%B3-amb-larsa-montserrat-i-vivential-value-agenda-soledad-bravo",
+   "hora": "12:00",
+   "lugar": "Microsoft Teams",
+   "notas": [
+    "Sostenibilitat social",
+    "Reunió informes MeturIA Montserrat."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "1c9a207c5250",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -54082,6 +54148,27 @@
    "visto_ultima_vez": "2026-12-19T21:25:48+00:00"
   },
   {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-18",
+   "titulo": "Inauguració Mercat de Nadal de Les Masies de Voltregà- agenda gerent Sergi Vilamala-activitat",
+   "url": "https://do.diba.cat/api/dataset/agendageneral_ca/format/json",
+   "hora": null,
+   "lugar": "Jardins del Despujol. Les Masies de Voltregà",
+   "notas": [
+    "Sostenibilitat social"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "6d969b4fbbcf",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
    "fuente": "acn",
    "organismo": "Agència Catalana de Notícies",
    "persona": "",
@@ -54183,7 +54270,7 @@
    "id": "ebad08cddad4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-18T07:58:02+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -55046,6 +55133,27 @@
    "visto_ultima_vez": "2026-12-20T21:40:07+00:00"
   },
   {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-19",
+   "titulo": "Visita al Mercat de Nadal de les Masies de Voltregà - agenda coordinador Josep Pena Sant",
+   "url": "https://do.diba.cat/api/dataset/agendageneral_ca/format/json",
+   "hora": null,
+   "lugar": "Jardins del Despujol; C-17z, 08508 Les Masies de Voltregà, Barcelona",
+   "notas": [
+    "Sostenibilitat social"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "02326e2c0558",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
    "fuente": "infobae_efe",
    "organismo": "Agencia EFE",
    "persona": "",
@@ -55143,7 +55251,7 @@
    "id": "878ab0d66518",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55164,7 +55272,7 @@
    "id": "d860b7bfc51e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55185,7 +55293,7 @@
    "id": "f3813ea526e5",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55207,7 +55315,7 @@
    "id": "1a78be53830c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "pp",
@@ -55226,7 +55334,7 @@
    "id": "00a60fe52a7c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55247,7 +55355,7 @@
    "id": "643ad59b557a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55268,7 +55376,7 @@
    "id": "da26b2e0e08d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "pp",
@@ -55287,7 +55395,7 @@
    "id": "28ad8f3ed3c8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55309,7 +55417,7 @@
    "id": "95b91a778173",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55331,7 +55439,7 @@
    "id": "e8608bd9d0b7",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55352,7 +55460,7 @@
    "id": "9e0e894970ca",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -55392,7 +55500,7 @@
    "id": "0c37d4894b42",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55414,7 +55522,7 @@
    "id": "e4fc686b8fe4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "psoe_general",
@@ -55435,7 +55543,7 @@
    "id": "6f7ee34898bb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T17:25:19+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55457,7 +55565,7 @@
    "id": "5ebc65d4950e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55478,7 +55586,7 @@
    "id": "660e1cc25350",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55500,7 +55608,7 @@
    "id": "2999f4bfd4b1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55522,7 +55630,7 @@
    "id": "d4f9562cdc92",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -55564,7 +55672,7 @@
    "id": "23b6e6ed7215",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55585,7 +55693,7 @@
    "id": "881ffbb5ab8c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55608,7 +55716,7 @@
    "id": "ae405919e596",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T08:20:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "pp",
@@ -55627,7 +55735,7 @@
    "id": "5e6212326d2d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55648,7 +55756,7 @@
    "id": "185b8a1abdef",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55669,7 +55777,7 @@
    "id": "f862d1f21082",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55690,7 +55798,7 @@
    "id": "6a7aeb95e699",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55711,7 +55819,7 @@
    "id": "e50c6e4d617e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55733,7 +55841,7 @@
    "id": "0d5f4ac2d9b1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55754,7 +55862,7 @@
    "id": "1e2e6d50b128",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55775,7 +55883,7 @@
    "id": "636be51fde40",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55796,7 +55904,7 @@
    "id": "5cbe4cd058e2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55817,7 +55925,7 @@
    "id": "7e0e18557a77",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55841,7 +55949,7 @@
    "id": "3aff6a7a7d3b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55862,7 +55970,7 @@
    "id": "f84120a56001",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "generalitat",
@@ -55883,7 +55991,7 @@
    "id": "8341b5c2fb7f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "pp",
@@ -55902,7 +56010,7 @@
    "id": "e41c99a8636f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55924,7 +56032,7 @@
    "id": "6808613a9b29",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -55945,7 +56053,7 @@
    "id": "fe8c3915e50c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "pp",
@@ -55964,7 +56072,7 @@
    "id": "6ad38cd8bfa1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56002,7 +56110,7 @@
    "id": "b2ac2d5d1cc8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -56024,7 +56132,7 @@
    "id": "eeede2d541b7",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-19T21:25:48+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56043,7 +56151,7 @@
    "id": "160c1b26e590",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56062,7 +56170,7 @@
    "id": "95706cd529dc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56081,7 +56189,7 @@
    "id": "ae81fa02e794",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-20T21:40:07+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56102,7 +56210,7 @@
    "id": "b95b08882c2d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-20T21:40:07+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56121,7 +56229,7 @@
    "id": "71212ae8c3e2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56142,7 +56250,7 @@
    "id": "94be95513418",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-20T21:40:07+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -56182,7 +56290,7 @@
    "id": "b0fb6b802807",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56201,7 +56309,7 @@
    "id": "5bc9c75a8247",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56220,7 +56328,28 @@
    "id": "fdf21098ebd4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-21",
+   "titulo": "Signatura de l'acord institucional per l'abordatge del sensellarisme",
+   "url": "https://do.diba.cat/api/dataset/agendageneral_ca/format/json",
+   "hora": "10:00",
+   "lugar": "Sala d’actes de la Sindicatura de Greuges (Pg. Lluís Companys, 7) de Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "47c2a186dfe0",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56243,7 +56372,7 @@
    "id": "5cfbbb51fd4c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56266,7 +56395,7 @@
    "id": "46524a8948b3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56287,7 +56416,7 @@
    "id": "2f2943a001ee",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56306,7 +56435,7 @@
    "id": "4608443a3f40",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56325,7 +56454,7 @@
    "id": "b6c6566d8ff6",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56344,7 +56473,7 @@
    "id": "9ef6aaf1569d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56382,7 +56511,7 @@
    "id": "1c18a6e63aca",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56401,7 +56530,7 @@
    "id": "b1361ca5cb3e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56420,7 +56549,7 @@
    "id": "9e632dfe013e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56439,7 +56568,7 @@
    "id": "cb4e248097d3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56458,7 +56587,7 @@
    "id": "a72f8eea07f6",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56477,7 +56606,7 @@
    "id": "efb8c4157926",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -56517,7 +56646,7 @@
    "id": "cbcfe966ef06",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56536,7 +56665,7 @@
    "id": "ff184335e3a4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56555,7 +56684,7 @@
    "id": "8f9a403ff516",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-20T21:40:07+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56574,7 +56703,7 @@
    "id": "ea28677ecbd9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56595,7 +56724,7 @@
    "id": "028c98c1146e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56614,7 +56743,7 @@
    "id": "21247798a88e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-20T21:40:07+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -56635,7 +56764,7 @@
    "id": "509a4b10ad8b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-18T15:36:13+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -56656,7 +56785,7 @@
    "id": "28ce5fe14f40",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-18T15:36:13+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -56677,7 +56806,7 @@
    "id": "bc24fe8a9d32",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-18T15:36:13+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56696,7 +56825,7 @@
    "id": "8859a2ad2919",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56715,7 +56844,7 @@
    "id": "f6f9435d794c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "acn",
@@ -56734,7 +56863,7 @@
    "id": "07e57332983c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56753,7 +56882,7 @@
    "id": "0689c1090fae",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-20T21:40:07+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56772,7 +56901,7 @@
    "id": "2bbbf4241fb8",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56791,7 +56920,7 @@
    "id": "aaf35577e19c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-20T21:40:07+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "moncloa",
@@ -56810,7 +56939,7 @@
    "id": "8872189a7638",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T09:52:04+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56833,7 +56962,7 @@
    "id": "927edfb3cfb2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56856,7 +56985,7 @@
    "id": "cf538a0902ac",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56875,7 +57004,7 @@
    "id": "d3d79a7cd0c3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56892,9 +57021,30 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "537c5108d407",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-21T13:57:40+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "parlament",
+   "organismo": "Parlament de Catalunya",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-22",
+   "titulo": "Comissió de Recerca i Universitats",
+   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
+   "hora": "15:00",
+   "lugar": "(Desconvocat/ada: 21/12/2026)",
+   "notas": [],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "ba5f0d3b9b54",
+   "estado": "modificado",
+   "visto_primera_vez": "2026-12-21T05:55:42+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56917,30 +57067,7 @@
    "id": "58c4c725472a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
-  },
-  {
-   "fuente": "parlament",
-   "organismo": "Parlament de Catalunya",
-   "persona": "",
-   "cargo": "",
-   "fecha": "2026-12-22",
-   "titulo": "Comissió de Recerca i Universitats",
-   "url": "https://www.parlament.cat/web/actualitat/agenda/index.html",
-   "hora": "15:00",
-   "lugar": "Sessió ordinària, Sala 4",
-   "notas": [
-    "Emissió en directe"
-   ],
-   "temas": [
-    "plenos"
-   ],
-   "personas_vigiladas": [],
-   "relevante": true,
-   "id": "ba5f0d3b9b54",
-   "estado": "vigente",
-   "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -56963,7 +57090,7 @@
    "id": "e1ea871d428b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -56982,9 +57109,30 @@
    "personas_vigiladas": [],
    "relevante": true,
    "id": "beb1d4cf5c10",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-21T13:57:40+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-22",
+   "titulo": "Activitat 20261222",
+   "url": "https://do.diba.cat/api/dataset/agendageneral_ca/format/json",
+   "hora": null,
+   "lugar": "Barcelona",
+   "notas": [
+    "Sostenibilitat social"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d29df5ab4394",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "parlament",
@@ -57007,7 +57155,7 @@
    "id": "a3a5386c3ee3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T05:55:42+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57029,7 +57177,29 @@
    "id": "c39f040ea8a3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-18T07:58:02+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-14",
+   "titulo": "Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'",
+   "url": "https://www.diba.cat/web/el-diari/-/presenta-guia-gestio-participativa-equipaments-espais-agenda",
+   "hora": "10:00",
+   "lugar": "Espai Ildefons Cerdà. Can Serra, seu central de la Diputació de Barcelona (Rambla de Catalunya, 126) de Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "La guia ofereix orientacions, criteris jurídics, propostes metodològiques i recursos pràctics per ajudar els municipis a impulsar i desenvolupar aquests processos.L'acte s'iniciarà amb la intervenció de Marc Serra Solé, diputat d'Acció Climàtica i Transició Energètica i diputat d"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d0948fd9d778",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57051,7 +57221,7 @@
    "id": "c8f1974bc45a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57073,7 +57243,7 @@
    "id": "c951d825b01c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57094,7 +57264,29 @@
    "id": "70ffa89f71d6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-21",
+   "titulo": "AG_gener01_27_jornada Joves i participació",
+   "url": "https://www.diba.cat/web/participacio/-/ag_gener01_27_jornada-joves-i-participaci%C3%B3",
+   "hora": "09:00",
+   "lugar": "Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "La Diputació de Barcelona treballa per fomentar la participació de les persones joves en la vida pública i reforçar la seva capacitat d’incidència en les polítiques municipals. En aquesta línia, la jornada «Joves, democràcia i participació en la política local», que tindrà lloc e"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ee012d0b27b3",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57116,7 +57308,29 @@
    "id": "a0bad837e9aa",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-17T19:39:55+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-21",
+   "titulo": "Coneix el Servei Local de Teleassistència [Moià]",
+   "url": "https://www.diba.cat/web/teleassistencia/-/coneix-el-servei-local-de-teleassist%C3%A8ncia-moi%C3%A0-",
+   "hora": null,
+   "lugar": "Institut Moianès. C/de l'Institut 2, 08180 Moià",
+   "notas": [
+    "Sostenibilitat social",
+    "Des del Servei Local de Teleassistència, dins del Programa de prevenció de riscos i foment de l’envelliment actiu i saludable, es realitzen campanyes preventives amb l’objectiu de fomentar l'autonomia personal i afavorir l'empoderament de les persones grans, així com incorporar h"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c051cbd080fd",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57138,7 +57352,7 @@
    "id": "17dfb6367b7e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57159,7 +57373,7 @@
    "id": "f611514a1e22",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57180,7 +57394,7 @@
    "id": "2bbd57228af5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57201,7 +57415,7 @@
    "id": "91b7f1d382a3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57222,7 +57436,52 @@
    "id": "d9dfeb8f2f1c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-28",
+   "titulo": "Ple ordinari de la Diputació de Barcelona de gener de 2027",
+   "url": "https://do.diba.cat/api/dataset/agendageneral_ca/format/json",
+   "hora": "12:00",
+   "lugar": "Sala de Plens de Can Serra, seu central de la Diputació de Barcelona, (Rambla de Catalunya, 126) de Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social"
+   ],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "d9cce69f9b0a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-28",
+   "titulo": "Gestió de les emocions i aprèn a relaxar-te [Sant Iscle de Vallalta]",
+   "url": "https://www.diba.cat/web/teleassistencia/-/gesti%C3%B3-de-les-emocions-i-apr%C3%A8n-a-relaxar-te-sant-iscle-de-vallalta-2",
+   "hora": null,
+   "lugar": "Casal de la gent gran. Avinguda maresme 8 .C/ Escoles, 2 baixos, Sant Iscle de Vallalta",
+   "notas": [
+    "Sostenibilitat social",
+    "Des del Servei Local de Teleassistència, dins del Programa de prevenció de riscos i foment de l’envelliment actiu i saludable, es realitzen campanyes preventives amb l’objectiu de fomentar l'autonomia personal i afavorir l'empoderament de les persones grans, així com incorporar h"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "e89de7a0b1d4",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57246,7 +57505,29 @@
    "id": "511dd75d308b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-02",
+   "titulo": "Espai de la Xarxa de Serveis Locals d'Habitatge 01/27",
+   "url": "https://www.diba.cat/web/hua/-/espai-de-la-xarxa-de-serveis-locals-d-habitatge-01/27",
+   "hora": "09:00",
+   "lugar": "Edifici Llacuna. Carrer Badajoz, 49, planta baixa, Auditori. 08005 Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "PresentacióL'envelliment de la població és una realitat cada cop més present. La societat és més longeva i alhora té més autonomia. La previsió és que es dupliqui el nombre de persones majors de 65 anys els pròxims anys, fet que representa un repte important per al món local.Aque"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "54b54f7ae398",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57267,7 +57548,7 @@
    "id": "a8bda7393f37",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57288,7 +57569,7 @@
    "id": "a20e537ed776",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57310,7 +57591,29 @@
    "id": "c778446cfdac",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-10",
+   "titulo": "Jornada 'L'Esport que suma. Reptes i futur de l'esport local'",
+   "url": "https://www.diba.cat/web/el-diari/-/jornada-esport-suma-reptes-futur-esport-local-agenda",
+   "hora": "09:30",
+   "lugar": "Paranimf de la Diputació de Barcelona. Recinte de l'Escola Industrial (c/ Comte d'Urgell, 187) de Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "9.30 – 9.45 h | Inauguració institucionalBenvinguda i presentació de la jornada.Jesús Naharro, diputat adjunt a l'Àrea d'Esports i Activitat Física.9.45 – 10.45 h | Ponència inspiradora: «Les dones i l'esport»Lucía Aguado (Saiyan Workout App).10.45 – 11.15 h | Pausa cafè11.15 – 1"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "3fd322eaf76e",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57331,7 +57634,7 @@
    "id": "ea3607df529a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57352,7 +57655,7 @@
    "id": "da33307454e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57374,7 +57677,29 @@
    "id": "fb43241536f3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-15",
+   "titulo": "Jornada d'habitatge",
+   "url": "https://www.diba.cat/web/hua/-/jornada-d-habitatge-3",
+   "hora": "09:30",
+   "lugar": "Carrer Sant Pere més Baix, 7. 08003 - Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "PresentacióL'accés a l'habitatge s'ha convertit en un dels principals reptes per al desenvolupament sostenible dels municipis rurals. La disponibilitat d'habitatge assequible és una condició indispensable per afavorir l'emancipació dels joves, retenir població, atraure nous resid"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "13be593c3749",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57395,7 +57720,7 @@
    "id": "684ddf19933b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57417,7 +57742,7 @@
    "id": "0e7785aaa0f1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-17T19:39:55+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57438,7 +57763,7 @@
    "id": "52885beeee68",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57480,7 +57805,7 @@
    "id": "dd95baf55770",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-02T11:13:45+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57501,7 +57826,7 @@
    "id": "f5f8466042a6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57523,7 +57848,7 @@
    "id": "817f3d215458",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57544,7 +57869,51 @@
    "id": "0d4900ef6ac6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-25",
+   "titulo": "VI Fòrum d'Acció Climàtica i Món Local - Municipis resilients, societats més justes",
+   "url": "https://www.diba.cat/web/xarxasost/-/vi-forum-accio-climatica-mon-local",
+   "hora": "09:30",
+   "lugar": "Recinte Modernista de Sant Pau Sant Antoni Maria Claret, 167. 08025 Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "El Fòrum vol esdevenir un espai de referència del municipalisme climàtic a Catalunya: un lloc per anticipar reptes, contrastar visions, compartir respostes locals i activar una comunitat capaç d’accelerar la transformació ecològica. Les cinc edicions anteriors van contribuir a co"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b2040d2bee47",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-25",
+   "titulo": "Mantenir una ment activa [Sant Iscle de Vallalta]",
+   "url": "https://www.diba.cat/web/teleassistencia/-/mantenir-una-ment-activa-sant-iscle-de-vallalta-2",
+   "hora": null,
+   "lugar": "Casal de la gent gran. Avinguda maresme 8 .C/ Escoles, 2 baixos, Sant Iscle de Vallalta",
+   "notas": [
+    "Sostenibilitat social",
+    "Des del Servei Local de Teleassistència, dins del Programa de prevenció de riscos i foment de l’envelliment actiu i saludable, es realitzen campanyes preventives amb l’objectiu de fomentar l'autonomia personal i afavorir l'empoderament de les persones grans, així com incorporar h"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "1df6f6bc8d16",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57565,7 +57934,7 @@
    "id": "4020eed413ab",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57587,7 +57956,28 @@
    "id": "facf19fa896f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-03-01",
+   "titulo": "Activitat 20270301",
+   "url": "https://do.diba.cat/api/dataset/agendageneral_ca/format/json",
+   "hora": null,
+   "lugar": "Barcelona",
+   "notas": [
+    "Sostenibilitat social"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "56e8706bf6fb",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57608,7 +57998,7 @@
    "id": "f441a5fc66e6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57630,7 +58020,7 @@
    "id": "de91fa87b118",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57651,7 +58041,7 @@
    "id": "c1100dbed0e5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57672,7 +58062,7 @@
    "id": "f9e9bf3bffc4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57693,7 +58083,7 @@
    "id": "5ef5ee35fb5c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57714,7 +58104,7 @@
    "id": "6a734a97be5d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57735,7 +58125,7 @@
    "id": "842e717327f0",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57779,7 +58169,7 @@
    "id": "e0690e051fa1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T10:05:10+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57800,7 +58190,7 @@
    "id": "9365a42f5f96",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57821,7 +58211,7 @@
    "id": "4e9595950ab6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57842,7 +58232,7 @@
    "id": "9d6d67358b46",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57864,7 +58254,7 @@
    "id": "6a0d319242ca",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57885,7 +58275,7 @@
    "id": "bc930f285a03",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57906,7 +58296,29 @@
    "id": "092d3d511537",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-03-17",
+   "titulo": "Al teu costat, fem un entorn més segur, prevenció de robatoris i estafes [El Masnou]",
+   "url": "https://www.diba.cat/web/teleassistencia/-/al-teu-costat-fem-un-entorn-m%C3%A9s-segur-prevenci%C3%B3-de-robatoris-i-estafes-el-masnou-",
+   "hora": null,
+   "lugar": "Biblioteca a la Sala de les lletres C/ Josep Pujadas Truch, 1 A, El Masnou",
+   "notas": [
+    "Sostenibilitat social",
+    "Des del Servei Local de Teleassistència, dins del Programa de prevenció de riscos i foment de l’envelliment actiu i saludable, es realitzen campanyes preventives amb l’objectiu de fomentar l'autonomia personal i afavorir l'empoderament de les persones grans, així com incorporar h"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "798c7f592626",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57927,7 +58339,29 @@
    "id": "f53212390841",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-03-25",
+   "titulo": "Persones usuàries, persones savies [Sant Iscle de Vallalta]",
+   "url": "https://www.diba.cat/web/teleassistencia/-/persones-usu%C3%A0ries-persones-savies-sant-iscle-de-vallalta-",
+   "hora": null,
+   "lugar": "Casal de la gent gran. Avinguda maresme 8 .C/ Escoles, 2 baixos, Sant Iscle de Vallalta",
+   "notas": [
+    "Sostenibilitat social",
+    "Des del Servei Local de Teleassistència, dins del Programa de prevenció de riscos i foment de l’envelliment actiu i saludable, es realitzen campanyes preventives amb l’objectiu de fomentar l'autonomia personal i afavorir l'empoderament de les persones grans, així com incorporar h"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "314a8b95b06a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-21T15:43:00+00:00",
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57949,7 +58383,7 @@
    "id": "0eddc5817feb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T06:36:41+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57971,7 +58405,7 @@
    "id": "c0c16ea8a424",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T06:34:37+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -57992,7 +58426,7 @@
    "id": "422d43263d34",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-15T06:36:21+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -58014,7 +58448,7 @@
    "id": "17ff97d43cda",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-16T05:37:36+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   },
   {
    "fuente": "diba",
@@ -58036,7 +58470,7 @@
    "id": "3c51ceb866b4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-17T05:40:01+00:00",
-   "visto_ultima_vez": "2026-12-21T13:57:40+00:00"
+   "visto_ultima_vez": "2026-12-21T15:43:00+00:00"
   }
  ]
 }
