@@ -1,6 +1,156 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "86bd9b14ff3f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "18:30",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en la reunión para el traspaso de poderes, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "122f91ee95ff",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Yolanda Díaz",
+  "titulo": "Defiende, ante la Diputación Permanente del Congreso, el Real Decreto-ley , de 24 de noviembre, por el que se modifican el texto"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "3fe3d02759a7",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Preside, junto al ministro de Política Territorial y Memoria Democrática en funciones y la ministra de Igualdad en funciones, el acto de homenaje a las supervivientes y víctimas del Patronato de Protección a la Mujer, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "394ebb74a289",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "17:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Participa en la reunión para el traspaso de poderes, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "99826551bf9b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene una reunión con el embajador de la República de Corea, Soosuk Lim, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "9abebdd8610e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "11:30",
+  "persona": "Margarita Robles",
+  "titulo": "Visita el Centro Nacional de Inteligencia (CNI), en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "e2d81d59c920",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "13:00",
+  "persona": "Margarita Robles",
+  "titulo": "Preside la entrega de los Premios Artísticos y Literarios 2026, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "e8dd97d281e5",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "Arcadi España",
+  "titulo": "Defiende, ante la Diputación Permanente del Congreso, el Real Decreto-ley, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica; y el Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "0a98674f5284",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "07:30",
+  "persona": "Elma Saiz",
+  "titulo": "Participa en el reparto del desayuno solidario del Padre Ángel, en la Iglesia de San Antón, en Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "511c86964d23",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Elma Saiz",
+  "titulo": "Defiende, ante la Diputación Permanente del Congreso, el Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "840781daa674",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència representants del Col·legi d'Educadores i Educadors Socials de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "051aa15fd758",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "13:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència el president del Consell Català del Moviment Europeu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "b940aee232f2",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "16:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència representants de l'empresa Ebergy"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "e1ebf7cadea1",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "17:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència el president del Col·lectiu Schuman"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T21:35:45+00:00",
+  "id": "f4f1e53bebba",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "20:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix al concert participatiu d'El Messies de Händel"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-21T17:35:48+00:00",
   "id": "d28aa2435aa0",
   "fuente": "psoe_congreso",
@@ -4976,163 +5126,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "Sessió extraordinària del Plenari del Consell Municipal"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-16T13:51:32+00:00",
-  "id": "148a68c62abf",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "14:25",
-  "persona": "Pedro Sánchez",
-  "titulo": "Asiste a la capilla ardiente de Pasqual Margall en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T11:41:19+00:00",
-  "id": "4cad684f2277",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L’alcalde de Barcelona assisteix al comiat del fèretre de Pasqual Maragall del Palau de la Generalitat"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-16T09:41:42+00:00",
-  "id": "89ecc0d1344c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "10:30",
-  "persona": "Luis Planas",
-  "titulo": "Comparece en rueda de prensa al término del Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas.",
-  "antes": {
-   "hora": "09:30",
-   "lugar": "Bruselas"
-  },
-  "despues": {
-   "hora": "10:30",
-   "lugar": "Bruselas"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-16T09:41:42+00:00",
-  "id": "180da82af7b8",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-16",
-  "hora": "08:45",
-  "persona": "",
-  "titulo": "L’alcalde de Barcelona participen en l’inici de la vetlla a Pasqual Maragall al Palau de la Generalitat de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T07:55:00+00:00",
-  "id": "89ecc0d1344c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "09:30",
-  "persona": "Luis Planas",
-  "titulo": "Comparece en rueda de prensa al término del Consejo de Ministros de Agricultura y Pesca de la Unión Europea, en Bruselas."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-16T07:55:00+00:00",
-  "id": "72cd89801bc6",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-16",
-  "hora": "08:00",
-  "persona": "",
-  "titulo": "L’alcalde de Barcelona signa el llibre de condol de l’Ajuntament de Barcelona en record de Pasqual Maragall"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "09e087feca61",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN visita un projecte intergeneracional a Sant Fruitós de Bages"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "a283175f3854",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "05:00",
-  "persona": "",
-  "titulo": "L’ACN avança les estrenes cinematogràfiques i en plataformes de la setmana"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "e299c71deed1",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Capella ardent de Pasqual Maragall al Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "24caf771da33",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Roda de premsa del Casal dels Infants per reclamar més recursos i compromís polític contra la pobresa infantil"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "928712099bd1",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Presentació de l'exposició ‘Jujol. 400 metres’ al MNAC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "a4cc451e7a26",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Ambient de l'exterior de la capella ardent de Pasqual Maragall al Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "b8d9ec7016e4",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Roda de premsa de balanç de la 35a edició del festival Temporada Alta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "5bf79a29f596",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Renovació dels pous d'Aigües de Tortosa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "526c9ff72aa4",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La Fundació Modest Cuixart inaugura un nou espai museístic permanent"
  }
 ]
