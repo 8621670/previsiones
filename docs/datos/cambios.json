@@ -1,6 +1,96 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "ae405919e596",
+  "fuente": "generalitat",
+  "fecha": "2026-12-20",
+  "hora": "12:30",
+  "persona": "Salvador Illa",
+  "titulo": "Acte del futur Campus de Salut Clínic - Universitat de Barcelona."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "ae81fa02e794",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "08:15",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Preside la reunión del Comité Especializado de Situación sobre Ceuta, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "b95b08882c2d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "08:45",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Seguridad Nacional, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "94be95513418",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "09:30",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "cde163f4aa9b",
+  "fuente": "acn",
+  "fecha": "2026-12-21",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Presentació del nou Pla Estratègic de Port Tarragona"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "8f9a403ff516",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "13:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Comparece ante los medios de comunicación para presentar el informe de la Autoridad Funcional sobre la acción del Gobierno de España ante la crisis migratoria de Ceuta, en la sede del Ministerio."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "21247798a88e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "17:00",
+  "persona": "Mónica García",
+  "titulo": "Presenta la iniciativa 'Menuda curiosidad, proyecto de salud sexual y afectiva para familias', en la sede del Ministerio."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "0689c1090fae",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "19:00",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Preside el acto de imposición de condecoraciones del Ministerio del Interior, en el Auditorio Mutua Madrileña, en Madrid."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T08:20:58+00:00",
+  "id": "aaf35577e19c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "20:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Participa en el acto 'Marisa, un espíritu libre', en homenaje a la actriz Marisa Paredes (1946-2024), en el Teatro María Guerrero de Madrid."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-21T05:55:42+00:00",
   "id": "878ab0d66518",
   "fuente": "generalitat",
@@ -5028,95 +5118,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "Un policía local de Collbató (Barcelona), un entrenador personal y un amigo del fundador de Mango, Isak Andic, comparecen como testigos ante la jueza que investiga la muerte del empresario. Juzgados de Martorell"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "9d2538c44aab",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones, Félix Bolaños, inaugura la nueva sede del Tribunal de Instancia de Lorca. Calle Selgas"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "fd6790f0bba6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Maixabel Lasa, viuda de Juan Mari Jáuregui, asesinado por ETA en el año 2000, recibe la Medalla de Oro de Gipuzkoa. Diputación"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "6f336eaef0ad",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "La Fundación Social Padre Ángel presenta un estudio sobre la soledad no deseada. C/ Eloy Gonzalo, 10"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "6d8704eb2177",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Agencia Estatal de Meteorología (Aemet) presenta el balance climático del otoño y la predicción estacional para el invierno 2026/2027, incluido el pronóstico para las primeras jornadas de la Navidad"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "e81c78645803",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Valladolid aspira a lograr un récord Guinness y pretende reunir a cerca de 2.000 personas comiendo un polvorón de forma simultánea el próximo 19 de diciembre, un evento que presentan en rueda de prensa. Caja Rural de Zamora (Plaza España)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "ac5698ced07b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Instituto de Graduados en Ingeniería e Ingenieros Técnicos de España (INGITE) presenta los resultados de su IV Informe sobre la formación universitaria en Ingeniería en España. C/ Jordán, 14"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "86db6f75032a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El INE publica la Estadística de Discapacidad en el Mercado Laboral: Empleo año 2025"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "330e0dc2b563",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Campofrío presenta el anuncio de la campaña de Navidad de 2026. Palacio de la Prensa (Plaza del Callao, 4)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "7121fb14fc48",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "La ministra de Sanidad, Mónica García, inaugura el acto de presentación de la convocatoria para la selección de acciones para el acompañamiento a centros, servicios y equipos de atención temprana. Ministerio de Sanidad. Paseo del Prado, 18-20"
  }
 ]
