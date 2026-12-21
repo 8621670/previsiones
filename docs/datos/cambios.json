@@ -1,5 +1,113 @@
 [
  {
+  "tipo": "recuperacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "b95b08882c2d",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "08:45",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Seguridad Nacional, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "94be95513418",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "09:30",
+  "persona": "Pedro Sánchez",
+  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "0689c1090fae",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "19:00",
+  "persona": "Fernando Grande-Marlaska",
+  "titulo": "Preside el acto de imposición de condecoraciones del Ministerio del Interior, en el Auditorio Mutua Madrileña, en Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "ae81fa02e794",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "08:15",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Preside la reunión del Comité Especializado de Situación sobre Ceuta, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "8f9a403ff516",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "13:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Comparece ante los medios de comunicación para presentar el informe de la Autoridad Funcional sobre la acción del Gobierno de España ante la crisis migratoria de Ceuta, en la sede del Ministerio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "8872189a7638",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "22:30",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Es entrevistado en el programa 'La noche en 24 horas', del Canal 24 horas de TVE."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "aaf35577e19c",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "20:00",
+  "persona": "Ernest Urtasun",
+  "titulo": "Participa en el acto 'Marisa, un espíritu libre', en homenaje a la actriz Marisa Paredes (1946-2024), en el Teatro María Guerrero de Madrid."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "21247798a88e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-21",
+  "hora": "17:00",
+  "persona": "Mónica García",
+  "titulo": "Presenta la iniciativa 'Menuda curiosidad, proyecto de salud sexual y afectiva para familias', en la sede del Ministerio."
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "7e0e18557a77",
+  "fuente": "generalitat",
+  "fecha": "2026-12-20",
+  "hora": "18:00",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor assisteix a l'acte de lliurament del Premi Guillem Agulló i Salvador.",
+  "antes": {
+   "hora": "18:00",
+   "lugar": "Parlament de Catalunya (Parc de la Ciutadella, s/n)., Barcelona"
+  },
+  "despues": {
+   "hora": "18:00",
+   "lugar": "Parlament de Catalunya (Parc de la Ciutadella, s/n)., Barcelona"
+  }
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T09:52:04+00:00",
+  "id": "b4cd01fba4b8",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "L’alcalde participa en l’acte de signatura de l’Acord de país per a l’abordatge del sensellarisme"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-21T08:20:58+00:00",
   "id": "ae405919e596",
@@ -5018,105 +5126,5 @@
   "hora": "09:30",
   "persona": "",
   "titulo": "Segunda jornada del III Observatorio de la Energía. Participan los consejeros delegados de Iberdrola España, de Enagás, y el presidente ejecutivo de Naturgy. Espacio Bertelsmann"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "d8f77233d7cf",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "II Foro Corredor Cantábrico-Mediterráneo en el que representantes de los puertos de Castellón y Santander, de las empresas y de las administraciones debatirán cómo mejorar la conexión ferroviaria entre el Cantábrico y el Mediterráneo. C/Amantes, 17"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "0b6ebb62a995",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El European Drone Operator Summit (EDOS 2026) reúne a empresas, autoridades aeronáuticas, instituciones y profesionales del sector. Feria Valencia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "75314e1ec79c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Asociación Empresarial Eólica presenta el estudio macroeconómico del 'Impacto del Sector Eólico en España'. C/ Orense, 34"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "eab02be92b63",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La Confederación Española de Agencias de Viajes presenta en rueda de prensa el balance turístico de 2026 y las previsiones de 2027 para las agencias de viajes. C/Diego de León, 47"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "964de65c04f2",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Contabilidad regional de España. Serie 2000–2025"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "1ee1ceb352e0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Presentación del balance de los Mercados de Valores Españoles 2026. Palacio de la Bolsa. Plaza de la Lealtad, 1"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "f7b97c5ebbdd",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "09:10",
-  "persona": "",
-  "titulo": "Los abogados que representan a un grupo de afectados por el mayor brote de listeriosis por carne mechada contaminada, atienden a los medios antes de que las partes personadas se reúnan para intentar formalizar un acuerdo de conformidad. Audiencia de Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "59dd71617811",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "09:15",
-  "persona": "",
-  "titulo": "Una jueza ha citado al director del elDiario.es y a cuatro periodistas de este medio como imputados por injurias y calumnias a Julio Iglesias. Juzgados Plaza de Castilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "d93e7bcb21d3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Audiencia Nacional continúa juzgando a seis acusados de captación de yihadistas y adoctrinamiento terrorista que fueron absueltos en un principio, pero respecto a quienes un tribunal ordenó repetir el juicio a petición de la Fiscalía. C/ Génova"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "6bea9820c3a3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Un policía local de Collbató (Barcelona), un entrenador personal y un amigo del fundador de Mango, Isak Andic, comparecen como testigos ante la jueza que investiga la muerte del empresario. Juzgados de Martorell"
  }
 ]
