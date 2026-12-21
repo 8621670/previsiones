@@ -1,5 +1,35 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-21T13:57:40+00:00",
+  "id": "537c5108d407",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "11:40",
+  "persona": "",
+  "titulo": "Conferència de premsa de la diputada del grup de la CUP-DT Laure Fernández Vega per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T13:57:40+00:00",
+  "id": "beb1d4cf5c10",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-22",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Jordi Valls participa en la presentació del calendari interreligiós 2027"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-21T13:57:40+00:00",
+  "id": "1ed39a6073cf",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-21",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "L’alcalde participa en l’acte de presentació del concurs internacional de projectes i del pla funcional i d’espais del futur Campus de Salut Clínic – Universitat de Barcelona"
+ },
+ {
   "tipo": "recuperacion",
   "momento": "2026-12-21T09:52:04+00:00",
   "id": "b95b08882c2d",
@@ -5096,35 +5126,5 @@
   "hora": "19:30",
   "persona": "",
   "titulo": "La vicesecretaria de regeneración institucional del PP, Cuca Gamarra, participa en un coloquio organizado por el Club Siglo XXI, presentada por el secretario general del partido, Miguel Tellado. C/ Padre Damián, 23"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "fea8294775de",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica la estadística de transmisión de derechos de la propiedad -compraventa de viviendas-"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "96e52be797e3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "La Seguridad Social publica los datos de la evolución de la afiliación entre extranjeros"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "edfb4f69d38c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-16",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Segunda jornada del III Observatorio de la Energía. Participan los consejeros delegados de Iberdrola España, de Enagás, y el presidente ejecutivo de Naturgy. Espacio Bertelsmann"
  }
 ]
