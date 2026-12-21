@@ -1,5 +1,175 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "d28aa2435aa0",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": "18:30",
+  "persona": "Francina Armengol",
+  "titulo": "La presidenta de la Comisión Gestora del PSOE y diputada por Illes Balears, Francina Armengol, preside la reunión interparlamentaria del Grupo Socialista (Congreso, Senado y Parlamento Europeo) en la jornada previa a la constitución de la XVI Legislatura. En el Congreso (Sala Ernest Lluch). A las 18.30 horas. _ Cobertura informativa: 18.30 h: Toma de imágenes. A continuación, intervención en abierto de la presidenta de la Comisión Gestora del PSOE, Francina Armengol_"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "7d6faf34d24a",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "- Diputación Permanente"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "7cbd51702064",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Convalidación o derogación de Reales Decretos-leyes:"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "f8276bc2489a",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "d84a6a447a88",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Por el Grupo Parlamentario Socialista interviene Elisa Garrido."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "a577db7439bb",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "d021b9cb39b5",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Por el Grupo Parlamentario Socialista interviene Patricia Blanquer."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "761aafeec6eb",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "90b417f7a9e3",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Por el Grupo Parlamentario Socialista interviene Valle Mellado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "b54b801ac007",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 y de medidas financieras para la renovación de la flota española por razones medioambientales."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "77e3b1ef80b8",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Por el Grupo Parlamentario Socialista interviene Patricia Otero."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "7d8e08078d41",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "46aef587086d",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-22",
+  "hora": null,
+  "persona": "",
+  "titulo": "Por el Grupo Parlamentario Socialista interviene Mercè Perea."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "ae4686c1be08",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-22",
+  "hora": "12:30",
+  "persona": "Juan Espadas",
+  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, participa en la reunión de la Diputación Permanente del Senado (Sala Europa). Senado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "30449bb5fe13",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-22",
+  "hora": "18:30",
+  "persona": "Juan Espadas",
+  "titulo": "Juan Espadas: asiste, junto a senadores y senadoras socialistas, a la reunión interparlamentaria del Grupo Socialista (Congreso, Senado y Parlamento Europeo), que estará presidida por la presidenta de la Comisión Gestora del PSOE, Francina Armengol. (Sala Ernest Lluch). Congreso de los Diputados"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "e70f10a4f952",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-22",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Mesa de la Diputación Permanente"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-21T17:35:48+00:00",
+  "id": "1f62667c8a7b",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-22",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Diputación Permanente"
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-21T15:43:00+00:00",
   "id": "ba5f0d3b9b54",
@@ -4964,175 +5134,5 @@
   "hora": "12:00",
   "persona": "",
   "titulo": "La Fundació Modest Cuixart inaugura un nou espai museístic permanent"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "0b712415a077",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Ple de l'Ajuntament de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "f0d3983cf830",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La Beckett presenta 'A cada pas (Oh, els dies perfectes!)' de Pepa Plana i Roger Julià"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "7d43106f4bc3",
-  "fuente": "acn",
-  "fecha": "2026-12-16",
-  "hora": "13:30",
-  "persona": "",
-  "titulo": "Presentació del Barnasants 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "17ff97d43cda",
-  "fuente": "diba",
-  "fecha": "2027-04-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Fiscalitat per a entitats i projectes culturals"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "bec1217958ba",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "09:10",
-  "persona": "Alma Ezcurra",
-  "titulo": "La vicesecretaria de Coordinación Sectorial, Alma Ezcurra, es entrevistada en Herrera en Cope de la Cadena COPE."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "86d210f3d685",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "09:30",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, participa en el Debate de totalidad del Proyecto de Ley del Principado de Asturias de Presupuestos Generales para 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "d8a61b7ddb7e",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, visita los laboratorios Novartis."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "a2a37260e28e",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en el pleno de presupuestos de las Cortes Regionales."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "7e4622918154",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "11:20",
-  "persona": "Borja Sémper",
-  "titulo": "El portavoz del PP y vicesecretario de Cultura y Deporte, Borja Sémper, es entrevistado en el programa Espejo Público de Antena 3."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "00e16289c824",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Queipo participa en el acto institucional por el Día Internacional del Migrante junto a representantes de la entidad Nuevos Asturianos."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "bc818cd37585",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, asiste al diálogo sobre política internacional entre Ana Palacio y Florentino Portero."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "86ce540cc222",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "19:30",
-  "persona": "Miguel Tellado",
-  "titulo": "El secretario general del PP, Miguel Tellado, presenta a la vicesecretaria de Regeneración Institucional, Cuca Gamarra, en el coloquio del Club Siglo XXI."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "272ec186320c",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Carmen Fúnez asiste a los Premios PAM 2026 y Medallas de la Profesión Farmacéutica."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T05:37:36+00:00",
-  "id": "653c15a43b45",
-  "fuente": "pp",
-  "fecha": "2026-12-15",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Queipo asiste al concierto de Navidad de la Sociedad Filarmónica de Gijón."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "148a68c62abf",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "14:25",
-  "persona": "Pedro Sánchez",
-  "titulo": "Asiste a la capilla ardiente de Pasqual Margall en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "a929730f771b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": null,
-  "persona": "Pedro Sánchez",
-  "titulo": "Viaja a Bruselas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-15T22:05:49+00:00",
-  "id": "6fcdea366256",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "20:00",
-  "persona": "Pedro Sánchez",
-  "titulo": "Asiste a la cena oficial de los miembros del Consejo Europeo con el primer ministro de la República de la India, Narendra Modi, en el edificio Europa, en Bruselas."
  }
 ]
