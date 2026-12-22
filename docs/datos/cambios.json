@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-22T15:42:54+00:00",
+  "id": "38c967ef06f4",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Presentació del protocol de col·laboració institucional per impulsar el projecte de culminació de la Sagrada Família"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T15:42:54+00:00",
+  "id": "6e40a26708c1",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-23",
+  "hora": "08:30",
+  "persona": "Juan Espadas",
+  "titulo": "El portavoz del Grupo Socialista en el Senado y senador autonómico por Andalucía, Juan Espadas, preside la reunión del Grupo Parlamentario Socialista"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T15:42:54+00:00",
+  "id": "645f8f6287ca",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Juan Espadas",
+  "titulo": "Juan Espadas: asiste a la sesión constitutiva del Senado de la XVI Legislatura (Sala Europa)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T15:42:54+00:00",
+  "id": "68951c9c0851",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-23",
+  "hora": "22:15",
+  "persona": "",
+  "titulo": "es entrevistado en el programa informativo `El Mirador de Andalucía´, de Canal Sur Radio"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-22T11:36:32+00:00",
   "id": "2e3c45928147",
   "fuente": "parlament",
@@ -5102,45 +5142,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "Roda de premsa de les persones del B9 sobre l'obertura de la nau Farafina un any després del desallotjament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "2e9d415ebb93",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Roda de premsa de Càritas sobre soledat no desitjada"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "7b68602891d5",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Acte institucional de comiat del president Maragall al Saló Sant Jordi del Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "32ba0a262c73",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Presentació del projecte 'Sagàs, les tres cares de l'altar. Un conjunt romànic excepcional'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "6ee4df2c26a6",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Consell plenari ordinari de l'Ajuntament de Tarragona"
  }
 ]
