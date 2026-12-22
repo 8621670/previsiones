@@ -1,6 +1,34 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-22T11:36:32+00:00",
+  "id": "2e3c45928147",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:20",
+  "persona": "",
+  "titulo": "Conferència de premsa de la diputada del grup de la CUP-DT Laure Vega per valorar l'actualitat política"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-22T11:36:32+00:00",
+  "id": "8011123aca3b",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:40",
+  "persona": "",
+  "titulo": "Conferència de premsa del portaveu del grup dels Comuns, David Cid, per valorar l'actualitat política",
+  "antes": {
+   "hora": "12:00",
+   "lugar": "Sala de conferències de premsa, Emissió en directe"
+  },
+  "despues": {
+   "hora": "12:40",
+   "lugar": "Sala de conferències de premsa, Emissió en directe"
+  }
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-22T09:45:21+00:00",
   "id": "ee10811a2f45",
   "fuente": "moncloa",
@@ -5114,25 +5142,5 @@
   "hora": "14:00",
   "persona": "",
   "titulo": "Consell plenari ordinari de l'Ajuntament de Tarragona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "056c45ca2d04",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Signatura de la declaració institucional de suport al ramal ferroviari del polígon Catalunya Sud"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "39926eafd9cc",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "14:15",
-  "persona": "",
-  "titulo": "Decisió del BCE sobre els tipus d'interès"
  }
 ]
