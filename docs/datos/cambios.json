@@ -1,6 +1,196 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "3b536276501e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Congreso, junto al ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones; la ministra de Defensa en funciones; el ministro de Hacienda en funciones; la ministra de Educación, Formación Profesional y Deportes en funciones; la ministra de Vivienda y Agenda Urbana en funciones; la ministra de Igualdad en funciones, y la ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno en funciones."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "170d39b8f264",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Las Cortes de Castilla y León celebran la segunda sesión del último pleno ordinario de este 2026. Cortes de Castilla y León"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "d6f904984465",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Segunda sesión del debate plenario del proyecto de presupuestos de Extremadura 2027 presentado por el Gobierno de coalición PP y Vox. Asamblea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "dde3a7a1e638",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El president de la Generalitat Valenciana, Juanfran Pérez Llorca, se somete a la última sesión de control parlamentario. Palau de Les Corts"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "8ad08c981012",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Sesiones constitutivas del Congreso y del Senado. Palacios del Congreso y del Senado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "ff67bc64a081",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": null,
+  "persona": "",
+  "titulo": "Inauguración del túnel del Paseo Verde del Suroeste"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "a04d5346462f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El INE publica el dato definitivo de contabilidad nacional del tercer trimestre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "4fd596bf4ff6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "El alcalde de Amurrio, Txerra Molinuevo (PNV) recibe al comité de empresa de la planta de Tubos Reunidos en esa localidad, tras conocerse que no hay ofertas por la misma. Ayuntamiento"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "96d9b692a914",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "El Ministerio de Hacienda publica los datos de déficit público hasta el mes de octubre y avanza los del Estado hasta noviembre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "1c971784280b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La Audiencia Nacional ha citado a la mayoría de los condenados por el caso Kitchen para recoger la sentencia. Audiencia Nacional"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "ec51cf4b88e9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Homenaje a las víctimas del terrorismo en el lugar en el que ETA asesinó a Juan Atarés Peña, en la víspera de Nochebuena. Vuelta del Castillo con el cruce Fuente del Hierro"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "566f344b76e2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La Policía Nacional informa de los resultados de una importante operación contra el tráfico de drogas llevada a cabo en la Región de Murcia, con varios detenidos. Jefatura Superior de Policía"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "16f21d46ed83",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "La Dirección General de Tráfico (DGT) pone en marcha a las tres de la tarde un dispositivo especial ante la prevista salida de conductores para disfrutar de la Nochebuena y la Navidad"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "6c94785969e2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "09:45",
+  "persona": "",
+  "titulo": "La comisionada del Gobierno para la reconstrucción tras la dana, Zulima Pérez, se reúne con alcaldes y alcaldesas de los municipios afectados por la dana de 2024 para hacer balance de infraestructuras municipales y de infraestructuras hidráulicas. Delegación del Gobierno"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "bba2d974b5b9",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Otura (Granada) celebra su tradicional Cabalgata de Mamá Noel en su decimoprimera edición para reivindicar la igualdad y el papel de la mujer. Salida del Almacén de los Ajos"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "dcc684841f01",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El Consello da Cultura Galega (CCG) presenta un conjunto de cartas de Virxinia Pereira, figura clave en la defensa del exilio gallego y la preservación del legado artístico y político de su compañero Alfonso Daniel Rodríguez Castelao. Consello da Cultura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "e63e227e1995",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "Antonio Banderas presenta el Concierto de Navidad en el Soho, en el que asumirá la dirección artística. Teatro del Soho"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "88543370d299",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-23",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Concierto de Navidad del Coro de Voces Graves de Madrid en un espectáculo de luz que acoge la escalinata de la Parroquia de San Jerónimo el Real. Calle de Ruiz Alarcón, 19"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-22T21:32:47+00:00",
+  "id": "13f97a237139",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Congreso, junto al ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones; la ministra de Defensa en funciones; el ministro de Hacienda en funciones; la ministra de Educación, Formación Profesional y Deportes en funciones; la ministra de Igualdad en funciones, y la ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno en funciones."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-22T19:46:20+00:00",
   "id": "13f97a237139",
   "fuente": "moncloa",
@@ -4944,203 +5134,5 @@
   "hora": "23:50",
   "persona": "",
   "titulo": "Logroño celebra su preúvasen una fiesta con música, en la que sonarán las doce campanadas en el céntrico paseo de El Espolón"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "ba2da945b9c6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Presentación del cartel de la undécima edición de Universal Music Festival. UMusic Hotel Teatro Albéniz"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "2ccd25613917",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Se inaugura la exposición 'María Moreno. Hacia la esencia de la luz', una muestra antológica dedicada a una de las figuras fundamentales del realismo contemporáneo. Hospital San Juan de Dios"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "5c5993f3a56d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "18:31",
-  "persona": "",
-  "titulo": "La Sagrada Familia acoge el Concierto del Árbol de la Vida, impulsado por la Fundación La Caixa con motivo del centenario de la muerte de Gaudí"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "789ef14a4ebf",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "El cantante Álex Ubago ofrece un concierto solidario cuyos fondos se destinarán a la asociación Asebier. Kursaal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "610bfeddbd5d",
-  "fuente": "parlament",
-  "fecha": "2026-12-18",
-  "hora": "08:45",
-  "persona": "",
-  "titulo": "Junta de Portaveus"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "f3e18c8e8c9d",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "(Acte anul·lat) Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "a0bad837e9aa",
-  "fuente": "diba",
-  "fecha": "2027-01-21",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Jornada d'habitatge"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "b24b81a51afe",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "(Acte anul·lat) Presentació de l'estudi de l'Estructura Empresarial de la província de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "0e7785aaa0f1",
-  "fuente": "diba",
-  "fecha": "2027-02-18",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Dones artistes a Catalunya. Aproximació històrica crítica i marc conceptual per a la seva exposició"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "cac1eedee20a",
-  "fuente": "diba",
-  "fecha": "2026-12-19",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Lluïsa Moret inaugura la biblioteca Joana Raspall de Vilafranca del Penedès"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "c1550bcea6a8",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "5ª Jornada del Cercle de Comparació Intermunicipal dels Serveis d'Igualtat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "b387ab62f368",
-  "fuente": "diba",
-  "fecha": "2026-12-14",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació d'un sistema intel·ligent de detecció de fauna a les carreteres"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "c8f1974bc45a",
-  "fuente": "diba",
-  "fecha": "2027-01-19",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "34è Fòrum Local d'Educació. Mirem al futur: reptes compartits, respostes col·lectives",
-  "antes": {
-   "hora": "09:00",
-   "lugar": "Auditori Campus Poblenou UPF, Barcelona"
-  },
-  "despues": {
-   "hora": "09:00",
-   "lugar": "Auditori Campus Poblenou UPF, Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-17T19:39:55+00:00",
-  "id": "b36f6fbdeb43",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T17:25:33+00:00",
-  "id": "2908731f5ebc",
-  "fuente": "parlament",
-  "fecha": "2026-12-18",
-  "hora": "12:45",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grups de Junts, ERC, els Comuns i la CUP-DT amb una representació d'Amnistia Internacional per valorar la sentència del cas de Roger Español"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T17:25:33+00:00",
-  "id": "0364a9eb74c8",
-  "fuente": "parlament",
-  "fecha": "2026-12-18",
-  "hora": "19:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix a l'acte de presa de possessió d'Octavi Vilà com a nou arquebisbe de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T17:25:33+00:00",
-  "id": "627996fbb6b0",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-18",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Estrena de l’espectacle Tornar, a la Plaça de Nadal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T17:25:33+00:00",
-  "id": "e81bc4b76a6f",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-18",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Jaume Collboni participa a la inauguració de la nova seu de Casa Àsia"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-17T17:25:33+00:00",
-  "id": "b4f25eabcfc5",
-  "fuente": "parlament",
-  "fecha": "2026-12-18",
-  "hora": "12:45",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grup de Junts, ERC, Comuns i CUP-DT amb una representació d'Amnistia Internacional per valorar la sentència pel cas de Roger Español"
  }
 ]
