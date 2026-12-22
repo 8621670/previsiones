@@ -1,5 +1,423 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "86bd9b14ff3f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "18:30",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en la reunión para el traspaso de poderes, en el Complejo de la Moncloa.",
+  "antes": {
+   "hora": "18:30",
+   "lugar": "el Complejo de la Moncloa"
+  },
+  "despues": {
+   "hora": "18:30",
+   "lugar": "el Complejo de la Moncloa"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "8bf1c30e76fd",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "12:30",
+  "persona": "Salvador Illa",
+  "titulo": "Acte del futur Campus de Salut Clínic - Universitat de Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "7cd0b9144ec2",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "08:30",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler presideix la reunió del Consell d'Administració del Centre d'Iniciatives per a la Reinserció (CIRE) ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "925bd4f8eeb2",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "09:15",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch és entrevistat al programa 'Els matins' de 3Cat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "1968d7419097",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "09:15",
+  "persona": "Núria Montserrat",
+  "titulo": "La consellera Montserrat inaugura el 'Deep Learning Barcelona Symposium'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "204c9cbe6e8e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "09:45",
+  "persona": "Alícia Romero",
+  "titulo": "La consellera Romero és entrevistada al programa 'El Món a Rac1'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "a0e9d63ecb11",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "10:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler presideix la signatura del II Conveni del personal laboral del CIRE."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "46d3c9fe38bf",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "11:00",
+  "persona": "Núria Montserrat",
+  "titulo": "Les conselleres Montserrat i Pané assisteixen al Consell General i el Consell Executiu del Consorci Porta Diagonal-Campus Clínic."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "0ef3e744ba31",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "11:30",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler manté una trobada de Nadal amb periodistes."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "07bcc808bd8d",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "12:00",
+  "persona": "Raúl Moreno",
+  "titulo": "El conseller Raúl Moreno explica en una trobada informativa el Pla CURA en dependència."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "d6520a557990",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "12:15",
+  "persona": "Sílvia Paneque Sureda",
+  "titulo": "La consellera Paneque presenta el projecte per construir una segona estació d'FGC a Rubí."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "303f4bd9fbfa",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "12:30",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler i les conselleres Romero i Menor participen en la V Festa de Nadal del Personal del Districte Administratiu."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "2c1831312fd1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "13:15",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig visita l'Ajuntament de L'Ametlla de Mar."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "cdaa69a74f80",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "16:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig visita l'empresa Mistral Bonsai."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "1cfb1afa2972",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "El conseller F. Xavier Vila es reuneix amb l'Associació d'Amics de La Bressola."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "c9c176ff06ce",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "16:30",
+  "persona": "Núria Montserrat",
+  "titulo": "La consellera Montserrat dona a conèixer els primers projectes de recerca finançats amb els nous ajuts Joan Guinovart."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "0da272c7a4b5",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "18:00",
+  "persona": "Eva Menor Cantador",
+  "titulo": "La consellera Menor assisteix a l'acte de lliurament del Premi Guillem Agulló i Salvador."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "0dbf52c97072",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "18:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández visita l'exposició 'Jujol. 400 metres'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "6d7646fa5e9a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "18:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al lliurament dels Premis RACC MotorSport 2026."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "b07937b7ecf9",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "18:00",
+  "persona": "Òscar Ordeig i Molist",
+  "titulo": "El conseller Ordeig assisteix a l'acte institucional de Nadal de la Delegació del Govern a les Terres de l'Ebre."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "50faad3ac240",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "19:00",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch assisteix a la tradicional Copa de Nadal de l'Associació de Periodistes Europeus de Catalunya i les institucions europees."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "ea0d0d2c5458",
+  "fuente": "generalitat",
+  "fecha": "2026-12-21",
+  "hora": "19:00",
+  "persona": "Albert Dalmau",
+  "titulo": "El conseller Dalmau participa en la trobada Alumni de l'Aspen Institute."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "f6bbc671103d",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb patronals de l'automoció sobre les ajudes al cotxe elèctric"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "afc2c9f54255",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Seguiment de la rifa de Nadal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "f483bf1ff6d0",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "L'INE publica l'actualització de l'estadística de Conjuntura Turística Hotelera del novembre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "40d43c55e9cd",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El Ministeri d'Economia actualitza la dada d'exportacions catalanes de l'octubre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "1be9daf6bc6d",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Roda de premsa del president de la Generalitat, Salvador Illa, posterior a la reunió del Consell Executiu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "754b11cdc2da",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "11:40",
+  "persona": "",
+  "titulo": "Roda de premsa de la CUP per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "ec845046e2cb",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Roda de premsa d'ERC per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "fe599001dc1d",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Roda de premsa dels Comuns per a valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "370c915b8142",
+  "fuente": "acn",
+  "fecha": "2026-12-22",
+  "hora": "16:00",
+  "persona": "",
+  "titulo": "La consellera de Territori, Habitatge i Transició Ecològica, Sílvia Paneque i Sureda, visita les obres de l'R2 a Montcada i Reixac"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "f7545de8f420",
+  "fuente": "diba",
+  "fecha": "2027-04-20",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Fiscalitat per a entitats i projectes culturals (2a edició)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "0122583124cd",
+  "fuente": "diba",
+  "fecha": "2027-04-20",
+  "hora": null,
+  "persona": "",
+  "titulo": "Curs: La intervenció municipal per insalubritat en habitatges"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "5e7d8c681d15",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "09:00",
+  "persona": "Jaime de los Santos",
+  "titulo": "El vicesecretario de Educación e Igualdad, Jaime de los Santos, participa en la tertulia del programa Espejo Público de Antena 3."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "ac779d60f355",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "10:00",
+  "persona": "Ester Muñoz",
+  "titulo": "La portavoz del GPP en el Congreso, Ester Muñoz, asiste a la reunión de la Diputación Permanente."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "d64ce0e28929",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "10:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, participa en el Desayuno Solidario de AFANION, donde atenderá a los medios a su llegada."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "7329bb7ac410",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "12:00",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP y portavoz parlamentario, Álvaro Queipo, mantiene un encuentro con vecinos de la localidad de Orlé"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "6408d22cbcc2",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "12:30",
+  "persona": "Alicia García",
+  "titulo": "La portavoz del GPP en el Senado, Alicia García, participa en la Diputación Permanente del Senado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "11ed0d292b53",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Queipo asiste al acto del XVIII Encuentro Anual de Socios de Compromiso Asturias XXI."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "2183e3a75328",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "20:00",
+  "persona": "Alfonso Rueda",
+  "titulo": "El presidente del PPdeG, Alfonso Rueda, participa en el pincho de Navidad del PP de Vigo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T05:44:56+00:00",
+  "id": "26088f3fdc66",
+  "fuente": "pp",
+  "fecha": "2026-12-21",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Queipo asiste al tradicional encuentro de Navidad del PP de Villaviciosa."
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-21T21:35:45+00:00",
   "id": "86bd9b14ff3f",
@@ -4716,415 +5134,5 @@
   "hora": "10:00",
   "persona": "",
   "titulo": "En el primer aniversario del antiguo instituto B9 de Badalona (Barcelona), la entidad Farafina, organización de migrantes que acogió a los desalojados, ofrece una rueda de prensa para hacer balance de la situación . C/ Cristóbal de Moura, 114"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "f2011cc47020",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El Ayuntamiento de València lleva a cabo un simulacro de inundación en la pedanía de Benifaraig"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "93766f7ae779",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "La Oficina del Parlamento Europeo en España y Fad Juventud presentan el 'Debate sobre el estado de la conexión. Castellana, 46"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "f6e5d75f0f8c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El Instituto Nacional de Estadística (INE) publica los datos definitivos de la Encuesta de Fecundidad 2025"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "3ce1348834eb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La Fundación Bertelsmann organiza una jornada sobre la importancia de la orientación académico profesional. C/ O'Donnell, 10"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "45300b68284a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Grupos sociales protestan contra la inminente expulsión del hostal donde reside una mujer con un empleo precario y trillizos menores a cargo. Ayuntamiento"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "e024599c95aa",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El presidente de la Xunta, Alfonso Rueda, inaugura un hito del Camino de Santiago después de mantener un encuentro institucional con el alcalde de Toledo. El Valle"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "5469474dea3b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "La ministra de Educación, Formación Profesional y Deportes en funciones, Milagros Tolón, entrega los Premios de la Alianza STEAM 2026, en la sede del Ministerio"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "4989567724d3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "La Plaza Mayor de Salamanca acoge una nueva edición de la Nochevieja Universitaria, que reunirá a miles de estudiantes y visitantes con un aforo máximo de 18.000 personas, actuaciones musicales y las tradicionales doce gominolas a medianoche para despedir el año universitario. Plaza Mayor"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "de750693a3be",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El XVI Foro Futuro en Español 'Del dato a la palabra. El mapa del español digital' profundiza, en su segunda jornada, en la relación de la inteligencia artificial en el ámbito de las universidades y la lengua española. C/Duquesa de la Victoria, 10"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "62c968ce8a78",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El deán de la catedral de Burgos, Félix Castro, y el canónigo fabriquero, José Luis Pascual, presentan la restauración y consolidación del sepulcro de Fuente Pelayo en la capilla de Santa Ana del templo gótico. Catedral"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "8f727abaa85b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El ministro de Cultura, Ernest Urtasun, preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "475e6510859b",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "13:45",
-  "persona": "",
-  "titulo": "Los reyes visitan el Gastronomy Open Ecosystem del Basque Culinary Center Avenida de Navarra, 9"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "5617c5e09f07",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "RTVE presenta las 18 canciones que participarán en la sexta edición del Benidorm Fest, a la espera de que la corporación confirme si participará en Eurovisión 2027. Prado del Rey"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T21:35:42+00:00",
-  "id": "26d6d6ed8519",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Gala de Navidad 2026, en el Teatro Real de Madrid. Asiste la vicepresidenta tercera y ministra para la Transición Ecológica y el Reto Demográfico en funciones, Sara Aagesen. EFE"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "ec09fec52b6d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside el Pleno del Consejo Superior de Estadística, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "15b8d91d6517",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "13:30",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside la reunión del Consejo Asesor de Asuntos Económicos, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "1c55fb1e107e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Preside la 26º Reunión de Seguimiento de Mercados Energéticos, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "69e73ed38016",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Asiste a la reunión del Patronato de la Fundación Biodiversidad, en la sede de la institución, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "aa4ff54076e4",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Asiste a la Gala de Navidad 2026, en el Teatro Real de Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "52c280adf22b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "4b71e37eb2c3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "16:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Participa en la reunión para el traspaso de poderes junto al director de gabinete del presidente del Gobierno en funciones, Diego Rubio, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "f9cada252f4f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene una reunión con el Teniente General José María Millán Martínez, director general del Centro de Sistemas y Tecnologías de la Información y las Comunicaciones (CESTIC), en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "f0974b4edf43",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "11:30",
-  "persona": "Margarita Robles",
-  "titulo": "Preside la segunda parte de la reunión del Consejo Superior de la Armada (CSA), en el Cuartel General de la Armada, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "20b52b82f163",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside el concierto de Navidad a cargo de la Unidad de Música de la Agrupación de Infantería de Marina de Madrid y del Coro Infantil del Colegio de Huérfanos de la Armada, en el Cuartel General de la Armada, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "594e59f36bcd",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "18:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene una reunión con el jefe de Estado Mayor del Ejército del Aire y del Espacio, general del aire Francisco Braco Carbó, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "449711e0df32",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:30",
-  "persona": "Milagros Tolón",
-  "titulo": "Entrega los Premios de la Alianza STEAM 2026, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "788f14bd240d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste al acto de despedida de Pasqual Maragall, en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "17dced7eaf5e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "Luis Planas",
-  "titulo": "Asiste al coloquio '50 aniversario abogados de Atocha', en el Ateneo de Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "2fb9b5fc86c3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "14:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Asiste al almuerzo de Navidad de la Confederación Canaria de Empresarios, en el Hotel Santa Catalina, en Las Palmas de Gran Canaria."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "17d3ce03ca84",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "05bd42e91d1f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Ana Redondo",
-  "titulo": "Asiste, por vía telemática, a la X reunión del pleno del Consejo Nacional de Protección Civil (CNPC)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "a42f12f5c1cf",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Elma Saiz",
-  "titulo": "Asiste al desayuno informativo del presidente de CIDOB y Alto Representante de la Unión Europea para Asuntos Exteriores y Política de Seguridad y vicepresidente de la Comisión Europea Josep Borrell, organizado por Fórum Europa, en el The Palace Hotel Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "37c88d2db092",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y a la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T19:36:13+00:00",
-  "id": "24e6bee1efe7",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "14:00",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a SS.MM. los Reyes, que visitan el Gastronomy Open Ecosystem del Basque Culinary Center, en Donostia / San Sebastián."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T17:32:52+00:00",
-  "id": "712e8cfa91ea",
-  "fuente": "parlament",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, i els membres de la Mesa assisteixen a la cerimònia de comiat de Pasqual Maragall, 127è president de la Generalitat"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-16T17:32:52+00:00",
-  "id": "7eeec63e8b4f",
-  "fuente": "parlament",
-  "fecha": "2026-12-17",
-  "hora": null,
-  "persona": "",
-  "titulo": "Ple del Parlament"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-16T15:37:32+00:00",
-  "id": "ac60d8b25f90",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "18:00",
-  "persona": "Elma Saiz",
-  "titulo": "Asiste a la XXI Gala Anual de Homenaje a los deportistas españoles 2026, organizada por el Comité Olímpico Español (COE), en la sede de la institución, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T13:51:32+00:00",
-  "id": "936065b9ba72",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "14:25",
-  "persona": "Pedro Sánchez",
-  "titulo": "Asiste a la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-16T13:51:32+00:00",
-  "id": "d225734d6970",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "08:30",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste a la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-16T13:51:32+00:00",
-  "id": "5bbabc0c9945",
-  "fuente": "moncloa",
-  "fecha": "2026-12-16",
-  "hora": "08:30",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste a la capilla ardiente de Pasqual Margall en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-16T13:51:32+00:00",
-  "id": "407bfe6ddce7",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Sessió extraordinària del Plenari del Consell Municipal"
  }
 ]
