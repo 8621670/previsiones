@@ -1,6 +1,124 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "13f97a237139",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Congreso, junto al ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones; la ministra de Defensa en funciones; el ministro de Hacienda en funciones; la ministra de Educación, Formación Profesional y Deportes en funciones; la ministra de Igualdad en funciones, y la ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno en funciones."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "995a69b25792",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Senado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "ffffebb10ab5",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:20",
+  "persona": "",
+  "titulo": "Conferència de premsa de la diputada del grup de la CUP-DT Laura Fernández Vega per valorar l'actualitat política"
+ },
+ {
+  "tipo": "modificacion",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "ee012d0b27b3",
+  "fuente": "diba",
+  "fecha": "2027-01-21",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "AG_gener01_27_jornada Joves i participació",
+  "antes": {
+   "hora": "09:00",
+   "lugar": "Barcelona"
+  },
+  "despues": {
+   "hora": "09:00",
+   "lugar": "Espai Francesca Bonnemaison (La Cuina) Sant Pere Més Baix, 7, 08003 Barcelona, Barcelona"
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "a5b2fbd78d55",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-23",
+  "hora": "09:15",
+  "persona": "Patxi López",
+  "titulo": "El portavoz del Grupo Parlamentario Socialista y diputado por Bizkaia, Patxi López, es entrevistado en Cadena SER"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "b970bca335ca",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-23",
+  "hora": "08:45",
+  "persona": "",
+  "titulo": "La diputada por Gipuzkoa Rafaela Romero es entrevistada en Onda Vasca. A partir de las"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "6cc8643a4170",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El diputado por Barcelona José Zaragoza es entrevistado en Els Matins de TV3"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "5327fd6bddc7",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "La diputada por A Coruña Obdulia Taboadela es entrevistada en TVG"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "be71977fda4b",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "La diputada por Badajoz Yolanda García Seco es entrevistada en Extremadura Radio"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "6d4a75c07f02",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-23",
+  "hora": "19:20",
+  "persona": "",
+  "titulo": "El diputado por Álava Javier Hurtado es entrevistado en Ser Euskadi"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-22T19:46:20+00:00",
+  "id": "2e3c45928147",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:20",
+  "persona": "",
+  "titulo": "Conferència de premsa de la diputada del grup de la CUP-DT Laure Vega per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-22T15:42:54+00:00",
   "id": "38c967ef06f4",
   "fuente": "ajbcn",
@@ -5024,123 +5142,5 @@
   "hora": "12:45",
   "persona": "",
   "titulo": "Conferència de premsa dels grup de Junts, ERC, Comuns i CUP-DT amb una representació d'Amnistia Internacional per valorar la sentència pel cas de Roger Español"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T11:32:40+00:00",
-  "id": "b4f25eabcfc5",
-  "fuente": "parlament",
-  "fecha": "2026-12-18",
-  "hora": "12:45",
-  "persona": "",
-  "titulo": "Conferència de premsa dels grup de Junts, ERC, Comuns i CUP-DT amb una representació d'Amnistia Internacional per valorar la sentència pel cas de Roger Español"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-17T09:42:07+00:00",
-  "id": "712e8cfa91ea",
-  "fuente": "parlament",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, i els membres de la Mesa assisteixen a la cerimònia de comiat de Pasqual Maragall, 127è president de la Generalitat",
-  "antes": {
-   "hora": "13:00",
-   "lugar": "Palau de la Generalitat"
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Palau de la Generalitat"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T07:55:11+00:00",
-  "id": "9d866ee84062",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste a la ceremonia de despedida del féretro de Pasqual Maragall del Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T07:55:11+00:00",
-  "id": "edb6bad7eb27",
-  "fuente": "generalitat",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "Salvador Illa",
-  "titulo": "Cerimònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-17T07:55:11+00:00",
-  "id": "2872f750e1be",
-  "fuente": "generalitat",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "Salvador Illa",
-  "titulo": "Cermònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-17T07:55:11+00:00",
-  "id": "788f14bd240d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste al acto de despedida de Pasqual Maragall, en el Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "ae7cddb91bf8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "2872f750e1be",
-  "fuente": "generalitat",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "Salvador Illa",
-  "titulo": "Cermònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "34f1e0f42cdc",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN aborda la situació actual un any després del desallotjament de l'antic institut B9"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "3b8c86d1a8a5",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Presentació de la 45a edició de la Càtedra Cervera Emili Pujol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "2dae31ef87fc",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Roda de premsa de les persones del B9 sobre l'obertura de la nau Farafina un any després del desallotjament"
  }
 ]
