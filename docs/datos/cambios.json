@@ -1,6 +1,126 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "ee10811a2f45",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "17:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Participa, junto al ministro de Asuntos Exteriores, Unión Europea y Cooperación, en la reunión para el traspaso de poderes, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "252627a355d0",
+  "fuente": "parlament",
+  "fecha": "2026-12-21",
+  "hora": "20:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, fa la cloenda de l'acte de lliurament del 12è Premi Ramon Barnils de Periodisme d'Investigació"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "8011123aca3b",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del portaveu del grup dels Comuns, David Cid, per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "a121815e31b7",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència una representació del Col·legi d'Educadores i Educadors Socials de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "dac30d2c0e37",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Conferència de premsa del grup de Junts per valorar l'actualitat política"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "a71af6b2ba23",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "16:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència una representació de l'empresa Ebergy"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "119d0044841c",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Plenari del Consell Municipal. Desembre de 2026"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "2bbbf4241fb8",
+  "fuente": "parlament",
+  "fecha": "2026-12-21",
+  "hora": "20:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, fa la cloenda de la gala del 12è Premi Ramon Barnils de Periodisme d'Investigació"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "537c5108d407",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "11:40",
+  "persona": "",
+  "titulo": "Conferència de premsa de la diputada del grup de la CUP-DT Laure Fernández Vega per valorar l'actualitat política"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "840781daa674",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "12:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència representants del Col·legi d'Educadores i Educadors Socials de Catalunya"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "b940aee232f2",
+  "fuente": "parlament",
+  "fecha": "2026-12-22",
+  "hora": "16:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència representants de l'empresa Ebergy"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-22T09:45:21+00:00",
+  "id": "394ebb74a289",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "17:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Participa en la reunión para el traspaso de poderes, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-22T08:01:37+00:00",
   "id": "e77ea3a626dd",
   "fuente": "generalitat",
@@ -5014,125 +5134,5 @@
   "hora": "14:15",
   "persona": "",
   "titulo": "Decisió del BCE sobre els tipus d'interès"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "8fec7e044350",
-  "fuente": "acn",
-  "fecha": "2026-12-17",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Assemblea electoral per votar la presidència de la Comunitat General de Regants dels Canals d'Urgell"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "3c51ceb866b4",
-  "fuente": "diba",
-  "fecha": "2027-04-15",
-  "hora": null,
-  "persona": "",
-  "titulo": "Gestió de les emocions i aprèn a relaxar-te [Ripollet]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "36e410548be6",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "Ester Muñoz",
-  "titulo": "La portavoz del GPP en el Congreso, Ester Muñoz, es entrevistada en El Programa de Ana Rosa de Telecinco."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "7069b002ae0d",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "12:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, junto al presidente de la Xunta de Galicia, Alfonso Rueda, y el alcalde de Toledo, Carlos Velázquez, asiste al acto de instalación de un Hito conmemorativo del Camino de Santiago."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "35722e0f8049",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "19:00",
-  "persona": "Cuca Gamarra",
-  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, asiste a la Gala de Navidad del Teatro Real."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "2f1379741cf8",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "19:00",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, asiste al acto por el 80 aniversario de UNICEF."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "cbb2d1322445",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "19:00",
-  "persona": "Sergio Sayas",
-  "titulo": "El presidente del PP de Navarra, Sergio Sayas, y el vicesecretario de Educación e Igualdad del PP, Jaime de los Santos, participan en un coloquio previo a la copa de Navidad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "d543de36dbfa",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Sergio Sayas y Jaime de los Santos presiden la copa de Navidad del PP de Navarra."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "3aba249f4ed6",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "20:30",
-  "persona": "",
-  "titulo": "Ester Muñoz interviene en la cena de Navidad del PP local."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "5cea45d1fcfa",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "20:30",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la tradicional copa de Navidad del PP de Oviedo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "f2e8dab4c837",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "20:30",
-  "persona": "",
-  "titulo": "Núñez, junto al alcalde de Hellín, Manuel Serena, clausuran el Congreso local del PP de Hellín."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T05:40:01+00:00",
-  "id": "2d0b6292ddce",
-  "fuente": "pp",
-  "fecha": "2026-12-16",
-  "hora": "21:30",
-  "persona": "Alfonso Rueda",
-  "titulo": "El presidente del PPdeG, Alfonso Rueda, participa en la cena de Navidad del PP de la ciudad de A Coruña."
  }
 ]
