@@ -1,6 +1,296 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "36d76ecfcc77",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "09:00",
+  "persona": "Salvador Illa",
+  "titulo": "Presentació del protocol de col·laboració institucional per impulsar la culminació de la Sagrada Família."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "561f1cbd7923",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "Salvador Illa",
+  "titulo": "Trobada amb professionals catalans d'organismes internacionals."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "78736eadf2a9",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "18:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió amb el Sindicat de Llogateres."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "28ce7e22864b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque compareix a la Comissió de Territori i Habitatge del Parlament ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "aebcd59c7164",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "Albert Dalmau",
+  "titulo": "El conseller Dalmau visita la reobertura del pont de Sant Josep de la Ràpita, reconstruït després dels aiguats de fa un any."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "42e4eb3a702a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler signa els convenis del torn d'ofici i de foment de l'ús del català amb el president/a del Consell de l'Advocacia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "17205ed66f29",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "12:30",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch assisteix a l'actuació de nadales ucraïneses 'Nadal amb Ucraïna'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "0dbd785ea4b4",
+  "fuente": "generalitat",
+  "fecha": "2026-12-22",
+  "hora": "15:20",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque inaugura la nova deixalleria de Miami Platja."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "535a270ff10d",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "Exposició amb més de 70 pessebres artesans de tot Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "99cb1b4e60b7",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita els preparatius del pessebre vivent dels Mangraners"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "c006db67360d",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L'ACN avança les estrenes cinematogràfiques i en plataformes de la setmana"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "9cbfa8014ab1",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El president Illa encapçala la presentació del protocol de col·laboració per impulsar la culminació de la Sagrada Família"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "69c7c0a86e9a",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "La plataforma Defensem Biblios es concentra a la Plaça Sant Jaume abans del Ple municipal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "8cc40f87c7d8",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Passi de gràfics de l'espectacle del Gran Circ de Nadal 'Aladín sobre gel'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "78f0393a6052",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Constitució de les Corts Espanyoles"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "070786f33a03",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Ple de l'Ajuntament de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "bc81bc3b5f18",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El conseller de la Presidència, Albert Dalmau, visita la reobertura del pont de Sant Josep de la Ràpita, reconstruït després dels aiguats de fa un any"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "b368c33ffc80",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El delegat de l'Estat en funcions José Crespín i l'alcalde de Figueres, Jordi Masquef, expliquen el projecte de duplicació de la variant de l'N-II"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "5bc6231259a7",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "12:15",
+  "persona": "",
+  "titulo": "Passi de gràfics del Concert de Cap d’Any de la Banda Municipal de Barcelona (BMB) a L’Auditori amb el músic Arnau Tordera i l’humorista Peyu"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "7f1a13520d35",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "15:30",
+  "persona": "",
+  "titulo": "Ple extraordinari de l'Ajuntament de Barcelona sobre la beca 'Narrar Barcelona'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "51032ce2f057",
+  "fuente": "acn",
+  "fecha": "2026-12-23",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "L’Escolania de Montserrat i l’Orquestra Simfònica del Vallès protagonitzaran el tradicional Concert de Nadal de la Sagrada Família"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "4b96b5d35a45",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "09:10",
+  "persona": "Borja Sémper",
+  "titulo": "El vicesecretario de Cultura y Deporte, Borja Sémper, es entrevistado en el programa Herrera en Cope."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "5648f108796e",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Alberto Núñez Feijóo",
+  "titulo": "El presidente del Partido Popular, Alberto Núñez Feijóo, asiste a la Sesión Constitutiva de la XVI Legislatura."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "2c23a33d0050",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Alicia García",
+  "titulo": "La portavoz del GPP en el Senado, Alicia García, asiste a la sesión constitutiva de la XVI Legislatura en el Senado."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "7d224e54336d",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Queipo mantiene una reunión de trabajo con Juan Carlos Rodríguez-Ovejero, presidente de Ópera de Oviedo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "e10c321abdfe",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, visita el belén de la Iglesia de la localidad. A esa hora atenderá a los medios de comunicación."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "26d16961f061",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Queipo visita las instalaciones del Museo de Bellas Artes de Asturias."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "cd1f1a3fb0c4",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Núñez visita la empresa ‘Mazapanes Melibea’."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T05:45:30+00:00",
+  "id": "4c020db4d1ce",
+  "fuente": "pp",
+  "fecha": "2026-12-22",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "Queipo participa en la segunda sesión de la Junta de Portavoces del día en la Junta General del Principado."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-22T21:32:47+00:00",
   "id": "3b536276501e",
   "fuente": "moncloa",
@@ -4844,295 +5134,5 @@
   "hora": "13:00",
   "persona": "Margarita Robles",
   "titulo": "Preside el acto de imposición de condecoraciones al personal perteneciente a la brigada internacional BRILIB XLV tras completar su misión en este país, en el Cuartel General de Tierra, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "252d7ae6b79a",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "Mónica García",
-  "titulo": "Participa en la apertura del 70º aniversario de la Sociedad Española de Medicina y Seguridad del Trabajo (SEMST), en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "e9a90869e6d8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "09:00",
-  "persona": "Elma Saiz",
-  "titulo": "Es entrevistada en el programa 'Las Mañanas de RNE'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "3e3cc07c6bcd",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "13:40",
-  "persona": "Elma Saiz",
-  "titulo": "Es entrevistada en el programa 'Al Rojo Vivo', de La Sexta."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "d649a3c7e611",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "12:30",
-  "persona": "Óscar López",
-  "titulo": "Es entrevistado en el programa 'El Pulso', de La Séptima."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "c27bc8c20429",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "08:05",
-  "persona": "",
-  "titulo": "El expresidente catalán y líder de Junts, Carles Puigdemont, se reúne con los diputados de su grupo antes del comienzo del pleno del Parlament al que asiste pòr primera vez en nueve años. Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "5d65138317a1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El investigador y periodista opositor al régimen de Vladimir Putin Kamil Galeev analiza la situación política rusa en una jornada inaugurada por el presidente de PNV, Aitor Esteban. Sabino Arana Fundazioa"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "886feb22eac4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "11:15",
-  "persona": "",
-  "titulo": "Los diputados y senadores electos de EH.Bildu comparecen ante los medios antes de presentar sus credenciales en ambas cámaras. (11:15 horas foto en la escalinata y 11:30 horas declaraciones). Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "62d6b46a704c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El PSC celebra un consejo nacional en el que homenajeará al exalcalde de Barcelona y expresidente catalán Pasqual Maragall y se aprobarán las candidaturas de más de un centenar de alcaldables para las próximas elecciones municipales. Teatre Sagarra (carrer del President Companys, 27)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "2537202c240e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "11:45",
-  "persona": "",
-  "titulo": "Los tres diputados electos del PNV (Maribel Vaquero, Idoia Sagastizabal e Igotz López) recogen sus actas en el Congreso y previamente hacen declaraciones a la prensa. Congreso"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "30900e4e2beb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "12:45",
-  "persona": "",
-  "titulo": "Representantes de la misión de observación de Amnistía Internacional que asistió al juicio a los cuatro policías acusados de mutilar a Roger Español el 1-O ofrecen una rueda de prensa en el Parlament de Catalunya para valorar la sentencia. Parlament de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "7f40c7305353",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "El presidente catalán, Salvador Illa, se reúne con el expresidente y líder de Junts, Carles Puigdemont. Palau de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "afad4322bd1a",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "El ministro de Asuntos Exteriores, Unión Europea y Cooperación, José Manuel Albares, interviene en el acto de inauguración de la nueva sede de Casa Asia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "108b0faa7984",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El INE publica la estadística de las hipotecas firmadas en octubre"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "d528b759cfb3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "El Consejo Mundial de Viajes y Turismo (WTTC, por sus siglas en inglés) presenta en rueda de prensa su informe 'The Future of Business Travel 2027' ('El futuro de los viajes de negocios 2027'). Castellana, 16"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "056f73cc29d7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "El vicepresidente primero y ministro de Economía, Comercio y Empresa en funciones, Carlos Cuerpo, preside la reunión del Comité de Asesoramiento Técnico del Sistema Ferroviario para abordar el Plan de Acción del Sistema Ferroviario. Al término de la reunión, atiende a los medios de comunicación. Ministerio de Transportes y Movilidad Sostenible"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "8f67e298b230",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Turespaña publica los datos de pasajeros aéreos internacionales del mes de noviembre de 2025"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "783ae79481c0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Banco de España publica el avance mensual de la deuda pública a octubre de 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "086cd4a5b207",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "El presidente del Instituto de Crédito Oficial (ICO), Manuel Illueca, abre el acto de presentación del Anuario del Euro 2026, elaborado por la Fundación del Instituto Español de Analistas. C/ Los Madrazo, 36"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "4c17cd184cac",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Irídia y Amnistía Internacional de Cataluña protestan ante el Ayuntamiento de Barcelona contra el uso de pistolas táser por parte de la Guardia Urbana, cuyo reglamento se vota este viernes en Comisión. Plaza Sant Jaume"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "b83290c70feb",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La juez de la Audiencia Nacional María Tardón, que investiga la entrada masiva de inmigrantes en Ceuta a través de Marruecos entre el 30 y 31 de julio, ha citado a declarar como investigada a la secretaria de Estado de Seguridad, Aina Calvo. Audiencia Nacional"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "34ba7bc1e6af",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La Policía Nacional informa de una operación que ha permitido incautar 51 kilos de heroína. C/Guipúzcoa, 74"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "10a930a5e9b1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "La ministra de Defensa en funciones, Margarita Robles, preside el acto de imposición de condecoraciones a personal de la brigada internacional BRILIB XLV por su participación en la misión de paz de la ONU en Líbano Cuartel General del Ejército. C/ Prim, 6"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "78129c3b4e7e",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comienza la operación especial de tráfico de Navidad"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "a7d3f9ddaf91",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "CEAR presenta el documental 'Errantes', las historias de seis artistas refugiadas contadas en primera persona y realiza una visita guiada con los directores de la película, dos de las protagonistas de la cinta y el presidente de CEAR, Carlos Berzosa. CaixaForum"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "9153f519a0d3",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La ministra de Sanidad en funciones, Mónica García, inaugura el acto de celebración del 70 aniversario de la Sociedad Española de Medicina y Seguridad del Trabajo (Semst). Paseo del Prado, 18-20"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "c0a720908f4f",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "La Fundación Arrels da a conocer su último recuento de las personas que viven en la calle en Barcelona. C/Riereta, 24"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "4042b536866c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Más de 30 colectivos antirracistas y de apoyo a las personas en movimiento se concentran ante el Defensor del Pueblo por el día del migrante. A las 18:30 habrá un pasacalles que se inicia en el Museo Reina Sofía y acaba en el monumento a los Abogados de Atocha en Antón Martín Defensor del Pueblo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "984b89a68229",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Entrega de los Premios Andalucía de Periodismo. Palacio de San Telmo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "83b4ecbf6def",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-18",
-  "hora": "23:50",
-  "persona": "",
-  "titulo": "Logroño celebra su preúvasen una fiesta con música, en la que sonarán las doce campanadas en el céntrico paseo de El Espolón"
  }
 ]
