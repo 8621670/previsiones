@@ -1,6 +1,36 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-23T09:39:28+00:00",
+  "id": "fad2de4283c8",
+  "fuente": "parlament",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència el cònsol general de Polònia, Maciej Bernatowicz"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T09:39:28+00:00",
+  "id": "7d4d966c40ba",
+  "fuente": "parlament",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència els membres de la junta de la Federació Catalana dels Tres Tombs"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T09:39:28+00:00",
+  "id": "38c967ef06f4",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Presentació del protocol de col·laboració institucional per impulsar el projecte de culminació de la Sagrada Família"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-23T05:45:30+00:00",
   "id": "36d76ecfcc77",
   "fuente": "generalitat",
@@ -5104,35 +5134,5 @@
   "hora": "17:30",
   "persona": "José Manuel Albares",
   "titulo": "Interviene en el acto de inauguración de la nueva sede de Casa Asia, en Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "0fb67ea6a663",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "10:30",
-  "persona": "Margarita Robles",
-  "titulo": "Visita el Hospital Central de la Defensa 'Gómez Ulla, Centro Sanitario de Vida y Esperanza', en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "cc037cef10d8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "11:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene un encuentro con los caballeros y damas cadetes, con motivo del acto de Jura o Promesa de la Bandera, en la Academia Central de la Defensa, en Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "dba788c0c716",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "13:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside el acto de imposición de condecoraciones al personal perteneciente a la brigada internacional BRILIB XLV tras completar su misión en este país, en el Cuartel General de Tierra, en Madrid."
  }
 ]
