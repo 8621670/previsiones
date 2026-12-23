@@ -1,6 +1,206 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "bd2b86355b0a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-24",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El presidente del Gobierno en funciones, Pedro Sánchez, mantiene una videoconferencia con las unidades españolas en misiones humanitarias y de paz en el exterior. Asisten la ministra de Defensa y el Jefe del Estado Mayor de la Defensa (JEMAD)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "f08018fe5c0b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-24",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Discurso de Nochebuena del rey Felipe VI"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "159699e4c902",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-24",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Recepción de Olentzero y Mari Domingi a los niños y niñas de Vitoria en la Casa Consistorial. Por la tarde, el desfile, a las 18:00 desde la plaza Bilbao. Ayuntamiento"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "ad26f14c8992",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-24",
+  "hora": "11:45",
+  "persona": "",
+  "titulo": "El alcalde de Madrid, José Luis Martínez-Almeida, visita varias instalaciones municipales para felicitar la Navidad a los trabajadores que desarrollarán sus labores durante la Nochebuena. CISEM (C/Rufino Blanco, 2)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "0d4ae29fe540",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-24",
+  "hora": "12:45",
+  "persona": "",
+  "titulo": "El presidente de Castilla-La Mancha, Emiliano García-Page, asiste a las tradicionales migas de Nochebuena. Paseo Poeta Federico García Lorca, 9"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "5cbafa054e3c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-24",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Pamplona recibe a Olentzero en el tradicional desfile que cada 24 de diciembre recorre las calles de la ciudad. Calle Iturralde y Suit"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "987c8520a666",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-24",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Mensajeros de la Paz organiza su tradicional Cena de Nochebuena Solidaria, que este año se celebra de manera simultánea en Casa de América y la Iglesia de San Antón"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "0a98674f5284",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "07:30",
+  "persona": "Elma Saiz",
+  "titulo": "Participa en el reparto del desayuno solidario del Padre Ángel, en la Iglesia de San Antón, en Madrid."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "511c86964d23",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Elma Saiz",
+  "titulo": "Defiende, ante la Diputación Permanente del Congreso, el Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "122f91ee95ff",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Yolanda Díaz",
+  "titulo": "Defiende, ante la Diputación Permanente del Congreso, el Real Decreto-ley , de 24 de noviembre, por el que se modifican el texto"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "99826551bf9b",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "10:00",
+  "persona": "Margarita Robles",
+  "titulo": "Mantiene una reunión con el embajador de la República de Corea, Soosuk Lim, en la sede del Ministerio."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "e8dd97d281e5",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "Arcadi España",
+  "titulo": "Defiende, ante la Diputación Permanente del Congreso, el Real Decreto-ley, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica; y el Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "3fe3d02759a7",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "11:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Preside, junto al ministro de Política Territorial y Memoria Democrática en funciones y la ministra de Igualdad en funciones, el acto de homenaje a las supervivientes y víctimas del Patronato de Protección a la Mujer, en la sede del Ministerio."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "9abebdd8610e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "11:30",
+  "persona": "Margarita Robles",
+  "titulo": "Visita el Centro Nacional de Inteligencia (CNI), en Madrid."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "e2d81d59c920",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "13:00",
+  "persona": "Margarita Robles",
+  "titulo": "Preside la entrega de los Premios Artísticos y Literarios 2026, en la sede del Ministerio."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "ee10811a2f45",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "17:00",
+  "persona": "Félix Bolaños",
+  "titulo": "Participa, junto al ministro de Asuntos Exteriores, Unión Europea y Cooperación, en la reunión para el traspaso de poderes, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "86bd9b14ff3f",
+  "fuente": "moncloa",
+  "fecha": "2026-12-22",
+  "hora": "18:30",
+  "persona": "Carlos Cuerpo",
+  "titulo": "Participa en la reunión para el traspaso de poderes, en el Complejo de la Moncloa."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "3b536276501e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Congreso, junto al ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones; la ministra de Defensa en funciones; el ministro de Hacienda en funciones; la ministra de Educación, Formación Profesional y Deportes en funciones; la ministra de Vivienda y Agenda Urbana en funciones; la ministra de Igualdad en funciones, y la ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno en funciones."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "995a69b25792",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Senado."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T21:33:30+00:00",
+  "id": "930dc970dd37",
+  "fuente": "moncloa",
+  "fecha": "2026-12-24",
+  "hora": "09:00",
+  "persona": "Pedro Sánchez",
+  "titulo": "Mantiene una videoconferencia con las unidades españolas en misiones humanitarias y de paz en el exterior."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-23T19:45:39+00:00",
   "id": "930dc970dd37",
   "fuente": "moncloa",
@@ -4918,229 +5118,5 @@
    "hora": "09:00",
    "lugar": "Pati Manning (CERC) - Carrer de Montalegre, 7 (Barcelona), Barcelona"
   }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "ebad08cddad4",
-  "fuente": "diba",
-  "fecha": "2026-12-19",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Inauguració de la biblioteca Joana Raspall de Vilafranca del Penedès"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "8ccb40b7319e",
-  "fuente": "diba",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament de Folgueroles",
-  "antes": {
-   "hora": "10:00",
-   "lugar": null
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Ajuntament de Folgueroles"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "f185e1433cff",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Sessió d'Alta SeTDIBA a l'Ajuntament del Brull",
-  "antes": {
-   "hora": "10:00",
-   "lugar": null
-  },
-  "despues": {
-   "hora": "10:00",
-   "lugar": "Ajuntament del Brull"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "c39f040ea8a3",
-  "fuente": "diba",
-  "fecha": "2027-01-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "AG_desembre01_Parlem de"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "200ca4aa3799",
-  "fuente": "diba",
-  "fecha": "2026-12-16",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Quan generar ja no és suficient: optimització de la fotovoltaica municipal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "6ad66cced932",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Els centres de recursos. Un nou repte en la gestió municipal"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "facf19fa896f",
-  "fuente": "diba",
-  "fecha": "2027-02-26",
-  "hora": null,
-  "persona": "",
-  "titulo": "Gestió de les emocions i aprèn a relaxar-te [Manresa]",
-  "antes": {
-   "hora": "10:30",
-   "lugar": "Sala de reunions el Casino Pg. Pere III, 27, Manresa, Manresa"
-  },
-  "despues": {
-   "hora": null,
-   "lugar": "Sala de reunions el Casino Pg. Pere III, 27, Manresa, Manresa"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "2d81996c4b72",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "AG_desembre01_Parlem de"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "640c2f67b4d2",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Salvador Illa",
-  "titulo": "Cerimònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "cac1eedee20a",
-  "fuente": "diba",
-  "fecha": "2026-12-19",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Lluïsa Moret inaugura la biblioteca Joana Raspall de Vilafranca del Penedès"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "640c2f67b4d2",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Salvador Illa",
-  "titulo": "Cerimònia de comiat del fèretre del M. Hble. Sr. Pasqual Maragall i Mira, 127è president de la Generalitat de Catalunya."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "6e505ce2b3ff",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN assisteix a l'assaig general de l'obra 'El Rescat dels Minairons'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "75c4032f7cb7",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "08:30",
-  "persona": "",
-  "titulo": "Reunió de l'expresident de la Generalitat i president de Junts, Carles Puigdemont, amb el grup parlamentari"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "0e7a97b08fc7",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Ple del Parlament de Catalunya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "8e7ccd6dc5b7",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació de la programació del primer semestre de 2027 de la Filmoteca"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "e2841980c011",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Presentació de la temporada d'Arts Escèniques de Primavera i avançament de l'estiu 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "e0870e385f80",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Presentació del programa 2027 del CCCB"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "de5611b76c32",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Presentació dels resultats de les avaluacions del sistema educatiu"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "68033eac112f",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "12:45",
-  "persona": "",
-  "titulo": "Roda de premsa de Junts, ERC, Comuns i CUP amb Amnistia Internacional sobre el judici pel cas de Roger Español"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "299313ee0403",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "Reunió del president de la Generalitat, Salvador Illa, i l'expresident Carles Puigdemont"
  }
 ]
