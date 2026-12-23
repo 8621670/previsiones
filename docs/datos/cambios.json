@@ -1,6 +1,76 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-23T11:37:44+00:00",
+  "id": "faa4e7372b3d",
+  "fuente": "parlament",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència el cònsol general de Polònia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T11:37:44+00:00",
+  "id": "db4517b3d279",
+  "fuente": "parlament",
+  "fecha": "2026-12-23",
+  "hora": "12:30",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep un grup d'estudiants ucraïnesos, acompanyats de la cònsol general d'Ucraïna"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T11:37:44+00:00",
+  "id": "166e263a68d9",
+  "fuente": "parlament",
+  "fecha": "2026-12-23",
+  "hora": "13:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència membres de la junta directiva del Club Natació Terrassa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T11:37:44+00:00",
+  "id": "538ae8f29d22",
+  "fuente": "parlament",
+  "fecha": "2026-12-23",
+  "hora": "19:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, assisteix al concert \"L'última gran festa de l'any\", amb motiu del cent vintè aniversari del Reial Automòbil Club de Catalunya"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T11:37:44+00:00",
+  "id": "ee928a95d945",
+  "fuente": "parlament",
+  "fecha": "2026-12-25",
+  "hora": "10:15",
+  "persona": "",
+  "titulo": "Ofrena floral de la Mesa davant la tomba del president Macià"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T11:37:44+00:00",
+  "id": "7199df891795",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-23",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "L’alcalde Jaume Collboni compareix per explicar les novetats sobre la propera fase de cobertura de la Ronda de Dalt"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T11:37:44+00:00",
+  "id": "fad2de4283c8",
+  "fuente": "parlament",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Josep Rull",
+  "titulo": "El president, Josep Rull, rep en audiència el cònsol general de Polònia, Maciej Bernatowicz"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-23T09:39:28+00:00",
   "id": "fad2de4283c8",
   "fuente": "parlament",
@@ -5064,75 +5134,5 @@
   "hora": "19:00",
   "persona": "",
   "titulo": "Presa de possessió de fra Octavi Vilà com a arquebisbe de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "787d4a202c0f",
-  "fuente": "pp",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, interviene en la sesión de control al Govern en el Pleno del Parlamento catalán."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "7c17d9d64fa3",
-  "fuente": "pp",
-  "fecha": "2026-12-17",
-  "hora": "09:30",
-  "persona": "Javier De Andrés",
-  "titulo": "El presidente del PP del País Vasco, Javier De Andrés, pregunta al Lehendakari sobre el balance del año."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "2354b70f803d",
-  "fuente": "pp",
-  "fecha": "2026-12-17",
-  "hora": "20:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, asiste al pregón y concierto de la Fundación Siglo Futuro y Ayuntamiento de Guadalajara."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "395bdf1e4a39",
-  "fuente": "pp",
-  "fecha": "2026-12-17",
-  "hora": "20:30",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP, Álvaro Queipo, asiste al tradicional encuentro de Navidad del PP de Avilés"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "694d9b8145fc",
-  "fuente": "pp",
-  "fecha": "2026-12-17",
-  "hora": "22:00",
-  "persona": "",
-  "titulo": "Paco Núñez asiste al encuentro navideño del PP de Guadalajara."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "74f9cc0db939",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside la reunión del Comité de Asesoramiento Técnico del Sistema Ferroviario para abordar el Plan de Acción del Sistema Ferroviario, en la sede del Ministerio de Transportes y Movilidad Sostenible."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-17T21:34:47+00:00",
-  "id": "a766f43c2853",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "17:30",
-  "persona": "José Manuel Albares",
-  "titulo": "Interviene en el acto de inauguración de la nueva sede de Casa Asia, en Barcelona."
  }
 ]
