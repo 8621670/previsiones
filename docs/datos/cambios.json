@@ -1,5 +1,43 @@
 [
  {
+  "tipo": "modificacion",
+  "momento": "2026-12-23T15:44:00+00:00",
+  "id": "68951c9c0851",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-23",
+  "hora": "22:15",
+  "persona": "",
+  "titulo": "es entrevistado en el programa informativo `El Mirador de Andalucía´, de Canal Sur Radio",
+  "antes": {
+   "hora": "22:15",
+   "lugar": null
+  },
+  "despues": {
+   "hora": "22:15",
+   "lugar": null
+  }
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-23T15:44:00+00:00",
+  "id": "c164003fe770",
+  "fuente": "psoe_senado",
+  "fecha": "2026-12-23",
+  "hora": "22:45",
+  "persona": "Gael Rodríguez Garrido",
+  "titulo": "El senador por Girona, Gael Rodríguez Garrido, es entrevistado por Xavier Fortes en `La noche en 24 horas¨, de TVE"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-23T15:44:00+00:00",
+  "id": "119d0044841c",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Plenari del Consell Municipal. Desembre de 2026"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-23T11:37:44+00:00",
   "id": "faa4e7372b3d",
@@ -5104,35 +5142,5 @@
   "hora": "17:00",
   "persona": "",
   "titulo": "Acte d'inauguració de la nova seu de Casa Àsia amb la participació de l'alcalde de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "b5b392f7c040",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "18:30",
-  "persona": "",
-  "titulo": "Recepció institucional a Carles Puigdemont a la Diputació"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "d4feb542018a",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Rebuda institucional a Carles Puigdemont i salutació des del balcó de l'Ajuntament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "15663456347c",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Presa de possessió de fra Octavi Vilà com a arquebisbe de Barcelona"
  }
 ]
