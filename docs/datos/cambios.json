@@ -1,5 +1,15 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-23T19:45:39+00:00",
+  "id": "930dc970dd37",
+  "fuente": "moncloa",
+  "fecha": "2026-12-24",
+  "hora": "09:00",
+  "persona": "Pedro Sánchez",
+  "titulo": "Mantiene una videoconferencia con las unidades españolas en misiones humanitarias y de paz en el exterior."
+ },
+ {
   "tipo": "modificacion",
   "momento": "2026-12-23T15:44:00+00:00",
   "id": "68951c9c0851",
@@ -5132,15 +5142,5 @@
   "hora": "14:00",
   "persona": "",
   "titulo": "Reunió del president de la Generalitat, Salvador Illa, i l'expresident Carles Puigdemont"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T05:36:51+00:00",
-  "id": "0510b66ea128",
-  "fuente": "acn",
-  "fecha": "2026-12-18",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Acte d'inauguració de la nova seu de Casa Àsia amb la participació de l'alcalde de Barcelona"
  }
 ]
