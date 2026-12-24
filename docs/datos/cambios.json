@@ -1,6 +1,86 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "7ae96d1d0735",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": null,
+  "persona": "",
+  "titulo": "El portavoz del PSOE en el Senado, Juan Espadas, valora el discurso de Navidad del rey Felipe VI"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "776c38a2c22e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": "08:25",
+  "persona": "",
+  "titulo": "El expresidente catalán Carles Puigdemont atiende a los medios tras participar en la tradicional ofrenda floral de Junts per Catalunya a la tumba del expresidente de la Generalitat Francesc Macià en el Cementerio de Montjuïc. Via Sant Jaume-Via Santíssima Trinitat (Cementerio de Montjuïc)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "cf0d3168be61",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El presidente de ERC, Oriol Junqueras, atiende a los medios tras participar en la ofrenda floral a la tumba del expresidente catalán Francesc Macià, en el 93.º aniversario de su muerte. Cementerio de Montjuïc"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "28b8586e76b1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": "10:15",
+  "persona": "",
+  "titulo": "El presidente del Parlamento de Cataluña, Josep Rull, encabeza la tradicional ofrenda floral ante la tumba del expresidente de la Generalitat republicana Francesc Macià, fallecido el día de Navidad de 1933. Plaça de la Fe (Cementerio de Montjuïc)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "208200645011",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El coordinador federal de Izquierda Unida, Antonio Maíllo, valora el mensaje navideño del jefe del Estado, el rey Felipe VI. Jardines de la Agricultura"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "6c892a0ddc94",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La tradicional Carrera del Pavo para bicicletas sin cadena cumple 91 ediciones en Segovia en el Día de Navidad"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "25db9245c047",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Celebración del 'Kontxapuzón Navideño', el baño solidario en la playa de La Concha organizado por el Club Deportivo Fortuna en beneficio de Agipad, la asociación guipuzcoana de prevención del abuso de las drogas. Playa de La Concha"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T21:33:49+00:00",
+  "id": "0db2c90f734c",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-25",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El Ayuntamiento de Sant Antoni de Portmany recupera la travesía navideña de natación, la tradicional Copa de Nadal Illa d’Eivissa, que alcanza su XV edición, en colaboración con el Club Natació Sant Josep. Club Nàutic de Sant Antoni"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-24T09:47:33+00:00",
   "id": "7cda511ca5ac",
   "fuente": "generalitat",
@@ -5006,85 +5086,5 @@
   "hora": "12:00",
   "persona": "Ernest Urtasun",
   "titulo": "Preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "52c280adf22b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "20b52b82f163",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside el concierto de Navidad a cargo de la Unidad de Música de la Agrupación de Infantería de Marina de Madrid y del Coro Infantil del Colegio de Huérfanos de la Armada, en el Cuartel General de la Armada, en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "449711e0df32",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:30",
-  "persona": "Milagros Tolón",
-  "titulo": "Entrega los Premios de la Alianza STEAM 2026, en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "ae7cddb91bf8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "15b8d91d6517",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "13:30",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside la reunión del Consejo Asesor de Asuntos Económicos, en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "24e6bee1efe7",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "14:00",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a SS.MM. los Reyes, que visitan el Gastronomy Open Ecosystem del Basque Culinary Center, en Donostia / San Sebastián."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "2fb9b5fc86c3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "14:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Asiste al almuerzo de Navidad de la Confederación Canaria de Empresarios, en el Hotel Santa Catalina, en Las Palmas de Gran Canaria."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "4b71e37eb2c3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "16:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Participa en la reunión para el traspaso de poderes junto al director de gabinete del presidente del Gobierno en funciones, Diego Rubio, en el Complejo de la Moncloa."
  }
 ]
