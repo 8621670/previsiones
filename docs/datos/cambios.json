@@ -1,5 +1,215 @@
 [
  {
+  "tipo": "recuperacion",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "3b536276501e",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "José Manuel Albares",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Congreso, junto al ministro de la Presidencia, Justicia y Relaciones con las Cortes en funciones; la ministra de Defensa en funciones; el ministro de Hacienda en funciones; la ministra de Educación, Formación Profesional y Deportes en funciones; la ministra de Vivienda y Agenda Urbana en funciones; la ministra de Igualdad en funciones, y la ministra de Inclusión, Seguridad Social y Migraciones y portavoz del Gobierno en funciones."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "995a69b25792",
+  "fuente": "moncloa",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Ángel Víctor Torres",
+  "titulo": "Asiste a la Sesión Constitutiva de la XVI Legislatura de las Cortes Generales, en el Senado."
+ },
+ {
+  "tipo": "recuperacion",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "930dc970dd37",
+  "fuente": "moncloa",
+  "fecha": "2026-12-24",
+  "hora": "09:00",
+  "persona": "Pedro Sánchez",
+  "titulo": "Mantiene una videoconferencia con las unidades españolas en misiones humanitarias y de paz en el exterior."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "f14f83cd9aa4",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "Salvador Illa",
+  "titulo": "Presentació del protocol de col·laboració institucional per impulsar la culminació de la Sagrada Família."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "c13105dcfd81",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "Salvador Illa",
+  "titulo": "Trobada amb professionals catalans d'organismes internacionals."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "60becc6f9de8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "18:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió amb el Sindicat de Llogateres."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "6f58449c8b5b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque compareix a la Comissió de Territori i Habitatge del Parlament ."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "83cda6d30d09",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "Albert Dalmau",
+  "titulo": "El conseller Dalmau visita la reobertura del pont de Sant Josep de la Ràpita, reconstruït després dels aiguats de fa un any."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "428f9c6b5472",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler signa els convenis del torn d'ofici i de foment de l'ús del català amb el president/a del Consell de l'Advocacia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "1655ce43f9e6",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "12:30",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch assisteix a l'actuació de nadales ucraïneses 'Nadal amb Ucraïna'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "e5aa2f92d5d0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "15:20",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque inaugura la nova deixalleria de Miami Platja."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "d078388f0cb9",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb Agricultura sobre l'arrendament de finques del banc de terres"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "7de85e37f7ce",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista a la presidenta del grup parlamentari dels Comuns, Jéssica Albiach"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "c6439fa1d329",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'Agència Catalana de l'Aigua (ACA) actualitza l'estat dels rius i rieres amb risc d'inundació"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "bd7f9260cb57",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb el grup amateur de teatre La Teca de Cambrils, que compleix seixanta anys"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "c150b9ba618f",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "L'ACN visita un mercat municipal de Barcelona per saber com van les últimes vendes abans dels àpats de Nadal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "19c915ec979a",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb botiguers i comerciants de Manresa per conèixer com evolucionen les compres d'última hora"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "cd80c76e0129",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Minut de silenci per les tres víctimes mortals en l'accident d'un helicòpter a la Bonaigua"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "34211eff4647",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "La consellera de Territori, Sílvia Paneque, presenta millores en dues línies de bus que connecten Girona i la Costa Brava"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "f712560ec345",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "13:30",
+  "persona": "",
+  "titulo": "Assaig general del Cant de la Sibil·la a la Catedral de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T05:47:19+00:00",
+  "id": "ccc47eac0f47",
+  "fuente": "acn",
+  "fecha": "2026-12-24",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "Discurs del rei Felip VI amb motiu de la Nit de Nadal"
+ },
+ {
   "tipo": "alta",
   "momento": "2026-12-23T21:33:30+00:00",
   "id": "bd2b86355b0a",
@@ -4876,247 +5086,5 @@
   "hora": "17:30",
   "persona": "José Manuel Albares",
   "titulo": "Interviene en el acto de inauguración de la nueva sede de Casa Asia, en Barcelona."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T11:33:19+00:00",
-  "id": "875eed7ea722",
-  "fuente": "parlament",
-  "fecha": "2026-12-18",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Minut de silenci en record de la darrera víctima de violència masclista",
-  "antes": {
-   "hora": "12:00",
-   "lugar": "(En acabar el ple al migdia), Façana del Palau del Parlament"
-  },
-  "despues": {
-   "hora": "12:00",
-   "lugar": "(En acabar la sessió plenària al migdia), Façana del Palau del Parlament"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T09:34:56+00:00",
-  "id": "74f9cc0db939",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside la reunión del Comité de Asesoramiento Técnico del Sistema Ferroviario para abordar el Plan de Acción del Sistema Ferroviario, en la sede del Ministerio de Transportes y Movilidad Sostenible.",
-  "antes": {
-   "hora": "09:30",
-   "lugar": "la sede del Ministerio de Transportes y Movilidad Sostenible"
-  },
-  "despues": {
-   "hora": "09:30",
-   "lugar": "la sede del Ministerio de Transportes y Movilidad Sostenible"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T09:34:56+00:00",
-  "id": "875eed7ea722",
-  "fuente": "parlament",
-  "fecha": "2026-12-18",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Minut de silenci en record de la darrera víctima de violència masclista"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T09:34:56+00:00",
-  "id": "43cc117145cc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "18:30",
-  "persona": "Núria Parlon",
-  "titulo": "La consellera Parlon assisteix al XVII Guardó al Mèrit del Voluntariat 2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "b89446ab3d2d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Salvador Illa",
-  "titulo": "Ple del Parlament."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "29103ef97626",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "14:00",
-  "persona": "Salvador Illa",
-  "titulo": "Reunió amb l'expresident Carles Puigdemont."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "077f32090278",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "17:00",
-  "persona": "Salvador Illa",
-  "titulo": "Inauguració de la nova seu de Casa Asia."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "56de6774e92a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "Salvador Illa",
-  "titulo": "Presa de possessió del nou arquebisbe de Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "0554a121b24c",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Govern respon preguntes orals al Ple del Parlament."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "7871d39a1773",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "11:00",
-  "persona": "Núria Montserrat",
-  "titulo": "Les conselleres Montserrat i Pané encapçalen una jornada sobre teràpies avançades."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "f7088a460a4c",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "12:30",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó clou la presentació dels resultats de les avaluacions educatives."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "9ff3a866bbee",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "12:30",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch intervé en la reunió del Consell d'Acció Exterior i de Relacions amb la Unió Europea."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "5cae39046090",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "Sílvia Paneque i Sureda",
-  "titulo": "La consellera Paneque visita l'emplaçament de la futura potabilitzadora de Montcada i Reixac."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "237f491a9c7b",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El conseller Vila participa en el lliurament del Premi Agustí Juandó i Royo."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "d91d7f7b254a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix a la presentació de l'acord de col·laboració entre el Club Natació Sabadell i les federacions catalana i espanyola de natació."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "ac22c8a341c8",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "16:00",
-  "persona": "Raúl Moreno",
-  "titulo": "El conseller Moreno i la consellera Paneque inauguren la Residència Sant Daniel."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "43cc117145cc",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "18:30",
-  "persona": "Núria Parlon",
-  "titulo": "La consellera Parlon assisteix al XVII Guardó al Mèrit del Voluntariat 2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "3da2e0282930",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "18:30",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix al lliurament del Guardó Princesa de Girona als Valors de Joves Esportistes 2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "4306203b924f",
-  "fuente": "generalitat",
-  "fecha": "2026-12-17",
-  "hora": "18:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque participa en la presentació del llibre 'La Plaça de Catalunya, connexió urbana sobre l'Onyar'."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "b24b81a51afe",
-  "fuente": "diba",
-  "fecha": "2026-12-15",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "(Acte anul·lat) Presentació de l'estudi de l'Estructura Empresarial de la província de Barcelona",
-  "antes": {
-   "hora": "12:00",
-   "lugar": "Barcelona"
-  },
-  "despues": {
-   "hora": "12:00",
-   "lugar": "Sala de Premsa de Can Serra, seu central de la Diputació de Barcelona (Rambla de Catalunya, 126) de Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T07:58:02+00:00",
-  "id": "0e7785aaa0f1",
-  "fuente": "diba",
-  "fecha": "2027-02-18",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Dones artistes a Catalunya. Aproximació històrica crítica i marc conceptual per a la seva exposició",
-  "antes": {
-   "hora": "09:00",
-   "lugar": "Barcelona"
-  },
-  "despues": {
-   "hora": "09:00",
-   "lugar": "Pati Manning (CERC) - Carrer de Montalegre, 7 (Barcelona), Barcelona"
-  }
  }
 ]
