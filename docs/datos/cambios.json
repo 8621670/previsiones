@@ -1,5 +1,125 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "7cda511ca5ac",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "12:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque presenta diverses millores en dues línies de bus que connecten Girona i la Costa Brava."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "cbcc7ca28af4",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "13:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a l'assaig del Cant de la Sibil·la."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "c100d3113aa5",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "17:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a la missa de Nadal al Centre Penitenciari de Lledoners."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "7255a2c405c0",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-25",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Albert Batlle assisteix a l’ofrena floral a la tomba del president de la Generalitat de Catalunya, Francesc Macià"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "f14f83cd9aa4",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "persona": "Salvador Illa",
+  "titulo": "Presentació del protocol de col·laboració institucional per impulsar la culminació de la Sagrada Família."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "6f58449c8b5b",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "10:00",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque compareix a la Comissió de Territori i Habitatge del Parlament ."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "83cda6d30d09",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "Albert Dalmau",
+  "titulo": "El conseller Dalmau visita la reobertura del pont de Sant Josep de la Ràpita, reconstruït després dels aiguats de fa un any."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "428f9c6b5472",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler signa els convenis del torn d'ofici i de foment de l'ús del català amb el president/a del Consell de l'Advocacia."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "c13105dcfd81",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "11:00",
+  "persona": "Salvador Illa",
+  "titulo": "Trobada amb professionals catalans d'organismes internacionals."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "1655ce43f9e6",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "12:30",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch assisteix a l'actuació de nadales ucraïneses 'Nadal amb Ucraïna'."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "e5aa2f92d5d0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "15:20",
+  "persona": "Sílvia Paneque i Sureda",
+  "titulo": "La consellera Paneque inaugura la nova deixalleria de Miami Platja."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-24T09:47:33+00:00",
+  "id": "60becc6f9de8",
+  "fuente": "generalitat",
+  "fecha": "2026-12-23",
+  "hora": "18:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió amb el Sindicat de Llogateres."
+ },
+ {
   "tipo": "recuperacion",
   "momento": "2026-12-24T05:47:19+00:00",
   "id": "3b536276501e",
@@ -4966,125 +5086,5 @@
   "hora": "16:00",
   "persona": "Félix Bolaños",
   "titulo": "Participa en la reunión para el traspaso de poderes junto al director de gabinete del presidente del Gobierno en funciones, Diego Rubio, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "594e59f36bcd",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "18:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene una reunión con el jefe de Estado Mayor del Ejército del Aire y del Espacio, general del aire Francisco Braco Carbó, en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "17dced7eaf5e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "Luis Planas",
-  "titulo": "Asiste al coloquio '50 aniversario abogados de Atocha', en el Ateneo de Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "aa4ff54076e4",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Asiste a la Gala de Navidad 2026, en el Teatro Real de Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "e9a90869e6d8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "09:00",
-  "persona": "Elma Saiz",
-  "titulo": "Es entrevistada en el programa 'Las Mañanas de RNE'."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "74f9cc0db939",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside la reunión del Comité de Asesoramiento Técnico del Sistema Ferroviario para abordar el Plan de Acción del Sistema Ferroviario, en la sede del Ministerio de Transportes y Movilidad Sostenible."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "252d7ae6b79a",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "Mónica García",
-  "titulo": "Participa en la apertura del 70º aniversario de la Sociedad Española de Medicina y Seguridad del Trabajo (SEMST), en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "0fb67ea6a663",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "10:30",
-  "persona": "Margarita Robles",
-  "titulo": "Visita el Hospital Central de la Defensa 'Gómez Ulla, Centro Sanitario de Vida y Esperanza', en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "cc037cef10d8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "11:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene un encuentro con los caballeros y damas cadetes, con motivo del acto de Jura o Promesa de la Bandera, en la Academia Central de la Defensa, en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "d649a3c7e611",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "12:30",
-  "persona": "Óscar López",
-  "titulo": "Es entrevistado en el programa 'El Pulso', de La Séptima."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "dba788c0c716",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "13:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside el acto de imposición de condecoraciones al personal perteneciente a la brigada internacional BRILIB XLV tras completar su misión en este país, en el Cuartel General de Tierra, en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "3e3cc07c6bcd",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "13:40",
-  "persona": "Elma Saiz",
-  "titulo": "Es entrevistada en el programa 'Al Rojo Vivo', de La Sexta."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "a766f43c2853",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "17:30",
-  "persona": "José Manuel Albares",
-  "titulo": "Interviene en el acto de inauguración de la nueva sede de Casa Asia, en Barcelona."
  }
 ]
