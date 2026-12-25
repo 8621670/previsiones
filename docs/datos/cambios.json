@@ -1,6 +1,126 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "7068d0ec1375",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El secretario general del PSOE en la Región de Murcia, Francisco Lucas Ayala, hace declaraciones a los medios antes de visitar la 42ª Muestra de Artesanía de Navidad de la Región de Murcia. Esquina de la plaza de Santa Ana con la Gran Vía Alfonso X el Sabio y 'streaming' en las redes sociales del PSOE"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "554d75c40e43",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Concentración en apoyo a Cuba. Plaza de lo Fueros"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "d10c14ba855a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "El secretario general del PSOE de Castilla y León, Carlos Martínez, atiende a la prensa antes de participar en la Nochenueva. Plaza de la Marina"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "e4495694edaa",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "El presidente de la Generalitat de Cataluña, Salvador Illa, ofrece el tradicional mensaje institucional con motivo de las fiestas de Navidad y Sant Esteve, desde el Palau de la Generalitat. Palau de la Generalitat. Emisión en TV3 y Catalunya Ràdio"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "ca2e2b159ddb",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Visita a la residencia de tiempo libre de Panxón dentro del programa 'Xuntos polo Nadal' del presidente de la Xunta, Alfonso Rueda. Panxón. Rúa Casadoura, 2"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "82a54b0d18f1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El colectivo Mujeres de Negro contra la guerra se manifiesta para que las mujeres afganas \"no caigan en el olvido\". Plaza de Zocodover"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "263ae23e66fa",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Feria Valencia celebra el certamen Joc & Rol, destinado a los aficionados a los juegos de mesa y de rol. Feria Valencia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "3a034fe89a84",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Rock en familia presenta ‘Descubriendo a Extremoduro’, con una banda en directo que reproducirá fielmente la esencia y el sonido del grupo liderado por el recientemente desaparecido Robe Iniesta pero con divertidas adaptaciones para todos los públicos de los versos más controvertidos de sus canciones. Teatro de las Esquinas"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "ffa1b18ff79d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Constelaciones, lluvias de estrellas y auroras boreales iluminarán la Navidad en Conde Duque como parte de la programación diseñada por el Área de Cultura, Turismo y Deporte del Ayuntamiento de Madrid. Patio central de Conde Duque"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "6e47cb87147f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "La cantante Luz Casal presenta su último trabajo, \"Me voy a permitir\", en el que repasa cuatro décadas de música. Baluarte"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "b8a858f835af",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-26",
+  "hora": "20:00",
+  "persona": "",
+  "titulo": "El cómico tinerfeño Darío López presenta su espectáculo 'Medio totufo', dentro de la programación navideña de la Fundación CajaCanarias. Espacio Cultural Cajacanarias"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T20:28:14+00:00",
+  "id": "57ee98ec7134",
+  "fuente": "psoe_general",
+  "fecha": "2026-12-26",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El secretario general del PSOE en la Región de Murcia, Francisco Lucas Ayala, realizará declaraciones a los medios antes de visitar la 42ª Muestra de Artesanía de Navidad de la Región de Murcia. Le acompañará el portavoz del Grupo Municipal Socialista en el Ayuntamiento de Murcia, Ginés Ruiz. Murcia. Esquina de la plaza de Santa Ana con la Gran Vía Alfonso X el Sabio. Por satélite y en el canal del PSOE en Youtube"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-25T07:57:23+00:00",
   "id": "c7b4fcab2ace",
   "fuente": "generalitat",
@@ -4966,125 +5086,5 @@
   "hora": "12:00",
   "persona": "Ernest Urtasun",
   "titulo": "Preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "05bd42e91d1f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Ana Redondo",
-  "titulo": "Asiste, por vía telemática, a la X reunión del pleno del Consejo Nacional de Protección Civil (CNPC)."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "a42f12f5c1cf",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Elma Saiz",
-  "titulo": "Asiste al desayuno informativo del presidente de CIDOB y Alto Representante de la Unión Europea para Asuntos Exteriores y Política de Seguridad y vicepresidente de la Comisión Europea Josep Borrell, organizado por Fórum Europa, en el The Palace Hotel Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "ae7cddb91bf8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "13:00",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a SS.MM. los Reyes, que visitan las instalaciones de Albaola Itsas Kultur Faktoria, y la nao San Juan, ballenero vasco del siglo XVI, en Pasai San Pedro (Gipuzkoa)."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "24e6bee1efe7",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "14:00",
-  "persona": "Elma Saiz",
-  "titulo": "Acompaña a SS.MM. los Reyes, que visitan el Gastronomy Open Ecosystem del Basque Culinary Center, en Donostia / San Sebastián."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "74f9cc0db939",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside la reunión del Comité de Asesoramiento Técnico del Sistema Ferroviario para abordar el Plan de Acción del Sistema Ferroviario, en la sede del Ministerio de Transportes y Movilidad Sostenible."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "a766f43c2853",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "17:30",
-  "persona": "José Manuel Albares",
-  "titulo": "Interviene en el acto de inauguración de la nueva sede de Casa Asia, en Barcelona."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "0fb67ea6a663",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "10:30",
-  "persona": "Margarita Robles",
-  "titulo": "Visita el Hospital Central de la Defensa 'Gómez Ulla, Centro Sanitario de Vida y Esperanza', en Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "cc037cef10d8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "11:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene un encuentro con los caballeros y damas cadetes, con motivo del acto de Jura o Promesa de la Bandera, en la Academia Central de la Defensa, en Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "dba788c0c716",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "13:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside el acto de imposición de condecoraciones al personal perteneciente a la brigada internacional BRILIB XLV tras completar su misión en este país, en el Cuartel General de Tierra, en Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "252d7ae6b79a",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "10:00",
-  "persona": "Mónica García",
-  "titulo": "Participa en la apertura del 70º aniversario de la Sociedad Española de Medicina y Seguridad del Trabajo (SEMST), en la sede del Ministerio."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "e9a90869e6d8",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "09:00",
-  "persona": "Elma Saiz",
-  "titulo": "Es entrevistada en el programa 'Las Mañanas de RNE'."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "3e3cc07c6bcd",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "13:40",
-  "persona": "Elma Saiz",
-  "titulo": "Es entrevistada en el programa 'Al Rojo Vivo', de La Sexta."
  }
 ]
