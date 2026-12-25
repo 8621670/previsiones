@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-25T07:57:23+00:00",
+  "id": "c7b4fcab2ace",
+  "fuente": "generalitat",
+  "fecha": "2026-12-24",
+  "hora": "10:00",
+  "persona": "Salvador Illa",
+  "titulo": "Ofrena floral davant la tomba del president Macià."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-25T07:57:23+00:00",
+  "id": "1e9d61283d8a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-24",
+  "hora": "12:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque presenta diverses millores en dues línies de bus que connecten Girona i la Costa Brava."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-25T07:57:23+00:00",
+  "id": "db34ff42cdfa",
+  "fuente": "generalitat",
+  "fecha": "2026-12-24",
+  "hora": "13:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a l'assaig del Cant de la Sibil·la."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-25T07:57:23+00:00",
+  "id": "b7c333d8c3f1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-24",
+  "hora": "17:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a la missa de Nadal al Centre Penitenciari de Lledoners."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-25T05:49:01+00:00",
   "id": "1e9d61283d8a",
   "fuente": "generalitat",
@@ -5046,45 +5086,5 @@
   "hora": "13:40",
   "persona": "Elma Saiz",
   "titulo": "Es entrevistada en el programa 'Al Rojo Vivo', de La Sexta."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "d649a3c7e611",
-  "fuente": "moncloa",
-  "fecha": "2026-12-18",
-  "hora": "12:30",
-  "persona": "Óscar López",
-  "titulo": "Es entrevistado en el programa 'El Pulso', de La Séptima."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "28ce5fe14f40",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Raquel Gil participa en l’acte “20 Anys de Prou Feminicidis” de la Plataforma Unitària Contra les Violències de Gènere"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "509a4b10ad8b",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Laia Bonet presideix la sessió plenària del Pacte per la Mobilitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "bc24fe8a9d32",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Maria Eugènia Gay assisteix al Canta Gran! el concert de  les persones grans de Barcelona a les portes de Nadal"
  }
 ]
