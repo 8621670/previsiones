@@ -1,6 +1,106 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "1e9d61283d8a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-24",
+  "hora": "12:30",
+  "persona": "Sílvia Paneque",
+  "titulo": "La consellera Paneque presenta diverses millores en dues línies de bus que connecten Girona i la Costa Brava."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "db34ff42cdfa",
+  "fuente": "generalitat",
+  "fecha": "2026-12-24",
+  "hora": "13:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a l'assaig del Cant de la Sibil·la."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "b7c333d8c3f1",
+  "fuente": "generalitat",
+  "fecha": "2026-12-24",
+  "hora": "17:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a la missa de Nadal al Centre Penitenciari de Lledoners."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "006b017c0c5b",
+  "fuente": "acn",
+  "fecha": "2026-12-25",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN explica el Projecte Dol a un institut de Torelló"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "c8fbfa11a91f",
+  "fuente": "acn",
+  "fecha": "2026-12-25",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista Jordi Matas i Imma Travesa, el matrimoni de Blanes que cada any crea un pessebre monumental a Can Bruno"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "966e081edcc6",
+  "fuente": "acn",
+  "fecha": "2026-12-25",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L’ACN entrevista la nova presidenta de la DO Cava, Marta Vidal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "f2c67533d892",
+  "fuente": "acn",
+  "fecha": "2026-12-25",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb l'Associació contra l'Anorèxia i la Bulímia sobre les dificultats que poden comportar els àpats de Nadal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "7177de272594",
+  "fuente": "acn",
+  "fecha": "2026-12-25",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L'ACN visita la Biennal d'Art d'Amposta per conèixer les novetats que introdueix el canvi de format d'aquesta edició"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "6308747bd7cc",
+  "fuente": "acn",
+  "fecha": "2026-12-25",
+  "hora": "08:30",
+  "persona": "",
+  "titulo": "Institucions i partits fan ofrenes florals a la tomba del president Francesc Macià al cementiri de Montjuïc amb motiu del 93è aniversari de la seva mort"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-25T05:49:01+00:00",
+  "id": "fd30b13b0e58",
+  "fuente": "acn",
+  "fecha": "2026-12-25",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Acte convocat per la Iniciativa Popular Salvem Cal Macià-Casa Vallmanya amb motiu del 93è aniversari de la mort del president Francesc Macià"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-24T21:33:49+00:00",
   "id": "7ae96d1d0735",
   "fuente": "infobae_efe",
@@ -4986,105 +5086,5 @@
   "hora": "18:00",
   "persona": "",
   "titulo": "Maria Eugènia Gay assisteix al Canta Gran! el concert de  les persones grans de Barcelona a les portes de Nadal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "b4cd01fba4b8",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L’alcalde participa en l’acte de signatura de l’Acord de país per a l’abordatge del sensellarisme"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "a42f12f5c1cf",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Elma Saiz",
-  "titulo": "Asiste al desayuno informativo del presidente de CIDOB y Alto Representante de la Unión Europea para Asuntos Exteriores y Política de Seguridad y vicepresidente de la Comisión Europea Josep Borrell, organizado por Fórum Europa, en el The Palace Hotel Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "1c55fb1e107e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Preside la 26º Reunión de Seguimiento de Mercados Energéticos, en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "05bd42e91d1f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Ana Redondo",
-  "titulo": "Asiste, por vía telemática, a la X reunión del pleno del Consejo Nacional de Protección Civil (CNPC)."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "9d866ee84062",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste a la ceremonia de despedida del féretro de Pasqual Maragall del Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "69e73ed38016",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Asiste a la reunión del Patronato de la Fundación Biodiversidad, en la sede de la institución, en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "ec09fec52b6d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside el Pleno del Consejo Superior de Estadística, en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "f9cada252f4f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene una reunión con el Teniente General José María Millán Martínez, director general del Centro de Sistemas y Tecnologías de la Información y las Comunicaciones (CESTIC), en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "f0974b4edf43",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "11:30",
-  "persona": "Margarita Robles",
-  "titulo": "Preside la segunda parte de la reunión del Consejo Superior de la Armada (CSA), en el Cuartel General de la Armada, en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T13:46:14+00:00",
-  "id": "17d3ce03ca84",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27."
  }
 ]
