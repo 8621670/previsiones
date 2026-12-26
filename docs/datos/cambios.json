@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-26T18:01:37+00:00",
+  "id": "1afd7cb6b84a",
+  "fuente": "psoe_general",
+  "fecha": "2026-12-27",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La secretaria general de los socialistas en València, candidata a la Alcaldía y diputada, Pilar Bernabé, realizará declaraciones a los medios en València. Plaza de Patraix"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-26T00:52:55+00:00",
   "id": "59c71a961193",
   "fuente": "generalitat",
@@ -5076,15 +5086,5 @@
   "hora": "10:00",
   "persona": "Sara Aagesen",
   "titulo": "Asiste a la reunión del Patronato de la Fundación Biodiversidad, en la sede de la institución, en Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "aa4ff54076e4",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Asiste a la Gala de Navidad 2026, en el Teatro Real de Madrid."
  }
 ]
