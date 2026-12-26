@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T00:52:55+00:00",
+ "generado": "2026-12-26T11:30:52+00:00",
  "total": 3025,
  "actos": [
   {
@@ -61157,7 +61157,7 @@
    "id": "776c38a2c22e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61198,7 +61198,7 @@
    "id": "cf0d3168be61",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -61302,7 +61302,7 @@
    "id": "28b8586e76b1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61324,7 +61324,7 @@
    "id": "208200645011",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61346,7 +61346,7 @@
    "id": "6c892a0ddc94",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61368,7 +61368,7 @@
    "id": "25db9245c047",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61390,7 +61390,7 @@
    "id": "0db2c90f734c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61412,7 +61412,7 @@
    "id": "7ae96d1d0735",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-24T21:33:49+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61429,9 +61429,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "95f1702a3204",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61448,9 +61448,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "b16e8cb8d75f",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61467,9 +61467,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "5345eccc7154",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61486,9 +61486,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "144524be68c0",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61505,9 +61505,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "a4c9956bd2a0",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61524,9 +61524,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "5dccad63f056",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61548,7 +61548,7 @@
    "id": "ca2e2b159ddb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61570,7 +61570,7 @@
    "id": "263ae23e66fa",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "psoe_general",
@@ -61591,7 +61591,7 @@
    "id": "57ee98ec7134",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61613,7 +61613,7 @@
    "id": "7068d0ec1375",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61630,9 +61630,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "ad0b4511ab3e",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61654,7 +61654,7 @@
    "id": "82a54b0d18f1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61676,7 +61676,7 @@
    "id": "554d75c40e43",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61698,7 +61698,7 @@
    "id": "d10c14ba855a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61720,7 +61720,7 @@
    "id": "3a034fe89a84",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61737,9 +61737,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "cb4394aa5982",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61761,7 +61761,7 @@
    "id": "ffa1b18ff79d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61778,9 +61778,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "39b3ddd7eb19",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61802,7 +61802,7 @@
    "id": "6e47cb87147f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61824,7 +61824,7 @@
    "id": "b8a858f835af",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -61846,7 +61846,7 @@
    "id": "e4495694edaa",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-25T20:28:14+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "acn",
@@ -61863,9 +61863,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "dbd7aa40754f",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-26T00:52:55+00:00",
-   "visto_ultima_vez": "2026-12-26T00:52:55+00:00"
+   "visto_ultima_vez": "2026-12-26T11:30:52+00:00"
   },
   {
    "fuente": "diba",
