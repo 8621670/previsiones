@@ -1,6 +1,116 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "59c71a961193",
+  "fuente": "generalitat",
+  "fecha": "2026-12-25",
+  "hora": "10:00",
+  "persona": "Salvador Illa",
+  "titulo": "Ofrena floral davant la tomba del president Macià."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "144524be68c0",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita les obres d'adequació del nou local de la Fundació Arrels Sant Ignasi"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "5345eccc7154",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN analitza l'evolució del consum de vi i cervesa en el primer quart de segle"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "95f1702a3204",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb entitats sobre l'adopció d'animals de companyia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "b16e8cb8d75f",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "Segona entrega de l'entrevista de la presidenta dels Comuns al Parlament, Jéssica Albiach, a l'ACN"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "a4c9956bd2a0",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb la Federació Territorial de Caça de Girona sobre els cursos per poder abatre porcs senglars de nit i controlar-ne la població"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "5dccad63f056",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb els responsables del Museu del Pessebre de Catalunya sobre la seva situació actual"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "ad0b4511ab3e",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "L'entitat Som Sostre organitza un dinar i fa cagar el tió perquè les persones que viuen al carrer comparteixin temps i conversa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "39b3ddd7eb19",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "La Cobla Lluïsos de Taradell celebra 150 anys amb un repte inèdit, interpretar un obra sencera de Beethoven"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "cb4394aa5982",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Concert de Sant Esteve al Palau de la Música"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T00:52:55+00:00",
+  "id": "dbd7aa40754f",
+  "fuente": "acn",
+  "fecha": "2026-12-26",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "El president de la Generalitat, Salvador Illa, pronuncia el missatge institucional amb motiu de les festes de Nadal i Sant Esteve"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-25T20:28:14+00:00",
   "id": "7068d0ec1375",
   "fuente": "infobae_efe",
@@ -4976,115 +5086,5 @@
   "hora": "19:00",
   "persona": "Sara Aagesen",
   "titulo": "Asiste a la Gala de Navidad 2026, en el Teatro Real de Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "52c280adf22b",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Preside la reunión de la Comisión General de Secretarios de Estado y Subsecretarios, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "4b71e37eb2c3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "16:00",
-  "persona": "Félix Bolaños",
-  "titulo": "Participa en la reunión para el traspaso de poderes junto al director de gabinete del presidente del Gobierno en funciones, Diego Rubio, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "f9cada252f4f",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene una reunión con el Teniente General José María Millán Martínez, director general del Centro de Sistemas y Tecnologías de la Información y las Comunicaciones (CESTIC), en la sede del Ministerio."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "f0974b4edf43",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "11:30",
-  "persona": "Margarita Robles",
-  "titulo": "Preside la segunda parte de la reunión del Consejo Superior de la Armada (CSA), en el Cuartel General de la Armada, en Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "20b52b82f163",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Margarita Robles",
-  "titulo": "Preside el concierto de Navidad a cargo de la Unidad de Música de la Agrupación de Infantería de Marina de Madrid y del Coro Infantil del Colegio de Huérfanos de la Armada, en el Cuartel General de la Armada, en Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "594e59f36bcd",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "18:30",
-  "persona": "Margarita Robles",
-  "titulo": "Mantiene una reunión con el jefe de Estado Mayor del Ejército del Aire y del Espacio, general del aire Francisco Braco Carbó, en la sede del Ministerio."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "449711e0df32",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:30",
-  "persona": "Milagros Tolón",
-  "titulo": "Entrega los Premios de la Alianza STEAM 2026, en la sede del Ministerio."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "9d866ee84062",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Jordi Hereu",
-  "titulo": "Asiste a la ceremonia de despedida del féretro de Pasqual Maragall del Palau de la Generalitat, en Barcelona."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "17dced7eaf5e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "persona": "Luis Planas",
-  "titulo": "Asiste al coloquio '50 aniversario. Abogados de Atocha', en el Ateneo de Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "2fb9b5fc86c3",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "14:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Asiste al almuerzo de Navidad de la Confederación Canaria de Empresarios, en el Hotel Santa Catalina, en Las Palmas de Gran Canaria."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "17d3ce03ca84",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "12:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Preside, por vía telemática, el Pleno de la Comisión Nacional para la Conmemoración del Centenario de la Generación del 27."
  }
 ]
