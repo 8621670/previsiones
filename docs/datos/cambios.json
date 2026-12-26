@@ -1,6 +1,46 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-26T22:41:50+00:00",
+  "id": "c09b90ac9dd6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-27",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Los papanoeles invaden las calles de Vigo, primero con una carrera popular y, por la tarde (16 horas) con los moteros. Rúa da Pedra Seixa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T22:41:50+00:00",
+  "id": "0fc1ffaed102",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-27",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "We The Free Asturias y Asturies Antitaurina convocan una concentración contra el uso de animales en las cabalgatas de Reyes. Plaza del Ayuntamiento de Oviedo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T22:41:50+00:00",
+  "id": "f9ed5d735efe",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-27",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Pase gráfico del ensayo de la obra 'Gernika Anabasa', una obra escénica musical creada con motivo del 90 aniversario del bombardeo de Gernika que se cumple en 2027. Sede del Coro Easo. Paseo doctor Marañón, 20,"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-26T22:41:50+00:00",
+  "id": "c49bf66ffaf4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-27",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "Carlos Núñez, considerado uno de los mejores gaiteros del mundo, ofrece un concierto en el que recuerda su disco 'Santiago', 30 años después de lograr el Grammy, y acompañado por Kevin Conneff, miembro de The Chieftains. Teatro de las Esquinas"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-26T18:01:37+00:00",
   "id": "1afd7cb6b84a",
   "fuente": "psoe_general",
@@ -5046,45 +5086,5 @@
   "hora": "17:00",
   "persona": "",
   "titulo": "Jaume Collboni participa a la inauguració de la nova seu de Casa Àsia"
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "ec09fec52b6d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside el Pleno del Consejo Superior de Estadística, en la sede del Ministerio."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "15b8d91d6517",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "13:30",
-  "persona": "Carlos Cuerpo",
-  "titulo": "Preside la reunión del Consejo Asesor de Asuntos Económicos, en la sede del Ministerio."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "1c55fb1e107e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "09:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Preside la 26º Reunión de Seguimiento de Mercados Energéticos, en la sede del Ministerio."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-18T15:36:13+00:00",
-  "id": "69e73ed38016",
-  "fuente": "moncloa",
-  "fecha": "2026-12-17",
-  "hora": "10:00",
-  "persona": "Sara Aagesen",
-  "titulo": "Asiste a la reunión del Patronato de la Fundación Biodiversidad, en la sede de la institución, en Madrid."
  }
 ]
