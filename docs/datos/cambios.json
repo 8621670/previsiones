@@ -1,6 +1,206 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "656def854974",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "El rey recibe a Cristina Ibarrola, de UPN, en la primera de las audiencias dentro de la ronda de consultas para proponer un candidato a la Presidencia del Gobierno Palacio de la Zarzuela"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "cdbcbe52d647",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El rey recibe a Cristina Valido en audiencia dentro de la ronda de consultas con las formaciones políticas antes de proponer un candidato a la Presidencia del Gobierno. Palacio de la Zarzuela"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "987c08509789",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Rueda de prensa de los cuatro activistas absueltos tras ser juzgados por irrumpir durante la contrarreloj de La Vuelta a España, el 11 de septiembre de 2025 en Valladolid, para protestar por la participación del equipo ciclista Israel Premier Tech. La Comunera (Calle/ Sinagoga, s/n)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "4f514488a6f2",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "El rey recibe a Teodoro Claret Sosa, de Municipalistas Primero Canarias, dentro de la ronda de consultas antes de proponer candidato a presidente del Gobierno Palacio de la Zarzuela"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "de13f93c9632",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "El rey recibe a Maribel Vaquero, de EAJ-PNV, dentro de la ronda de consultas antes de proponer candidato a presidente del Gobierno Palacio de la Zarzuela"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "9f6e3cf4d827",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "16:30",
+  "persona": "",
+  "titulo": "El rey recibe a Águeda Micó, de Compromís Front Valencià, dentro de la ronda de consultas antes de proponer candidato a presidente de Gobierno Palacio de la Zarzuela"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "e3b90bc0e533",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "El rey recibe a Ada Colau, de Frente Amplio, dentro de la ronda de consultas antes de proponer candidato a presidente del Gobierno Palacio de la Zarzuela"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "9e0ae2ce5ae7",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "El Comité Cívico pro-Palestina, del que forma parte Gernika-Palestina, convoca una movilización para denunciar el genocidio y poner de manifiesto la pasividad de la comunidad internacional. Plaza Circular Bilbao"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "92d11bd3b17d",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "21:30",
+  "persona": "",
+  "titulo": "Estreno del documental \"Luis Rodríguez Figueroa: Caminando sobre el alambre\", dirigido por Raúl Jiménez Pastor, que reconstruye la trayectoria del abogado, escritor y diputado republicano tinerfeño desaparecido tras el golpe militar de 1936 y la historia del exilio de sus hijos, que huyeron de la represión franquista y lograron llegar a Colombia tras atravesar el Atlántico en una goleta. Teatro Leal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "15d96c15368e",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Los trabajadores de Tubos Reunidos de la planta de Trapagaran se reúnen en una asamblea general para debatir sobre las dos propuestas presentadas por esa fábrica exclusivamente: la de la vasca Tubacex y la de la india Welspun. Tubos Reunidos"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "e09453ad83b6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El Banco de España publica los datos de morosidad de las entidades de crédito españolas en el mes de octubre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "342f736ce12f",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "El Instituto Vasco de Estadística (Eustat) publica el índice de comercio en grandes superficies y cadenas de alimentación correspondiente a noviembre de 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "e52a6e27ac47",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "La Jefatura Superior de Policía de Madrid presenta el dispositivo especial de seguridad para las campanadas de fin de año Puerta del Sol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "9ba1222a55d0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "09:30",
+  "persona": "",
+  "titulo": "Comisión de Asuntos Generales e Institucionales, de la Unión Europea y Derechos Humanos de la Asamblea Regional para elaborar el informe sobre las enmiendas presentadas por los grupos a la reforma de la ley del Mar Menor. Asamblea Regional"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "e5cf0fa2abea",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Atención a los medios para explicar el caso de Olivia, de 22 meses y que sufre una discinesia ciliar primaria. Hospital Vall d'Hebron"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "d341eb92938b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Catedral de Santiago presenta la ceremonia de apertura de la Puerta Santa, que tendrá lugar el 31 de diciembre y que dará inicio al Año Santo Compostelano 2027, así como el martillo ceremonial con el que el arzobispo golpeará tres veces la puerta antes de proceder a abrirla. Sala Capitular de la Catedral, acceso por Platerías"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "ca6b126886fd",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "El niño Daniel Agüero López, de 9 años, protagoniza este Día de los Santos Inocentes la tradición navideña del Obispillo, y recorrerá las calles de Burgos a lomos de un caballo blanco, con mitra y báculo, antes de dirigir desde la Casa Consistorial su mensaje de Navidad"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "577bcdceae7a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-28",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Presentación del libro 'Todas las noches, todas las ciudades', de Dolores Redondo. La escritora, ganadora del Premio Planeta en 2016, conversará con el periodista César Coca. Bidebarrieta Kulturgunea"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "f13c31976177",
+  "fuente": "psoe_general",
+  "fecha": "2026-12-28",
+  "hora": "09:50",
+  "persona": "",
+  "titulo": "Entrevista en ‘La Hora de La 1’"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T22:51:23+00:00",
+  "id": "18531bd13c22",
+  "fuente": "psoe_general",
+  "fecha": "2026-12-28",
+  "hora": "12:30",
+  "persona": "",
+  "titulo": "Entrevista en ‘El Pulso’ en La Séptima"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-27T11:38:26+00:00",
   "id": "a5879159b46c",
   "fuente": "generalitat",
@@ -4846,205 +5046,5 @@
   "hora": "14:00",
   "persona": "Álvaro Queipo",
   "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la tradicional comida de Navidad del PP de Llanes."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "8c0a61ad4873",
-  "fuente": "pp",
-  "fecha": "2026-12-18",
-  "hora": "14:00",
-  "persona": "Alfonso Fernández Mañueco",
-  "titulo": "El presidente del PP de Castilla y León, Alfonso Fernández Mañueco, participa en la tradicional comida de Navidad del PP de Salamanca, junto al presidente del PP provincial, Carlos García Carbayo y afiliados de la provincia salmantina."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "18c72c6c0e11",
-  "fuente": "pp",
-  "fecha": "2026-12-18",
-  "hora": "14:00",
-  "persona": "Jaime de los Santos",
-  "titulo": "El vicesecretario de Educación e Igualdad del PP, Jaime de los Santos, asiste a un encuentro con afiliados y simpatizantes del PP de Lanzarote."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "87882125d7f3",
-  "fuente": "pp",
-  "fecha": "2026-12-18",
-  "hora": "20:30",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del PP de Cataluña, Alejandro Fernández, mantiene un encuentro navideño con los vecinos de Roda de Berà."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "e884038214e0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El PSC celebra un consejo nacional en el que homenajeará al exalcalde de Barcelona y expresidente catalán Pasqual Maragall y se aprobarán las candidaturas de más de un centenar de alcaldables para las próximas elecciones municipales. Teatre Sagarra de Santa Coloma de Gramenet (carrer del President Companys, 27)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "e4a77be081a9",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "La vicesecretaria de regeneración institucional del PP, Cuca Gamarra, participa en la comida de Navidad que organiza el PP de Álava. Hotel Ciudad de Vitoria"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "4ab0a16da8e7",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "14:00",
-  "persona": "",
-  "titulo": "El presidente del PP de Castilla y León, Alfonso Fernández Mañueco, participa en la tradicional comida de Navidad del PP de Salamanca, junto al presidente provincial del partido, Carlos García Carbayo Hotel Corona Sol"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "f3080269919d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Representantes del ámbito de la cultura, el deporte o la música comparecen en una rueda de prensa para mostrar su apoyo a la manifestación convocada por Sare el 9 de enero en Bilbao en apoyo a los presos de ETA. Miramón (edificio central)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "fa6b550f899c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Una entidad vecinal organiza una marcha por el municipio cántabro de Villaescusa para mostrar y reivindicar que no se construya en esa zona el proyecto del centro de datos Altamira. Senda Verde de la Ría de Solía"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "e20dba69cf1d",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "10:45",
-  "persona": "",
-  "titulo": "La plataforma Stop Desahucios ofrece una rueda de prensa para pedir al posible Gobierno central de PP y Vox que no derogue el denominado 'Decreto Maricarmen' ni la legislación actual en materia de vivienda. Quiosco del Boulevard"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "ea2498916b76",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "El secretario de Estado de Memoria Democrática, Fernando Martínez, hará entrega de los restos de dos víctimas de la Guerra de España exhumadas del Valle de Cuelgamuros (Madrid), Hilario Martín Intxaurrondo y Ángel Omar Olaeta, a sus familiares. Subdelegación del Gobierno en Bizkaia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "637da523a871",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Los vecinos del edificio del barrio de Campanar de València que sufrió un incendio el 22 de febrero de 2023, en el que perecieron 10 personas, reciben las llaves de sus viviendas una vez finalizada la reforma integral del inmueble. C/ Rafael Alberti, 2"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "ad7fe5a81865",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "La Red Estatal de Apoyo No Olvidar la DANA celebra la segunda edición de sus premios, con más de 60 nominados y con la asistencia del coreógrafo Nacho Duato y el director de teatro Lluís Pasqual, entre otros, para entregar los galardones. C/ Literato Azorín, 13"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "9b4643aa438c",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "La basílica de la Sagrada Familia celebra la Navidad con un programa que incluye un evento de luz y música en la fachada del Nacimiento acompañado por una narración para descubrir el significado de los diferentes grupos escultóricos, que se estrena este sábado. Sagrada Familia"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "1c3af40feb96",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": null,
-  "persona": "",
-  "titulo": "Ceremonia de entrega de la 32ª edición de los Premios Forqué, impulsados por la Entidad de Gestión de Derechos de los Productores Audiovisuales (Egeda), con los que comienza la temporada de premios de cine y televisión en España. Palacio Municipal Ifema de Madrid"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "7650d71399c0",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "El actor Antonio Dechent recibe el Premio Asecan de Honor 2026 en el marco de los 39 Premios Asecan del Audiovisual Andaluz Real Fábrica de Artillería de Sevilla"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "497fc9fdd019",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "19:30",
-  "persona": "",
-  "titulo": "Pase fotográfico previo al concierto benéfico Así Canta Nuestra Tierra en Navidad, organizado por la Fundación Cajasol con Pastora Soler y la Banda Municipal de Sevilla. Los medios gráficos pueden tomar imágenes de las dos primeras canciones del espectáculo, que comienza a las 20.00 horas. Teatro de la Maestranza"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "6c281bc5e875",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "El cantaor Diego 'El Gigala' presenta en Zaragoza su espectáculo \"Aura\". Palacio de Congresos de Zaragoza"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "051ef5676fe4",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "21:00",
-  "persona": "",
-  "titulo": "Los Sabandeños ofrecen un concierto en Valle San Lorenzo como cierre de las actuaciones musicales del mercado \"Sabor y Comercio por Navidad\", organizado por el Ayuntamiento de Arona para fomentar el comercio y la restauración local durante las fiestas navideñas. Plaza de Valle San Lorenzo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "6b32ae5516d1",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "La cantante Rosana intenta reunir desde su isla natal, Lanzarote, a más de 25.000 personas cantando al unísono en diferentes ciudades del mundo su villancico 'En Navidad'. Plaza de Las Palmas y Recova Municipal"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "54ce30f329c6",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "El cantante Litus y la Perinké Big Band llevan a las canciones de Fito, Bunbury, Robe y Rosendo en El Rincón del Jazz. Auditorio Alfredo Kraus"
  }
 ]
