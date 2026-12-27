@@ -1,6 +1,106 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "a5879159b46c",
+  "fuente": "generalitat",
+  "fecha": "2026-12-26",
+  "hora": "11:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix a la missa de Nadal al Centre Penitenciari de Dones."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "acbbcf978ef0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-26",
+  "hora": "21:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix al partit de la lliga ACB de bàsquet entre el FC Barcelona i el Reial Madrid."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "a347896a956f",
+  "fuente": "acn",
+  "fecha": "2026-12-27",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb els Mossos d'Esquadra sobre el grup de policia comunitària que treballa a l'ABP Pla d'Urgell - Garrigues"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "fb5d91f0cfa4",
+  "fuente": "acn",
+  "fecha": "2026-12-27",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista els autors del còmic 'Princesa', Anna Miracle i David Acevedo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "3ba90d779dcb",
+  "fuente": "acn",
+  "fecha": "2026-12-27",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN analitza amb experts els ciberatacs a sistemes de pagament i bancaris"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "818f76c8e710",
+  "fuente": "acn",
+  "fecha": "2026-12-27",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita la Unitat Trànsit de Girona, que acompanya persones cap al gènere sentit, amb motiu dels cinc anys de la posada en marxa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "f37f0dbbb630",
+  "fuente": "acn",
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "L'ACN visita el Saló de la Infància"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "f829b712caba",
+  "fuente": "acn",
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Sant Cugat presenta la restauració de la Creu del Terme"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "50b28e4ec6ee",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-28",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Jaume Collboni inaugura el primer hub públic de recàrrega ultraràpida de la ciutat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-27T11:38:26+00:00",
+  "id": "2db6656a07b0",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-28",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Marta Villanueva visita la Fàbrica de Joguines dels Reis d’Orient"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-26T22:41:50+00:00",
   "id": "c09b90ac9dd6",
   "fuente": "infobae_efe",
@@ -4946,145 +5046,5 @@
   "hora": "21:30",
   "persona": "",
   "titulo": "El cantante Litus y la Perinké Big Band llevan a las canciones de Fito, Bunbury, Robe y Rosendo en El Rincón del Jazz. Auditorio Alfredo Kraus"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "0598547f4898",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "«Buscando la Luz», el espectáculo con el que La Trova celebra la XXIII edición de su Concierto de Navidad, se pone en escena en Las Palmas de Gran Canaria Trasera del parque Santa Catalina"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "cd67fd5f2e47",
-  "fuente": "infobae_efe",
-  "fecha": "2026-12-19",
-  "hora": "21:30",
-  "persona": "",
-  "titulo": "Concierto de Macaco en el Mercado de Navidad de Costa Teguise (Lanzarote)"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "a0bad837e9aa",
-  "fuente": "diba",
-  "fecha": "2027-01-21",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Jornada d'habitatge",
-  "antes": {
-   "hora": "09:30",
-   "lugar": "Barcelona"
-  },
-  "despues": {
-   "hora": "09:30",
-   "lugar": "Carrer Badajoz, 49-51. 08005 - Barcelona, Barcelona"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T21:31:22+00:00",
-  "id": "684ddf19933b",
-  "fuente": "diba",
-  "fecha": "2027-02-15",
-  "hora": null,
-  "persona": "",
-  "titulo": "Activitat 20270215",
-  "antes": {
-   "hora": null,
-   "lugar": null
-  },
-  "despues": {
-   "hora": null,
-   "lugar": "Barcelona"
-  }
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T19:40:27+00:00",
-  "id": "408dbab8739e",
-  "fuente": "psoe_general",
-  "fecha": "2026-12-19",
-  "hora": "11:30",
-  "persona": "Salvador Illa",
-  "titulo": "El primer secretari del PSC y president de la Generalitat de Catalunya, Salvador Illa, interviene en el Consell Nacional del PSC. Santa Coloma de Gramanet. Teatro Sagarra. (C/ del President Companys, 27). Con satélite y por el canal del PSOE en Youtube"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-18T17:25:23+00:00",
-  "id": "14baf4a8a62a",
-  "fuente": "parlament",
-  "fecha": "2026-12-19",
-  "hora": "19:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, assisteix al concert «Un Quart de Banda», amb motiu del 25è aniversari de la Banda de Terrassa"
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T17:25:23+00:00",
-  "id": "509a4b10ad8b",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Laia Bonet presideix la sessió plenària del Pacte per la Mobilitat",
-  "antes": {
-   "hora": "17:30",
-   "lugar": "(Saló de Cròniques, Ajuntament de Barcelona)"
-  },
-  "despues": {
-   "hora": "17:30",
-   "lugar": "(Saló de Cròniques, Ajuntament de Barcelona)"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T17:25:23+00:00",
-  "id": "28ce5fe14f40",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "17:30",
-  "persona": "",
-  "titulo": "Raquel Gil participa en l’acte “20 Anys de Prou Feminicidis” de la Plataforma Unitària Contra les Violències de Gènere",
-  "antes": {
-   "hora": "17:30",
-   "lugar": "(plaça de Sants Jaume)"
-  },
-  "despues": {
-   "hora": "17:30",
-   "lugar": "(plaça de Sants Jaume)"
-  }
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-18T17:25:23+00:00",
-  "id": "bc24fe8a9d32",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Maria Eugènia Gay assisteix al Canta Gran! el concert de  les persones grans de Barcelona a les portes de Nadal",
-  "antes": {
-   "hora": "18:00",
-   "lugar": "(L’Auditori de Barcelona, sala 1 – Pau Casals, c/ Lepant, 150)"
-  },
-  "despues": {
-   "hora": "18:00",
-   "lugar": "(L’Auditori de Barcelona, sala 1 – Pau Casals, c/ Lepant, 150)"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-18T17:25:23+00:00",
-  "id": "e81bc4b76a6f",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-18",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Jaume Collboni participa a la inauguració de la nova seu de Casa Àsia"
  }
 ]
