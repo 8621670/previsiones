@@ -1,6 +1,186 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "55995e4a7c35",
+  "fuente": "generalitat",
+  "fecha": "2026-12-27",
+  "hora": "11:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió amb el president d'Òmnium Cultural."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "e016460b3eff",
+  "fuente": "generalitat",
+  "fecha": "2026-12-27",
+  "hora": "17:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió amb l'alcalde de Santa Eugènia de Berga."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "53365ef25e1e",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista els responsables del nou rentador de llana de Tagamanent"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "c246642ee707",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "04:30",
+  "persona": "",
+  "titulo": "L'ACN entrevista la productora barcelonina que ha liderat el retorn de 'Les tres bessones'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "25359d57f123",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "06:00",
+  "persona": "",
+  "titulo": "L'ACN publica el resum de l'any 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "0ae52e05b2b3",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Ronda de consultes del rei Felip VI amb els partits del Congrés"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "4db1bd69d2b8",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "L’alcalde de Barcelona, Jaume Collboni, inaugura el primer hub públic de recàrrega ultraràpida"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "89f80832d184",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Atenció als mitjans de responsables de l'Hospital de la Vall d'Hebron sobre el CSUR"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "cf91906ef781",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La CUP informa sobre la interposició d'una denúncia a Antifrau per presumptes irregularitats a la residència municipal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "1356665b2b42",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "15:30",
+  "persona": "",
+  "titulo": "Girona celebra la primera edició de 'La gran innocentada'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "37344df3565b",
+  "fuente": "acn",
+  "fecha": "2026-12-28",
+  "hora": "20:30",
+  "persona": "",
+  "titulo": "Concert de comiat de Love of Lesbian"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "d7ae67d61ed9",
+  "fuente": "pp",
+  "fecha": "2026-12-27",
+  "hora": "09:30",
+  "persona": "Álvaro Queipo",
+  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, participa en el Pleno de debate sobre el Proyecto de Ley del Principado de Asturias de Presupuestos Generales para 2027."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "a1b4a48bbb7e",
+  "fuente": "pp",
+  "fecha": "2026-12-27",
+  "hora": "11:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, visita comercios tradicionales de la localidad."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "e55ebbbaaed5",
+  "fuente": "pp",
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "persona": "Sergio Sayas",
+  "titulo": "El presidente del PP de Navarra, Sergio Sayas, se reúne con la Junta Local de Funes."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "8c61a1a455b7",
+  "fuente": "pp",
+  "fecha": "2026-12-27",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "Sayas visita las localidades de Lodosa y Medavia."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "702935cf48ed",
+  "fuente": "pp",
+  "fecha": "2026-12-27",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Queipo asiste al acto Amar Asturias. Oviedo Edition, organizado por la Cámara de Comercio de Oviedo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "1e80877015f2",
+  "fuente": "pp",
+  "fecha": "2026-12-27",
+  "hora": "20:00",
+  "persona": "Alfonso Rueda",
+  "titulo": "El presidente del PPdeG, Alfonso Rueda, participa en el pincho de Navidad del PP de la provincia de Pontevedra."
+ },
+ {
+  "tipo": "baja",
+  "momento": "2026-12-28T13:49:06+00:00",
+  "id": "50b28e4ec6ee",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-28",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Jaume Collboni inaugura el primer hub públic de recàrrega ultraràpida de la ciutat"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-27T22:51:23+00:00",
   "id": "656def854974",
   "fuente": "infobae_efe",
@@ -4866,185 +5046,5 @@
   "hora": "18:00",
   "persona": "Salvador Illa",
   "titulo": "Inauguració de la biblioteca Joana Raspall."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "6e24a5f20d75",
-  "fuente": "generalitat",
-  "fecha": "2026-12-18",
-  "hora": "10:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque visita l'inici de les obres de condicionament d'un nou tram de l'Eix de Comiols."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "63a26b3b396c",
-  "fuente": "generalitat",
-  "fecha": "2026-12-18",
-  "hora": "11:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler, la consellera Montserrat i el conseller Duch assisteixen a l'eucaristia d'inici del ministeri episcopal del nou Arquebisbe de Barcelona."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "c7fe94f9b235",
-  "fuente": "generalitat",
-  "fecha": "2026-12-18",
-  "hora": "11:00",
-  "persona": "Esther Niubó",
-  "titulo": "La consellera Niubó signa el conveni per a la construcció del nou Institut Els Alfacs."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "5ef4bb248c05",
-  "fuente": "generalitat",
-  "fecha": "2026-12-18",
-  "hora": "13:30",
-  "persona": "Sílvia Paneque",
-  "titulo": "La consellera Paneque participa en l'acte de col·locació de la primera pedra de 48 habitatges de lloguer assequible de l'INCASÒL."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "89c7d66586cb",
-  "fuente": "generalitat",
-  "fecha": "2026-12-18",
-  "hora": "16:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig assisteix al programa \"La gran final de El reto Masterchef\"."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "7648b713f079",
-  "fuente": "generalitat",
-  "fecha": "2026-12-18",
-  "hora": "21:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix al partit de futbol FC Barcelona-Reial Societat."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "f4086de8d262",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "07:00",
-  "persona": "",
-  "titulo": "L'Agència de Ciberseguretat de Catalunya explica una nova eina per ajudar la ciutadania a detectar ciberestafes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "cdbf9ab7ee87",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Arrenca la 362a edició de la Fira del Gall"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "c4c000d77332",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "'Bureo’ tradicional al Casal Tortosí"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "dc094e10ea45",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "La basílica de la Sagrada Família acull la missa diocesana d'acció de gràcies per l'inici del ministeri episcopal de fra Ocatvi Vilà, nou arquebisbe de Barcelona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "83103510b7ce",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Consell Nacional del PSC"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "4ca5939b5e15",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Primer dia de la temporada d’esquí a l’estació de Baqueira Beret"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "18ad96da17f1",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "13:30",
-  "persona": "",
-  "titulo": "La consellera Paneque col·loca la primera pedra d'un bloc de lloguer assequible"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "1cc3a319401e",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "L'ACN visita el pessebre vivent de Vilavenut"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "6ea41d62051e",
-  "fuente": "acn",
-  "fecha": "2026-12-19",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "La Sagrada Família il·lumina per Nadal la faça del Naixement"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "cc2e1035a38d",
-  "fuente": "pp",
-  "fecha": "2026-12-18",
-  "hora": "14:00",
-  "persona": "Cuca Gamarra",
-  "titulo": "La vicesecretaria de Regeneración Institucional, Cuca Gamarra, interviene en la comida navideña del PP de Álava junto al presidente del PP Vasco, Javier De Andrés, y el presidente del PP provincial, Iñaki Oyarzábal."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "e984f0e0ae73",
-  "fuente": "pp",
-  "fecha": "2026-12-18",
-  "hora": "14:00",
-  "persona": "Carmen Fúnez",
-  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, interviene en la comida navideña del PP de Argamasilla de Alba. Posteriormente, participará en la del PP de Pozuelo de Calatrava."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-19T05:29:29+00:00",
-  "id": "dc71d84c5afc",
-  "fuente": "pp",
-  "fecha": "2026-12-18",
-  "hora": "14:00",
-  "persona": "Álvaro Queipo",
-  "titulo": "El presidente del PP de Asturias, Álvaro Queipo, asiste a la tradicional comida de Navidad del PP de Llanes."
  }
 ]
