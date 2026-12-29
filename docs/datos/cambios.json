@@ -1,6 +1,206 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "a284c570e8f4",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "Reunión de la Mesa del Senado. Senado"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "65da0ffc82a0",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El secretario general del PSOE de Canarias, Ángel Víctor Torres, reúne a la Comisión Ejecutiva Regional del partido para analizar la situación política tras las elecciones generales. (declaraciones al finalizar). Sede del PSOE, Avenida Juan XXIII, 11, Local 2"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "708635a45932",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "14:15",
+  "persona": "",
+  "titulo": "El presidente de la Xunta, Alfonso Rueda, pronuncia su tradicional mensaje de fin de año"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "fdb5600d0542",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "18:00",
+  "persona": "",
+  "titulo": "Joves d'Esquerra Unida convoca la concentración 'Amb Cuba!', de apoyo a Cuba tras el ataque de Estados Unidos. Frente al Consulado de Estados Unidos en Palma, carrer Porto Pi, 8"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "515a8adff5c1",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "19:00",
+  "persona": "",
+  "titulo": "Manifestación en solidaridad con Cuba organizada por el Movimiento Estatal de Solidaridad con Cuba y los sindicatos CCOO y UGT y apoyada por el PSOE y otras fuerzas de izquierdas. De Atocha hasta la plaza Jacinto Benavente"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "c22fc6df175a",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": null,
+  "persona": "",
+  "titulo": "El Consejo General del Notariado publica su estadística mensual inmobiliaria, que recoge datos de compraventas, hipotecas concedidas y precios de vivienda"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "33fc0efa5948",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "El INE publica el avance del Índice de Precios de Consumo (IPC) de diciembre de 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "cf2b10ec81a3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "18:30",
+  "persona": "",
+  "titulo": "Movilización para pedir la continuidad de Maderas de Llodio y de Tubos Reunidos (Amurrio), dos empresas que dan empleo a cerca de un millar de personas en Aiaraldea. Plaza Juan Urrutia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "0744dd87103b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Intendenta de la Unidad Territorial de la Guardia Urbana de Barcelona en Sarriá-Sant Gervasi, Begoña Alday, informa sobre las actuaciones que se están llevando a cabo en los locales de pública concurrencia en el marco del dispositivo de Navidad, concretamente por la noche de fin de año. Sala Luz de Gas. Muntaner, 246"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "9d78560feab3",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La vicealcaldesa de Madrid y delegada de Seguridad y Emergencias, Inma Sanz, acompañada por el concejal del distrito de Centro, Carlos Segura, visitan el dispositivo especial de seguridad y emergencias que se desplegará con motivo de las uvas y las preúvas. Puerta del Sol, esquina calle Alcalá"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "e52ad2c20e35",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "15:00",
+  "persona": "",
+  "titulo": "Segunda fase de la operación de tráfico de Navidad"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "50cf81fcb06b",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "La protectora de animales El Refugio convoca la XVI edición de la tradicional 'Sanperrestre', en la que cientos de personas transitarán con sus perros por el centro de Madrid y darán las 'CANpanadas'. Plaza de Cibeles de Madrid (Punto de Información Turística)"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "12a6eda52772",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La presidenta del Parlamento, Raquel Arias, ejerce de delegada regia en la Ofrenda de Traslación, ceremonia que recuerda el traslado de los restos del Apóstol Santiago desde el puerto de Jaffa, en Palestina, hasta tierras gallegas. Catedral"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "d2e18f4ab2fd",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "La Denominación de Origen Queso Idiazabal celebra un acto de reconocimiento a las queserías que han logrado premios internacionales durante 2026, en el marco de la Feria Extraordinaria de Navidad de Ordizia. Pórtico del Ayuntamiento"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "08d0ac970752",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "El alcalde de Jabugo, Gilberto Domínguez, y el presidente del Instituto Internacional del Jamón (Interham), Julio Tapiador, presentarán el nombramiento de Jabugo como primera «Capital Española del Jamón» 2027. Ayuntamiento de Jabugo.EFE"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "827fe44c9702",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-30",
+  "hora": "09:00",
+  "persona": "",
+  "titulo": "Es entrevistada en ‘Las mañanas’ de RNE"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "9b3b5b1a3a88",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-30",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Atiende a los medios de comunicación en Pamplona (Navarra) - c/ Carlos III a la altura del Teatro Gayarre"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "ca7eb2a9c764",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-30",
+  "hora": "12:20",
+  "persona": "",
+  "titulo": "Es entrevistada en el programa ‘Mañaneros’ de TVE"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "7c5e98fcd647",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-30",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Es entrevistada en el programa ‘El pulso’ de La Séptima"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T21:47:27+00:00",
+  "id": "cace14041444",
+  "fuente": "psoe_congreso",
+  "fecha": "2026-12-30",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El diputado por Valencia José Muñoz Lladró participa en la tertulia del programa El tiempo justo, en Telecinco"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-29T13:20:26+00:00",
   "id": "9909a046a32a",
   "fuente": "generalitat",
@@ -4846,205 +5046,5 @@
   "hora": "15:30",
   "persona": "",
   "titulo": "Ponència: Proposició de llei de modificació de la Llei 5/2008, del dret de les dones a erradicar la violència masclista"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "8859a2ad2919",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Acte de lliurament del Premi Guillem Agulló 2026"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "2bbbf4241fb8",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "20:00",
-  "persona": "Josep Rull",
-  "titulo": "El president, Josep Rull, fa la cloenda de la gala del 12è Premi Ramon Barnils de Periodisme d'Investigació"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "cf538a0902ac",
-  "fuente": "parlament",
-  "fecha": "2026-12-22",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió d'Esports"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "d3d79a7cd0c3",
-  "fuente": "parlament",
-  "fecha": "2026-12-22",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Mesa del Parlament"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "58c4c725472a",
-  "fuente": "parlament",
-  "fecha": "2026-12-22",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió d'Agricultura, Ramaderia, Pesca i Alimentació"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "e1ea871d428b",
-  "fuente": "parlament",
-  "fecha": "2026-12-22",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió d'Investigació sobre la Infiltració de Policies dels Cossos de l'Estat en els Moviments Socials, Polítics i Populars dels Països Catalans i sobre l'Espionatge amb Programari Espia per part del Regne d'Espanya"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "ba5f0d3b9b54",
-  "fuente": "parlament",
-  "fecha": "2026-12-22",
-  "hora": "15:00",
-  "persona": "",
-  "titulo": "Comissió de Recerca i Universitats"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "a3a5386c3ee3",
-  "fuente": "parlament",
-  "fecha": "2026-12-23",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió de Territori i Habitatge"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "160c1b26e590",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "04:00",
-  "persona": "",
-  "titulo": "L'ACN visita una iniciativa per als usuaris de les residències d'Osona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "95706cd529dc",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "04:30",
-  "persona": "",
-  "titulo": "L'ACN parla amb editors, traductors i llibreters sobre els llibres de Harry Potter en català la mateixa setmana que s'estrena la nova sèrie sobre aquest univers a HBO Max"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "71212ae8c3e2",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Nova jornada de vaga als filtres de seguretat de l'aeroport del Prat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "b0fb6b802807",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "El Museu Diocesà de Barcelona presenta 'Joan Llimona. Mirades presents', l'exposició del centenari de la mort del pintor"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "5bc9c75a8247",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Signatura de l'Acord de país per a l'abordatge del sensellarisme"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "fdf21098ebd4",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Esmorzar de Nadal amb el president de Pimec"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "9ef6aaf1569d",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Presentació de la 20a edició del MUD. Festival Músiques Disperses"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "4608443a3f40",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "El Liceu presenta ‘La Bohème’ de Puccini, que torna per Nadal amb l’estètica de l’estrena de 1896"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "b6c6566d8ff6",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "10:30",
-  "persona": "",
-  "titulo": "Roda de premsa dels comuns per valorar l’actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "cde163f4aa9b",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació del nou Pla Estratègic de Port Tarragona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "b1361ca5cb3e",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "El conseller d'Agricultura, Òscar Ordeig, anuncia un nou ajut al sector del musclo i presenta una campanya de promoció de l'ostra del Delta"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "1c18a6e63aca",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "11:30",
-  "persona": "",
-  "titulo": "Reunió de l'executiva nacional de Junts, presidida presencialment per Carles Puigdemont, per primer cop després de l'exili"
  }
 ]
