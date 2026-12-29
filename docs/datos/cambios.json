@@ -1,6 +1,126 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "9909a046a32a",
+  "fuente": "generalitat",
+  "fecha": "2026-12-28",
+  "hora": "12:00",
+  "persona": "Salvador Illa",
+  "titulo": "Reunió amb el president delegat de la Junta Constructora de la Sagrada Família."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "f228b9316070",
+  "fuente": "generalitat",
+  "fecha": "2026-12-28",
+  "hora": "12:00",
+  "persona": "Ramon Espadaler",
+  "titulo": "El conseller Espadaler assisteix al lliurament de la maqueta de la façana del Naixement al President de la Generalitat."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "d5fa65a60937",
+  "fuente": "generalitat",
+  "fecha": "2026-12-28",
+  "hora": "19:45",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la 14a Gala Estrelles del futbol català."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "ad2a7e995e9f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-28",
+  "hora": "20:15",
+  "persona": "Jaume Duch",
+  "titulo": "El Conseller Duch assisteix a la commemoració dels 150 anys del naixement de Pau Casals."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "8b3dd93f906f",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-30",
+  "hora": "10:00",
+  "persona": "",
+  "titulo": "David Escudé rep els atletes d’elit de la B100 Cursa dels Nassos"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "339d671355b3",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Inspeccions de la Guàrdia Urbana en el marc del dispositiu de Nadal als locals de pública concurrència"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "8e7df3a4a649",
+  "fuente": "pp",
+  "fecha": "2026-12-28",
+  "hora": "09:00",
+  "persona": "Jaime de los Santos",
+  "titulo": "El vicesecretario de Educación e Igualdad, Jaime de los Santos, participa en la tertulia de Espejo Público de Antena 3."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "068df571abeb",
+  "fuente": "pp",
+  "fecha": "2026-12-28",
+  "hora": "12:00",
+  "persona": "Alberto Núñez Feijóo",
+  "titulo": "El presidente del PP, Alberto Núñez Feijóo, es recibido en audiencia por S.M. el Rey en el marco de las consultas con los representantes designados por los grupos políticos con representación parlamentaria."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "9f86f6606b31",
+  "fuente": "pp",
+  "fecha": "2026-12-28",
+  "hora": "12:00",
+  "persona": "Paco Núñez",
+  "titulo": "El presidente del PP-CLM, Paco Núñez, visita la empresa Mazapanes San Telesforo."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "e2eaf39f0291",
+  "fuente": "pp",
+  "fecha": "2026-12-28",
+  "hora": "18:30",
+  "persona": "Sergio Sayas",
+  "titulo": "El presidente del PP de Navarra, Sergio Sayas, preside una reunión con la Junta Local de Tudela."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "e42a631cf832",
+  "fuente": "pp",
+  "fecha": "2026-12-28",
+  "hora": "19:30",
+  "persona": "",
+  "titulo": "Sayas asiste a la copa de fin de año organizada por el PP de Navarra."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-29T13:20:26+00:00",
+  "id": "bc460fe0f2a9",
+  "fuente": "pp",
+  "fecha": "2026-12-28",
+  "hora": "20:30",
+  "persona": "Carmen Fúnez",
+  "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, participa en la copa de Navidad del PP de Almodóvar del Campo junto al presidente local del partido, José Lozano."
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-29T00:07:53+00:00",
   "id": "1c9d0850a910",
   "fuente": "generalitat",
@@ -4926,125 +5046,5 @@
   "hora": "11:30",
   "persona": "",
   "titulo": "Reunió de l'executiva nacional de Junts, presidida presencialment per Carles Puigdemont, per primer cop després de l'exili"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "9e632dfe013e",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Roda de premsa del PSC per valorar l’actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "efb8c4157926",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "12:15",
-  "persona": "",
-  "titulo": "La consellera Paneque presenta el projecte per construir una segona estació d'FGC a Rubí"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "cbcfe966ef06",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "Acte sobre el futur Campus Salut Clínic-UB, amb el president de la Generalitat"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "ff184335e3a4",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "13:00",
-  "persona": "",
-  "titulo": "Roda de premsa de Junts per a valorar l’actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "028c98c1146e",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "17:00",
-  "persona": "",
-  "titulo": "Ple ordinari de desembre de l'Ajuntament de Girona"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "f6f9435d794c",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Rebuda institucional de l'expresident Carles Puigdemont a l'Ajuntament de Sant Julià de Ramis"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "07e57332983c",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "19:00",
-  "persona": "",
-  "titulo": "Aliança Catalana celebra un acte polític de Nadal a Vic amb la participació de Sílvia Orriols"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "00a60fe52a7c",
-  "fuente": "pp",
-  "fecha": "2026-12-20",
-  "hora": "09:30",
-  "persona": "Javier De Andrés",
-  "titulo": "El presidente del PP del País Vasco, Javier De Andrés, participa en el debate sobre los presupuestos de la comunidad autónoma del País Vasco para 2027."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "28ad8f3ed3c8",
-  "fuente": "pp",
-  "fecha": "2026-12-20",
-  "hora": "10:00",
-  "persona": "Paco Núñez",
-  "titulo": "El presidente del PP-CLM, Paco Núñez, visita la localidad."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "5e6212326d2d",
-  "fuente": "pp",
-  "fecha": "2026-12-20",
-  "hora": "13:00",
-  "persona": "Alejandro Fernández",
-  "titulo": "El presidente del Partido Popular de Cataluña, Alejandro Fernández, participa en un encuentro navideño con periodistas."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "e41c99a8636f",
-  "fuente": "pp",
-  "fecha": "2026-12-20",
-  "hora": "19:30",
-  "persona": "Fernando López Miras",
-  "titulo": "El presidente del Partido Popular de la Región de Murcia, Fernando López Miras, preside la reunión de la Junta Directiva Autonómica."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "6ad38cd8bfa1",
-  "fuente": "pp",
-  "fecha": "2026-12-20",
-  "hora": "20:00",
-  "persona": "",
-  "titulo": "Alejandro Fernández interviene en la presentación de la candidata del PP de Sant Cugat, Estrella Salanova."
  }
 ]
