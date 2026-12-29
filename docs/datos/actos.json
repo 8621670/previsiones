@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-28T13:49:06+00:00",
- "total": 3077,
+ "generado": "2026-12-29T00:07:53+00:00",
+ "total": 3121,
  "actos": [
   {
    "fuente": "diba",
@@ -61988,6 +61988,25 @@
   {
    "fuente": "pp",
    "organismo": "Partido Popular",
+   "persona": "Jaime de los Santos",
+   "cargo": "El vicesecretario de Educación e Igualdad",
+   "fecha": "2026-12-27",
+   "titulo": "El vicesecretario de Educación e Igualdad, Jaime de los Santos, participa en la tertulia de Espejo Público de Antena 3.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "09:00",
+   "lugar": null,
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b72a49195236",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
    "persona": "Álvaro Queipo",
    "cargo": "El presidente del PP de Asturias",
    "fecha": "2026-12-27",
@@ -62000,7 +62019,7 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "d7ae67d61ed9",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
   },
@@ -62023,7 +62042,7 @@
    "id": "1afd7cb6b84a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-26T18:01:37+00:00",
-   "visto_ultima_vez": "2026-12-27T22:51:23+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "pp",
@@ -62040,7 +62059,7 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "a1b4a48bbb7e",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
   },
@@ -62063,7 +62082,7 @@
    ],
    "relevante": true,
    "id": "55995e4a7c35",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
   },
@@ -62087,7 +62106,7 @@
    "id": "f9ed5d735efe",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-26T22:41:50+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62109,7 +62128,7 @@
    "id": "c09b90ac9dd6",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-26T22:41:50+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62145,9 +62164,53 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "e55ebbbaaed5",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Alberto Núñez Feijóo",
+   "cargo": "El presidente del PP",
+   "fecha": "2026-12-27",
+   "titulo": "El presidente del PP, Alberto Núñez Feijóo, es recibido en audiencia por S.M. el Rey en el marco de las consultas con los representantes designados por los grupos políticos con representación parlamentaria.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "12:00",
+   "lugar": "Madrid",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [
+    "Alberto Núñez Feijóo"
+   ],
+   "relevante": true,
+   "id": "003da9558ea4",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Salvador Illa",
+   "cargo": "El president de la Generalitat",
+   "fecha": "2026-12-27",
+   "titulo": "Reunió amb el president delegat de la Junta Constructora de la Sagrada Família.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "12:00",
+   "lugar": "Palau de la Generalitat., Barcelona",
+   "notas": [
+    "El president de la Generalitat, Salvador Illa, acompanyat del conseller de Justícia i Qualitat Democràtica, Ramon Espadaler, rebrà el president delegat de la Junta Constructora de la Sagrada Família, Esteve Camps, que li farà lliurament d'una reproducció de la façana del Naixement, en agraïment pel "
+   ],
+   "temas": [],
+   "personas_vigiladas": [
+    "Salvador Illa"
+   ],
+   "relevante": true,
+   "id": "1c9d0850a910",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62169,6 +62232,25 @@
    "visto_ultima_vez": "2026-12-27T22:51:23+00:00"
   },
   {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Paco Núñez",
+   "cargo": "El presidente del PP-CLM",
+   "fecha": "2026-12-27",
+   "titulo": "El presidente del PP-CLM, Paco Núñez, visita la empresa Mazapanes San Telesforo.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "12:00",
+   "lugar": "Toledo",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ac8210cc2ac3",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
    "fuente": "infobae_efe",
    "organismo": "Agencia EFE",
    "persona": "",
@@ -62188,7 +62270,7 @@
    "id": "0fc1ffaed102",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-26T22:41:50+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "pp",
@@ -62205,7 +62287,7 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "8c61a1a455b7",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
   },
@@ -62228,9 +62310,28 @@
    ],
    "relevante": true,
    "id": "e016460b3eff",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Sergio Sayas",
+   "cargo": "El presidente del PP de Navarra",
+   "fecha": "2026-12-27",
+   "titulo": "El presidente del PP de Navarra, Sergio Sayas, preside una reunión con la Junta Local de Tudela.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "18:30",
+   "lugar": "Tudela",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "e37fed559649",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "pp",
@@ -62247,9 +62348,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "702935cf48ed",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-27",
+   "titulo": "Sayas asiste a la copa de fin de año organizada por el PP de Navarra.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "19:30",
+   "lugar": "Tudela",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "9a67bcdc965e",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62271,7 +62391,28 @@
    "id": "c49bf66ffaf4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-26T22:41:50+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Berni Álvarez",
+   "cargo": "El conseller d'Esports",
+   "fecha": "2026-12-27",
+   "titulo": "El conseller Álvarez assisteix a la 14a Gala Estrelles del futbol català.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "19:45",
+   "lugar": "Antiga Fàbrica Estrella Damm (c. Rosselló, 515)., Barcelona",
+   "notas": [
+    "El conseller d'Esports, Berni Álvarez, assistirà a la 14a Gala Estrelles del futbol català."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "e7aaaef89f88",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "pp",
@@ -62288,9 +62429,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "1e80877015f2",
-   "estado": "nuevo",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-28T13:49:06+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+  },
+  {
+   "fuente": "pp",
+   "organismo": "Partido Popular",
+   "persona": "Carmen Fúnez",
+   "cargo": "La vicesecretaria de Sanidad y Política Social",
+   "fecha": "2026-12-27",
+   "titulo": "La vicesecretaria de Sanidad y Política Social, Carmen Fúnez, participa en la copa de Navidad del PP de Almodóvar del Campo junto al presidente local del partido, José Lozano.",
+   "url": "https://www.pp.es/actualidad/agenda/",
+   "hora": "20:30",
+   "lugar": "Almodóvar del Campo",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b6bed5ca679d",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62369,7 +62529,7 @@
    "id": "15d96c15368e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62391,7 +62551,7 @@
    "id": "9ba1222a55d0",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "psoe_general",
@@ -62408,9 +62568,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "f13c31976177",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-27T22:51:23+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62432,7 +62592,7 @@
    "id": "e09453ad83b6",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62454,7 +62614,7 @@
    "id": "342f736ce12f",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -62516,7 +62676,7 @@
    "id": "656def854974",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62538,7 +62698,7 @@
    "id": "e52a6e27ac47",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62579,7 +62739,7 @@
    "id": "e5cf0fa2abea",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62620,7 +62780,7 @@
    "id": "d341eb92938b",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62661,7 +62821,7 @@
    "id": "987c08509789",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62683,7 +62843,7 @@
    "id": "ca6b126886fd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62705,7 +62865,7 @@
    "id": "cdbcbe52d647",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "psoe_general",
@@ -62724,9 +62884,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "18531bd13c22",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-27T22:51:23+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62748,7 +62908,7 @@
    "id": "4f514488a6f2",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62770,7 +62930,7 @@
    "id": "de13f93c9632",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62811,7 +62971,7 @@
    "id": "9f6e3cf4d827",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -62854,7 +63014,7 @@
    "id": "e3b90bc0e533",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62876,7 +63036,7 @@
    "id": "9e0ae2ce5ae7",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -62898,7 +63058,7 @@
    "id": "577bcdceae7a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "acn",
@@ -62939,7 +63099,614 @@
    "id": "92d11bd3b17d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-27T22:51:23+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "L'ACN publica l'última part de l'entrevista amb la presidenta del grup parlamentari dels Comuns, Jéssica Albiach",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "96aebd2a4c3f",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "L'ACN analitza el nombre d'agricultors i ramaders catalans i la seva evolució els darrers anys",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "Girona/Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "de63bf2becee",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "L’Energètica completa la instal·lació de 10.400 plaques solars en nou grans hospitals",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "Sant Joan Despí",
+   "notas": [],
+   "temas": [
+    "energia"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "27b6dbc83220",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "L'ACN entrevista dues de les filles de Roser Capdevila per parlar de la nova adaptació de 'Les tres bessones'",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "71a717127c57",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "La Seguridad Social publica los datos de la nómina de pensiones contributivas",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "09:00",
+   "lugar": "Madrid",
+   "notas": [
+    "ECONOMÍA",
+    "NÓMINA PENSIONES"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "844756725cb1",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Rueda de prensa del presidente de la Autoridad Portuaria de Cartagena, Pedro Pablo Hernández. En el puerto está pendiente el adrizamiento (enderezar) del buque Med Emre, del que ya se han extraído los 7.000 toneladas de gasoil que transportaba. Plaza Héroes de Cavite s/n",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "09:30",
+   "lugar": "Cartagena",
+   "notas": [
+    "ECONOMÍA",
+    "TRANSPORTE MARÍTIMO"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "048455611c17",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El rey recibe al presidente de Vox, Santiago Abascal, dentro de la ronda de consultas para proponer candidato a presidente de Gobierno. Palacio de la Zarzuela",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "10:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "CONSULTAS REY"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b14b077d7124",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El Cercle d’Economia ofereix una roda de premsa per presentar una nota d’opinió davant el nou cicle polític",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "7141f3af3bda",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "La presidenta del Cercle d'Economia, Teresa Garcia-Milà, presenta una nota de opinión sobre el nuevo ciclo político. Provença, 298",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Barcelona",
+   "notas": [
+    "ECONOMÍA",
+    "CERCLE ECONOMIA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "141bfba74cfc",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Pleno extraordinario de la Asamblea Regional de Murcia para debatir y votar la reforma de la ley de recuperación y protección del Mar Menor",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Cartagena (Murcia)",
+   "notas": [
+    "SOCIEDAD",
+    "MAR MENOR"
+   ],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "7c10fdca4b68",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Los colectivos en defensa del Mar Menor se concentran ante la Asamblea Regional para protestar por la `posible modificación de la legislación sobre el Mar Menor",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "10:30",
+   "lugar": "Cartagena (Murcia)",
+   "notas": [
+    "SOCIEDAD",
+    "MAR MENOR"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "97cce6647b86",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Balanç de l’any 2026 de la Fundació Canals d’Urgell",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:30",
+   "lugar": "Mollerussa",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "9d69ea2474f9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "psoe_congreso",
+   "organismo": "PSOE",
+   "persona": "Francina Armengol",
+   "cargo": "La presidenta de la Comisión Gestora del PSOE, vicepresidenta segunda del Congreso y diputada por Illes Balears",
+   "fecha": "2026-12-29",
+   "titulo": "La presidenta de la Comisión Gestora del PSOE, vicepresidenta segunda del Congreso y diputada por Illes Balears, Francina Armengol, acude a la ronda de consultas de S.M. el Rey con los representantes de los grupos políticos con representación parlamentaria. En el Palacio de la Zarzuela",
+   "url": "https://www.psoe.es/agenda/congreso-previsiones-para-el-martes-29-de-diciembre-de-2026/",
+   "hora": "11:00",
+   "lugar": null,
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "65dd5fe28d82",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El rey recibe a la presidenta de la gestora del PSOE, Francina Armengol, dentro de la ronda de consultas para proponer candidato a la presidencia del Gobierno. Palacio de la Zarzuela",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "11:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "CONSULTAS REY"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "18ffc0e243bd",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "L'ACA i l'Ajuntament de Manresa informen sobre l'Inici de les obres del col·lector de salmorres al seu pas per Manresa",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Manresa",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "bd16e3290abf",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "ajbcn",
+   "organismo": "Ajuntament de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Jaume Collboni presentarà les novetats del Pla de Videovigilància de Barcelona",
+   "url": "https://ajuntament.barcelona.cat/premsa/2026/12/28/jaume-collboni-presentara-les-novetats-del-pla-de-videovigilancia-de-barcelona/",
+   "hora": "11:30",
+   "lugar": null,
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "9d69b28c1b6e",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "L'alcalde de Barcelona, Jaume Collboni, presenta les novetats del Pla de Videovigilància de Barcelona",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "57d8c61c6e4c",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El rey recibe al presidente del PP, Alberto Núñez Feijóo, dentro de la ronda de consultas para elegir candidato a la presidencia de Gobierno. Palacio de la Zarzuela",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "12:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "CONSULTAS REY"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "7b6de2a18b19",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El alcalde de Santa Cruz de Tenerife, José Manuel Bermúdez, y el director general de la Fundación ”la Caixa”, Josep Maria Coronas, formalizan la cesión del uso del Parque Cultural Viera y Clavijo de Santa Cruz a la Fundación ”la Caixa”, para la instalación en el inmueble de un nuevo CaixaForum. Capilla del Parque Cultural Viera y Clavijo",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "12:00",
+   "lugar": "Santa Cruz de Tenerife",
+   "notas": [
+    "CULTURA Y TENDENCIAS",
+    "AYUNTAMIENTO SANTA CRUZ"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d9e7a51cbdf9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El diputat de la CUP Dani Cornellà presenta una proposició de llei per adoptar mesures extraordinàries per limitar la densitat ramadera",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "12:00",
+   "lugar": "Vic",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "087ee337a0b9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "L'Ajuntament de Mataró celebra un acte simbòlic de recepció del solar de Can Fàbregas i de Caralt després de l'acord amb El Corte Inglés",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "12:30",
+   "lugar": "Mataró",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "0f95a31d4f9c",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El presidente de la Xunta, Alfonso Rueda, inaugura la nueva sede de la Fundación para la Investigación contra el Cáncer en Galicia. Rúa Choupana, 27, bajo",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "12:30",
+   "lugar": "Santiago de Compostela",
+   "notas": [
+    "SOCIEDAD",
+    "CÁNCER INVESTIGACIÓN"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "600592f5f345",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Concentración en rechazo al ataque de Estados Unidos contra Cuba convocada por la plataforma 'Asturies pola Paz'. Plaza del Parchís",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Gijón",
+   "notas": [
+    "POLÍTICA",
+    "EEUU CUBA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "bd6d458c5315",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Concentración en protesta por el ataque de EEUU a Cuba. Puerta del Sol",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Madrid",
+   "notas": [
+    "POLÍTICA",
+    "EEUU CUBA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "c66acf4a8716",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "Las asociaciones de víctimas de la dana y los movimientos sociales que desde la tragedia del 29 de octubre de 2024 se han movilizado cada mes se concentran ante el Palau de la Generalitat para reclamar de nuevo \"verdad, justicia y reparación\" para las 233 personas fallecidas en las inundaciones en la provincia de Valencia. Plaza de Manises",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Valencia",
+   "notas": [
+    "SOCIEDAD",
+    "DANA CONCENTRACIÓN"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "26b3c18d2bcf",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "La artista argentina Luli Pampín actúa en València dentro de su gira internacional destinada a repasar sus grandes éxitos, que le han llevado a coronarse como una de las estrellas más destacadas de la canción infantil y juvenil. Roig Arena. EFE",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "18:00",
+   "lugar": "Valencia",
+   "notas": [
+    "CULTURA Y TENDENCIAS",
+    "MÚSICA ESPECTÁCULOS"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "276ccaca8bed",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "La Plataforma \"Valladolid contra la guerra\", formada por colectivos sociales, políticos y sindicales de Valladolid, convocan una concentración en apoyo y solidaridad con el pueblo cubano. Plaza de la Libertad",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": "20:00",
+   "lugar": "Valladolid",
+   "notas": [
+    "POLÍTICA",
+    "EEUU CUBA"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b72647c51b8a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "psoe_congreso",
+   "organismo": "PSOE",
+   "persona": "Francina Armengol",
+   "cargo": "La presidenta de la Comisión Gestora del PSOE, vicepresidenta segunda del Congreso y diputada por Illes Balears",
+   "fecha": "2026-12-29",
+   "titulo": "Francina Armengol: Posteriormente, ofrecerá una conferencia de prensa en el Congreso (Sala de Prensa). _Podrá seguirse en directo a través de la señal de TV que ofrecerá el Congreso)_",
+   "url": "https://www.psoe.es/agenda/congreso-previsiones-para-el-martes-29-de-diciembre-de-2026/",
+   "hora": null,
+   "lugar": null,
+   "notas": [
+    "Compartir"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "1b002639ca58",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "infobae_efe",
+   "organismo": "Agencia EFE",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-29",
+   "titulo": "El Ministerio para la Transición Ecológica y el Reto Demográfico actualiza como cada martes los datos correspondientes a la reserva hídrica en los embalses españoles",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/28/temas-del-dia-de-efe-espana-del-martes-29-de-diciembre-de-2026/",
+   "hora": null,
+   "lugar": "Madrid",
+   "notas": [
+    "SOCIEDAD",
+    "RESERVA AGUA"
+   ],
+   "temas": [
+    "agua"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "399717004c55",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -62961,7 +63728,7 @@
    "id": "c39f040ea8a3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-18T07:58:02+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -62983,7 +63750,7 @@
    "id": "d0948fd9d778",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63005,7 +63772,7 @@
    "id": "c8f1974bc45a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63027,7 +63794,7 @@
    "id": "c951d825b01c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63048,7 +63815,7 @@
    "id": "70ffa89f71d6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63070,7 +63837,7 @@
    "id": "ee012d0b27b3",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63092,7 +63859,7 @@
    "id": "a0bad837e9aa",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-17T19:39:55+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63114,7 +63881,7 @@
    "id": "c051cbd080fd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63136,7 +63903,7 @@
    "id": "17dfb6367b7e",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63157,7 +63924,7 @@
    "id": "f611514a1e22",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63178,7 +63945,7 @@
    "id": "2bbd57228af5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63199,7 +63966,7 @@
    "id": "91b7f1d382a3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63220,7 +63987,7 @@
    "id": "d9dfeb8f2f1c",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63243,7 +64010,7 @@
    "id": "d9cce69f9b0a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63265,7 +64032,7 @@
    "id": "e89de7a0b1d4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63289,7 +64056,7 @@
    "id": "511dd75d308b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63311,7 +64078,7 @@
    "id": "54b54f7ae398",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63332,7 +64099,7 @@
    "id": "a8bda7393f37",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63353,7 +64120,29 @@
    "id": "a20e537ed776",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-08",
+   "titulo": "Curs: Claus per repensar i millorar l’oferta educativa dels museus",
+   "url": "https://www.diba.cat/web/opc/-/curs-claus-per-repensar-i-millorar-l-oferta-educativa-dels-museus",
+   "hora": "10:00",
+   "lugar": "Escola Industrial (edifici Vagó aula 2B)",
+   "notas": [
+    "Sostenibilitat social",
+    "Objectius del curs: Aplicar criteris pedagògics per al disseny i la millora de propostes educatives. Potenciar el valor educatiu diferencial dels museus en relació amb els centres educatius. Utilitzar eines d’anàlisi, comunicació i avaluació per a la millora contínua de l’oferta "
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ae0778707702",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63375,7 +64164,7 @@
    "id": "c778446cfdac",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63397,7 +64186,7 @@
    "id": "3fd322eaf76e",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63418,7 +64207,7 @@
    "id": "ea3607df529a",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63439,7 +64228,7 @@
    "id": "da33307454e8",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63461,7 +64250,7 @@
    "id": "fb43241536f3",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63483,7 +64272,7 @@
    "id": "13be593c3749",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63504,7 +64293,7 @@
    "id": "684ddf19933b",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63526,7 +64315,51 @@
    "id": "0e7785aaa0f1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-17T19:39:55+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-18",
+   "titulo": "Curs: Imagina: portal d’imatges de la Xarxa d’Arxius Municipals.",
+   "url": "https://www.diba.cat/web/opc/-/curs-imagina-portal-d-imatges-de-la-xarxa-d-arxius-municipals.",
+   "hora": "10:00",
+   "lugar": "Aula A1.4. Edifici Llacuna, c/Badajoz, 49-51, 1a planta.",
+   "notas": [
+    "Sostenibilitat social",
+    "Programa:-Definició i abast."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "be74371aab79",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-18",
+   "titulo": "Introducció a l'Acció Urbanística Local",
+   "url": "https://www.diba.cat/web/hua/-/iaul2027",
+   "hora": null,
+   "lugar": "Zoom + Formadiba",
+   "notas": [
+    "Sostenibilitat social",
+    "PresentacióLa Diputació de Barcelona és una administració pública de caràcter local que té com a missió donar suport als municipis en l’exercici de les seves competències i contribuir a la millora de la qualitat de vida de la ciutadania.L’acció urbanística local comprèn el conjun"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "22efb3395138",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63547,7 +64380,7 @@
    "id": "52885beeee68",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63589,7 +64422,7 @@
    "id": "dd95baf55770",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-02T11:13:45+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63610,7 +64443,7 @@
    "id": "f5f8466042a6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63632,7 +64465,7 @@
    "id": "817f3d215458",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63653,7 +64486,7 @@
    "id": "0d4900ef6ac6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63673,9 +64506,31 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "b2040d2bee47",
-   "estado": "vigente",
+   "estado": "cancelado",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
    "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-02-25",
+   "titulo": "Guarda't la data per al VI Fòrum d'Acció Climàtica i Món Local!",
+   "url": "https://www.diba.cat/web/mediambient/-/guarda-la-data-per-al-vi-forum-accio-climatica-i-mon-local",
+   "hora": "09:30",
+   "lugar": "Recinte Modernista de Sant Pau. Sant Antoni Maria Claret, 167. 08025 Barcelona, Barcelona",
+   "notas": [
+    "Sostenibilitat social",
+    "El Fòrum vol esdevenir un espai de referència del municipalisme climàtic a Catalunya: un lloc per anticipar reptes, contrastar visions, compartir respostes locals i activar una comunitat capaç d’accelerar la transformació ecològica. Les cinc edicions anteriors van contribuir a co"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "729c1a171090",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63697,7 +64552,7 @@
    "id": "1df6f6bc8d16",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63718,7 +64573,7 @@
    "id": "4020eed413ab",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63740,7 +64595,7 @@
    "id": "facf19fa896f",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63761,7 +64616,7 @@
    "id": "56e8706bf6fb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63782,7 +64637,7 @@
    "id": "f441a5fc66e6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63804,7 +64659,7 @@
    "id": "de91fa87b118",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63825,7 +64680,7 @@
    "id": "c1100dbed0e5",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63846,7 +64701,7 @@
    "id": "f9e9bf3bffc4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63867,7 +64722,7 @@
    "id": "5ef5ee35fb5c",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63888,7 +64743,7 @@
    "id": "6a734a97be5d",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-05T09:50:51+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63909,7 +64764,7 @@
    "id": "842e717327f0",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63953,7 +64808,7 @@
    "id": "e0690e051fa1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-08T10:05:10+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63974,7 +64829,31 @@
    "id": "9365a42f5f96",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-03-10",
+   "titulo": "Curs: El dret d’accés a la informació pública i la funció de la Comissió de Garantia del Dret d'Accés a la Informació Pública (GAIP) en l’àmbit de l’arxiu municipal",
+   "url": "https://www.diba.cat/web/opc/-/curs-el-dret-d-acc%C3%A9s-a-la-informaci%C3%B3-p%C3%BAblica-i-la-funci%C3%B3-de-la-comissi%C3%B3-de-garantia-del-dret-d-acc%C3%A9s-a-la-informaci%C3%B3-p%C3%BAblica-gaip-en-l-%C3%A0mbit-de-l-arxiu-municipal",
+   "hora": "10:00",
+   "lugar": "Aula Plató del CERC (C/ Montalegre, 7 - Barcelona).",
+   "notas": [
+    "Sostenibilitat social",
+    "Una de les funcions essencials dels arxius municipals és garantir el dret d’accés als interessats, investigadors i ciutadans en general.La formació contínua en relació a l’accés és primordial per als arxivers i arxiveres municipals per tal de dotar-se dels coneixements i recursos"
+   ],
+   "temas": [
+    "plenos"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "61b7b83626a9",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -63995,7 +64874,7 @@
    "id": "4e9595950ab6",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64016,7 +64895,7 @@
    "id": "9d6d67358b46",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-28T08:12:58+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64038,7 +64917,7 @@
    "id": "6a0d319242ca",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64059,7 +64938,7 @@
    "id": "bc930f285a03",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64080,7 +64959,7 @@
    "id": "092d3d511537",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64102,7 +64981,7 @@
    "id": "798c7f592626",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64123,7 +65002,7 @@
    "id": "f53212390841",
    "estado": "vigente",
    "visto_primera_vez": "2026-11-25T12:37:35+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64145,7 +65024,29 @@
    "id": "314a8b95b06a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-21T15:43:00+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-04-01",
+   "titulo": "Curs: Gestió legal de la cessió temporal d’objectes en els museus locals",
+   "url": "https://www.diba.cat/web/opc/-/curs-gesti%C3%B3-legal-de-la-cessi%C3%B3-temporal-d-objectes-en-els-museus-locals",
+   "hora": null,
+   "lugar": null,
+   "notas": [
+    "Sostenibilitat social",
+    "Objectius del curs: Conèixer el marc normatiu entorn al préstec d’objectes patrimonials. Concretar el procediment administratiu i normatiu per a formalitzar una cessió. temporal d’obres a museus estrangers (autoritzacions, informes preceptius, òrgans competents). Proporcionar cri"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "33f139fd6b70",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64167,7 +65068,7 @@
    "id": "0eddc5817feb",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-09T06:36:41+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64189,7 +65090,7 @@
    "id": "c0c16ea8a424",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-11T06:34:37+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64210,7 +65111,7 @@
    "id": "422d43263d34",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-15T06:36:21+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64232,7 +65133,29 @@
    "id": "17ff97d43cda",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-16T05:37:36+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
+  },
+  {
+   "fuente": "diba",
+   "organismo": "Diputació de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-04-15",
+   "titulo": "Curs: Els arxius municipals en col·laboració amb la ràdio local i l’elaboració de pòdcast",
+   "url": "https://www.diba.cat/web/opc/-/curs-els-arxius-municipals-en-col%C2%B7laboraci%C3%B3-amb-la-r%C3%A0dio-local-i-l-elaboraci%C3%B3-de-p%C3%B2dcast",
+   "hora": "10:00",
+   "lugar": "Aula Plató del CERC (C/ Montalegre, 7 - Barcelona).",
+   "notas": [
+    "Sostenibilitat social",
+    "Programa:10:00 -11:00 h: L’experiència de l’Arxiu Municipal de Sant Just Desvern amb la ràdio local, a càrrec de Jordi Amigó Barbeta.11:00 -11:30 h: Descans.11:30 -12:30 h: L’experiència de l’Arxiu Municipal de Martorelles 'La victòria de Derbi', el pòdcast del centenari, a càrre"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b7fc5279a7c1",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-29T00:07:53+00:00",
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64254,7 +65177,7 @@
    "id": "3c51ceb866b4",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-17T05:40:01+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64276,7 +65199,7 @@
    "id": "f7545de8f420",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-22T05:44:56+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   },
   {
    "fuente": "diba",
@@ -64297,7 +65220,7 @@
    "id": "0122583124cd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-22T05:44:56+00:00",
-   "visto_ultima_vez": "2026-12-28T13:49:06+00:00"
+   "visto_ultima_vez": "2026-12-29T00:07:53+00:00"
   }
  ]
 }
