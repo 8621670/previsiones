@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T21:47:27+00:00",
- "total": 3153,
+ "generado": "2026-12-30T12:34:44+00:00",
+ "total": 3170,
  "actos": [
   {
    "fuente": "diba",
@@ -63401,7 +63401,28 @@
    "id": "844756725cb1",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Jaume Duch",
+   "cargo": "El conseller d'Unió Europea i Acció Exterior",
+   "fecha": "2026-12-29",
+   "titulo": "El conseller Duch és entrevistat a Catalunya Ràdio.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "09:10",
+   "lugar": "-., Barcelona",
+   "notas": [
+    "El conseller d'Unió Europea i Acció Exterior, Jaume Duch, serà entrevistat a 'El matí de Catalunya Ràdio'."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "5ce481471524",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63423,7 +63444,7 @@
    "id": "048455611c17",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63445,7 +63466,7 @@
    "id": "b14b077d7124",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "acn",
@@ -63486,7 +63507,7 @@
    "id": "141bfba74cfc",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63510,7 +63531,7 @@
    "id": "7c10fdca4b68",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63532,7 +63553,7 @@
    "id": "97cce6647b86",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "acn",
@@ -63570,7 +63591,7 @@
    "id": "65dd5fe28d82",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63592,7 +63613,7 @@
    "id": "18ffc0e243bd",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "acn",
@@ -63671,7 +63692,7 @@
    "id": "7b6de2a18b19",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63693,7 +63714,7 @@
    "id": "d9e7a51cbdf9",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "acn",
@@ -63753,7 +63774,7 @@
    "id": "600592f5f345",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63775,7 +63796,7 @@
    "id": "bd6d458c5315",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63797,7 +63818,7 @@
    "id": "c66acf4a8716",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63819,7 +63840,7 @@
    "id": "26b3c18d2bcf",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63841,7 +63862,28 @@
    "id": "276ccaca8bed",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Sònia Hernández Almodóvar",
+   "cargo": "La consellera de Cultura",
+   "fecha": "2026-12-29",
+   "titulo": "La consellera de Cultura assisteix a l'estrena de 'La Bohème'.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "19:30",
+   "lugar": "Gran Teatre del Liceu., Barcelona",
+   "notas": [
+    "La consellera de Cultura, Sònia Hernández Almodóvar, assistirà a l'estrena de 'La Bohème' de Puccini."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "0c6760b615a0",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63863,7 +63905,7 @@
    "id": "b72647c51b8a",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "psoe_congreso",
@@ -63884,7 +63926,7 @@
    "id": "1b002639ca58",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63908,7 +63950,83 @@
    "id": "399717004c55",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-29T00:07:53+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "L'ACN entrevista l'actriu Sílvia Sabaté per la seva participació a 'Blade runner 2099'",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4551e0ce162d",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "L'ACN parla amb el director general de Polítiques Ambientals i Medi Natural, Marc Vilahur, sobre les infraccions del PRUG al cap de Creus",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "El Port de la Selva",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "fdb5598c2d64",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "L'ACN analitza la pèrdua de població als micropobles en la darrera dècada",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "Gósol",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "90fc97cecb5b",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "L’ACN avança les estrenes cinematogràfiques i en plataformes de la setmana",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "05:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "0bb731a446b1",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "psoe_congreso",
@@ -63925,9 +64043,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "827fe44c9702",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -63947,9 +64065,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "33fc0efa5948",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -63990,9 +64108,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "a284c570e8f4",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64012,9 +64130,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "50cf81fcb06b",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "psoe_congreso",
@@ -64031,9 +64149,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "9b3b5b1a3a88",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "Presentació de les noves pantalles digitals d'informació a les parades de bus de Barcelona",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "10:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "fb9abd46361e",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -64074,9 +64211,28 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "0744dd87103b",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "Inspeccions de la Guàrdia Urbana de Barcelona en el marc del dispositiu de Nadal als locals de pública concurrència",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "b55983968b57",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64096,9 +64252,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "08d0ac970752",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64118,9 +64274,92 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "d2e18f4ab2fd",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "L'ACN visita el Magatzem Reial de Tarragona",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:00",
+   "lugar": "Tarragona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "cdfead3fea56",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "moncloa",
+   "organismo": "Gobierno de España",
+   "persona": "Pedro Sánchez",
+   "cargo": "Presidente del Gobierno en funciones",
+   "fecha": "2026-12-30",
+   "titulo": "Participa en el homenaje y la ofrenda floral al expresidente de la Segunda República Manuel Azaña, en el Cementerio de Montauban.",
+   "url": "https://www.lamoncloa.gob.es/gobierno/agenda/Paginas/agenda.aspx?d=20261230",
+   "hora": "11:00",
+   "lugar": "el Cementerio de Montauban",
+   "notas": [
+    "Cobertura oficial.",
+    "Asiste el ministro de Política Territorial y Memoria Democrática en funciones."
+   ],
+   "temas": [],
+   "personas_vigiladas": [
+    "Pedro Sánchez"
+   ],
+   "relevante": true,
+   "id": "da454706e5f6",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "Roda de premsa dels veïns d'un bloc de Barcelona i de Sostre Cívic",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ffb237b5f3a7",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "Roda de premsa d'Ipcena sobre l'ampliació del Parc Nacional d'Aigüestortes",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "11:30",
+   "lugar": "Lleida",
+   "notas": [],
+   "temas": [
+    "agua"
+   ],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "723699c84759",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64140,9 +64379,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "9d78560feab3",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64161,9 +64400,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "12a6eda52772",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64183,9 +64422,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "65da0ffc82a0",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "psoe_congreso",
@@ -64204,9 +64443,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "cace14041444",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "psoe_congreso",
@@ -64223,9 +64462,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "ca7eb2a9c764",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "psoe_congreso",
@@ -64242,9 +64481,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "7c5e98fcd647",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64264,9 +64503,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "708635a45932",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64286,9 +64525,47 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "e52ad2c20e35",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "L'ACN visita una proposta que fusiona circ i teatre aquest Nadal a Manresa",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "17:00",
+   "lugar": "Manresa",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "4937c521a544",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-30",
+   "titulo": "Els creadors artístics de l’espectacle de Cap d’Any de Barcelona presenten la producció",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "17:30",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "8c84e4a2a25a",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64308,9 +64585,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "fdb5600d0542",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64330,9 +64607,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "cf2b10ec81a3",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64352,9 +64629,30 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "515a8adff5c1",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "moncloa",
+   "organismo": "Gobierno de España",
+   "persona": "Pedro Sánchez",
+   "cargo": "Presidente del Gobierno en funciones",
+   "fecha": "2026-12-30",
+   "titulo": "Viaja a la República Francesa.",
+   "url": "https://www.lamoncloa.gob.es/gobierno/agenda/Paginas/agenda.aspx?d=20261230",
+   "hora": null,
+   "lugar": null,
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [
+    "Pedro Sánchez"
+   ],
+   "relevante": true,
+   "id": "9b60509dda02",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -64374,9 +64672,51 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "c22fc6df175a",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2026-12-29T21:47:27+00:00",
-   "visto_ultima_vez": "2026-12-29T21:47:27+00:00"
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "ajbcn",
+   "organismo": "Ajuntament de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-31",
+   "titulo": "David Escudé donarà el tret de sortida de la B100 Cursa dels Nassos 2026",
+   "url": "https://ajuntament.barcelona.cat/premsa/2026/12/30/david-escude-donara-el-tret-de-sortida-de-la-b100-cursa-dels-nassos-2026/",
+   "hora": "17:15",
+   "lugar": null,
+   "notas": [
+    "Dijous 31 de desembre, a les 17.15 hores, al carrer de Selva de Mar (a l’alçada de la plaça Ramon Calsina)"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "f6bfe9204a6f",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
+  },
+  {
+   "fuente": "ajbcn",
+   "organismo": "Ajuntament de Barcelona",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2026-12-31",
+   "titulo": "Celebració del Cap d’Any a l’avinguda de Reina Maria Cristina",
+   "url": "https://ajuntament.barcelona.cat/premsa/2026/12/30/celebracio-del-cap-dany-a-lavinguda-de-reina-maria-cristina/",
+   "hora": "23:30",
+   "lugar": "(avinguda de Reina Maria Cristina)",
+   "notas": [
+    "Dijous 31 de desembre, a les 23.30 hores (avinguda de Reina Maria Cristina)"
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": true,
+   "id": "bd88187b9f4d",
+   "estado": "nuevo",
+   "visto_primera_vez": "2026-12-30T12:34:44+00:00",
+   "visto_ultima_vez": "2026-12-30T12:34:44+00:00"
   },
   {
    "fuente": "diba",

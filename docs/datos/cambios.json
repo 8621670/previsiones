@@ -1,6 +1,176 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "9b60509dda02",
+  "fuente": "moncloa",
+  "fecha": "2026-12-30",
+  "hora": null,
+  "persona": "Pedro Sánchez",
+  "titulo": "Viaja a la República Francesa."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "da454706e5f6",
+  "fuente": "moncloa",
+  "fecha": "2026-12-30",
+  "hora": "11:00",
+  "persona": "Pedro Sánchez",
+  "titulo": "Participa en el homenaje y la ofrenda floral al expresidente de la Segunda República Manuel Azaña, en el Cementerio de Montauban."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "5ce481471524",
+  "fuente": "generalitat",
+  "fecha": "2026-12-29",
+  "hora": "09:10",
+  "persona": "Jaume Duch",
+  "titulo": "El conseller Duch és entrevistat a Catalunya Ràdio."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "0c6760b615a0",
+  "fuente": "generalitat",
+  "fecha": "2026-12-29",
+  "hora": "19:30",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera de Cultura assisteix a l'estrena de 'La Bohème'."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "fdb5598c2d64",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb el director general de Polítiques Ambientals i Medi Natural, Marc Vilahur, sobre les infraccions del PRUG al cap de Creus"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "4551e0ce162d",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN entrevista l'actriu Sílvia Sabaté per la seva participació a 'Blade runner 2099'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "90fc97cecb5b",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN analitza la pèrdua de població als micropobles en la darrera dècada"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "0bb731a446b1",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "05:00",
+  "persona": "",
+  "titulo": "L’ACN avança les estrenes cinematogràfiques i en plataformes de la setmana"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "fb9abd46361e",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Presentació de les noves pantalles digitals d'informació a les parades de bus de Barcelona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "b55983968b57",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "Inspeccions de la Guàrdia Urbana de Barcelona en el marc del dispositiu de Nadal als locals de pública concurrència"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "cdfead3fea56",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "11:00",
+  "persona": "",
+  "titulo": "L'ACN visita el Magatzem Reial de Tarragona"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "723699c84759",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Roda de premsa d'Ipcena sobre l'ampliació del Parc Nacional d'Aigüestortes"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "ffb237b5f3a7",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Roda de premsa dels veïns d'un bloc de Barcelona i de Sostre Cívic"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "4937c521a544",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "17:00",
+  "persona": "",
+  "titulo": "L'ACN visita una proposta que fusiona circ i teatre aquest Nadal a Manresa"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "8c84e4a2a25a",
+  "fuente": "acn",
+  "fecha": "2026-12-30",
+  "hora": "17:30",
+  "persona": "",
+  "titulo": "Els creadors artístics de l’espectacle de Cap d’Any de Barcelona presenten la producció"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "f6bfe9204a6f",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-31",
+  "hora": "17:15",
+  "persona": "",
+  "titulo": "David Escudé donarà el tret de sortida de la B100 Cursa dels Nassos 2026"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-30T12:34:44+00:00",
+  "id": "bd88187b9f4d",
+  "fuente": "ajbcn",
+  "fecha": "2026-12-31",
+  "hora": "23:30",
+  "persona": "",
+  "titulo": "Celebració del Cap d’Any a l’avinguda de Reina Maria Cristina"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-29T21:47:27+00:00",
   "id": "a284c570e8f4",
   "fuente": "infobae_efe",
@@ -4876,175 +5046,5 @@
   "hora": "12:30",
   "persona": "Ramon Espadaler",
   "titulo": "El conseller Espadaler i les conselleres Romero i Menor participen en la V Festa de Nadal del Personal del Districte Administratiu."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "185b8a1abdef",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "13:15",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig visita l'Ajuntament de L'Ametlla de Mar."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "f862d1f21082",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "16:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig visita l'empresa Mistral Bonsai."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "6a7aeb95e699",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "16:30",
-  "persona": "",
-  "titulo": "El conseller F. Xavier Vila es reuneix amb l'Associació d'Amics de La Bressola."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "e50c6e4d617e",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "16:30",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat dona a conèixer els primers projectes de recerca finançats amb els nous ajuts Joan Guinovart."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "7e0e18557a77",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "18:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor assisteix a l'acte de lliurament del Premi Guillem Agulló i Salvador."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "5cbe4cd058e2",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "18:00",
-  "persona": "Sònia Hernández Almodóvar",
-  "titulo": "La consellera Hernández visita l'exposició 'Jujol. 400 metres'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "636be51fde40",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "18:00",
-  "persona": "Berni Álvarez",
-  "titulo": "El conseller Álvarez assisteix al lliurament dels Premis RACC MotorSport 2026."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "1e2e6d50b128",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "18:00",
-  "persona": "Òscar Ordeig i Molist",
-  "titulo": "El conseller Ordeig assisteix a l'acte institucional de Nadal de la Delegació del Govern a les Terres de l'Ebre."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "f84120a56001",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "19:00",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch assisteix a la tradicional Copa de Nadal de l'Associació de Periodistes Europeus de Catalunya i les institucions europees."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "8341b5c2fb7f",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "19:00",
-  "persona": "Albert Dalmau",
-  "titulo": "El conseller Dalmau participa en la trobada Alumni de l'Aspen Institute."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "46524a8948b3",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió d'Investigació sobre la Repressió Exercida contra Dones Menors d'Edat pel Patronato de Protección a la Mujer entre el 1941 i el 1981"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "5cfbbb51fd4c",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Comissió de Salut"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "2f2943a001ee",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Ponència: Projecte de llei de l'ocupació pública catalana"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "927edfb3cfb2",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": null,
-  "persona": "",
-  "titulo": "Ponència: Proposició de llei sobre la regulació i simplificació de la donació del cos a la ciència"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "a72f8eea07f6",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Grup de Treball en Equitat de Gènere, Antiracisme i No-discriminació (GEGAN)"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "cb4e248097d3",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Presentació de l'estudi sobre l'impacte de la Unió Europea en la legislació catalana els darrers quaranta anys"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "ea28677ecbd9",
-  "fuente": "parlament",
-  "fecha": "2026-12-21",
-  "hora": "15:30",
-  "persona": "",
-  "titulo": "Ponència: Proposició de llei de modificació de la Llei 5/2008, del dret de les dones a erradicar la violència masclista"
  }
 ]
