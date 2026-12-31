@@ -1,6 +1,16 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-31T12:56:45+00:00",
+  "id": "d3b511ac0873",
+  "fuente": "ajbcn",
+  "fecha": "2027-01-04",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Albert Batlle presenta la campanya d’hivern dels Bombers de Barcelona"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-31T01:34:38+00:00",
   "id": "c58da4cf192f",
   "fuente": "generalitat",
@@ -5028,15 +5038,5 @@
   "hora": "09:30",
   "persona": "Pedro Sánchez",
   "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "0689c1090fae",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "19:00",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Preside el acto de imposición de condecoraciones del Ministerio del Interior, en el Auditorio Mutua Madrileña, en Madrid."
  }
 ]
