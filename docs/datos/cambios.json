@@ -1,6 +1,256 @@
 [
  {
   "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "c58da4cf192f",
+  "fuente": "generalitat",
+  "fecha": "2026-12-30",
+  "hora": "17:15",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la 22a edició de la cursa Sant Silvestre de Tarragona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "cdf875969aad",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita pistes d'esquí durant els dies de les festes de Nadal"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "56f252a0cb9e",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN publica els principals canvis de preus que hi haurà el 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "e2623e7eed3e",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN analitza l'evolució del consum alimentari a Catalunya el primer quart del segle XXI"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "d2f86d1a12eb",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN publica un escrit de la fiscalia sobre la mort d'un jove a Figueres"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "9636f272f14c",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "Tanca el mercat municipal de Vila-seca després de 40 anys"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "932477748f78",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "04:30",
+  "persona": "",
+  "titulo": "L’ACN avança alguns dels noms i projectes culturals que arribaran el 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "b347c6b7e137",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Arribada de l'Home dels Nassos a Sabadell i funció de Cap d'Any de l'espectacle 'Somriu al Nadal'"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "8b42af8eb3b7",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Concert d'Any Nou de l'Orquestra Simfònica del Vallès al Palau de la Música"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "e24c6b03ebab",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "L'ACN visita una casa de colònies que acull famílies i grups d'amics per celebrar el Cap d'Any"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "4cc9e063067e",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "13:05",
+  "persona": "",
+  "titulo": "Seguiment del sorteig de la Grossa de Cap d'Any"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "c821b01baabf",
+  "fuente": "acn",
+  "fecha": "2026-12-31",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "L'ACN visita establiments que es preparen per a la festa de Cap d'Any"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "3a2774a95486",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "El ministro de Hacienda en funciones y secretario general del grupo socialista en el Congreso, Arcadi España, atiende a los medios de comunicación en la sede del partido. Calle Ferraz 70"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "4b02b5ad5d24",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "El lehendakari, Imanol Pradales, se dirige a la ciudadanía en su tradicional mensaje de fin de año"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "fcf441bb8872",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": null,
+  "persona": "",
+  "titulo": "El presidente de Castilla y León, Alfonso Fernández Mañueco, pronuncia su mensaje de Año Nuevo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "7690b93b6b13",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": null,
+  "persona": "",
+  "titulo": "El presidente de Castilla-La Mancha, Emiliano García Page, pronuncia su mensaje de fin de año"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "0845ec126695",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": null,
+  "persona": "",
+  "titulo": "El presidente del Principado, Adrián Barbón, pronuncia su tradicional discurso de fin de año"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "6efce4b02272",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, se dirige a los madrileños en su tradicional mensaje de fin de año"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "8ddb4fe54291",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "El presidente de la Junta de Andalucía, Juanma Moreno, ofrece su menaje de Fin de Año"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "a1253969a1dc",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "persona": "",
+  "titulo": "El presidente de Canarias, Fernando Clavijo, hace balance de 2026 y de los retos que la sociedad isleña afronta en 2027 en su discurso de año nuevo"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "bff7c61066e6",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "Solemne apertura de la Puerta Santa de la catedral compostelana, ceremonia que da inicio al Año Santo 2027"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "10d02fe87a47",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "La localidad abulense de Villar de Corneja vuelve a adelantar las campanadas de fin de año al mediodía de este jueves para que sus 28 vecinos empadronados, aunque solo diez viven en el pueblo y todos de avanzada edad, puedan despedir el año juntos. Plaza"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "23aafb284842",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "23:59",
+  "persona": "",
+  "titulo": "El reloj de la Puerta del Sol da las campanadas de fin de año, seguidas por miles de personas en vivo y por millones a través de la televisión para tomar las tradicionales doce uvas y recibir a 2027. Puerta del Sol"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "bb7758d890bc",
+  "fuente": "infobae_efe",
+  "fecha": "2026-12-31",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "En el 90 aniversario de su muerte, la ciudad de Salamanca rinde homenaje a Miguel de Unamuno con la tradicional ofrenda floral, a la que asiste el presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco. C/ Bordadores, s/n"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2026-12-31T01:34:38+00:00",
+  "id": "927a0371b1a9",
+  "fuente": "ajbcn",
+  "fecha": "2027-01-04",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Cavalcada de Reis 2027"
+ },
+ {
+  "tipo": "alta",
   "momento": "2026-12-30T20:07:34+00:00",
   "id": "dda285d0e254",
   "fuente": "moncloa",
@@ -4788,263 +5038,5 @@
   "hora": "19:00",
   "persona": "Fernando Grande-Marlaska",
   "titulo": "Preside el acto de imposición de condecoraciones del Ministerio del Interior, en el Auditorio Mutua Madrileña, en Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "ae81fa02e794",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "08:15",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Preside la reunión del Comité Especializado de Situación sobre Ceuta, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "8f9a403ff516",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "13:00",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Comparece ante los medios de comunicación para presentar el informe de la Autoridad Funcional sobre la acción del Gobierno de España ante la crisis migratoria de Ceuta, en la sede del Ministerio."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "8872189a7638",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "22:30",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Es entrevistado en el programa 'La noche en 24 horas', del Canal 24 horas de TVE."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "aaf35577e19c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "20:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Participa en el acto 'Marisa, un espíritu libre', en homenaje a la actriz Marisa Paredes (1946-2024), en el Teatro María Guerrero de Madrid."
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "21247798a88e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "17:00",
-  "persona": "Mónica García",
-  "titulo": "Presenta la iniciativa 'Menuda curiosidad, proyecto de salud sexual y afectiva para familias', en la sede del Ministerio."
- },
- {
-  "tipo": "modificacion",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "7e0e18557a77",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "18:00",
-  "persona": "Eva Menor Cantador",
-  "titulo": "La consellera Menor assisteix a l'acte de lliurament del Premi Guillem Agulló i Salvador.",
-  "antes": {
-   "hora": "18:00",
-   "lugar": "Parlament de Catalunya (Parc de la Ciutadella, s/n)., Barcelona"
-  },
-  "despues": {
-   "hora": "18:00",
-   "lugar": "Parlament de Catalunya (Parc de la Ciutadella, s/n)., Barcelona"
-  }
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "b4cd01fba4b8",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "L’alcalde participa en l’acte de signatura de l’Acord de país per a l’abordatge del sensellarisme"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "ae405919e596",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "12:30",
-  "persona": "Salvador Illa",
-  "titulo": "Acte del futur Campus de Salut Clínic - Universitat de Barcelona."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "ae81fa02e794",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "08:15",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Preside la reunión del Comité Especializado de Situación sobre Ceuta, en el Complejo de la Moncloa."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "b95b08882c2d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "08:45",
-  "persona": "Pedro Sánchez",
-  "titulo": "Preside la reunión del Consejo de Seguridad Nacional, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "94be95513418",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "09:30",
-  "persona": "Pedro Sánchez",
-  "titulo": "Preside la reunión del Consejo de Ministros, que se celebra en el Complejo de la Moncloa."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "cde163f4aa9b",
-  "fuente": "acn",
-  "fecha": "2026-12-21",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Presentació del nou Pla Estratègic de Port Tarragona"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "8f9a403ff516",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "13:00",
-  "persona": "Ángel Víctor Torres",
-  "titulo": "Comparece ante los medios de comunicación para presentar el informe de la Autoridad Funcional sobre la acción del Gobierno de España ante la crisis migratoria de Ceuta, en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "21247798a88e",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "17:00",
-  "persona": "Mónica García",
-  "titulo": "Presenta la iniciativa 'Menuda curiosidad, proyecto de salud sexual y afectiva para familias', en la sede del Ministerio."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "0689c1090fae",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "19:00",
-  "persona": "Fernando Grande-Marlaska",
-  "titulo": "Preside el acto de imposición de condecoraciones del Ministerio del Interior, en el Auditorio Mutua Madrileña, en Madrid."
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T08:20:58+00:00",
-  "id": "aaf35577e19c",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "20:00",
-  "persona": "Ernest Urtasun",
-  "titulo": "Participa en el acto 'Marisa, un espíritu libre', en homenaje a la actriz Marisa Paredes (1946-2024), en el Teatro María Guerrero de Madrid."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "878ab0d66518",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "08:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler presideix la reunió del Consell d'Administració del Centre d'Iniciatives per a la Reinserció (CIRE) ."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "f3813ea526e5",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "09:15",
-  "persona": "Jaume Duch",
-  "titulo": "El conseller Duch és entrevistat al programa 'Els matins' de 3Cat."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "d860b7bfc51e",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "09:15",
-  "persona": "Núria Montserrat",
-  "titulo": "La consellera Montserrat inaugura el 'Deep Learning Barcelona Symposium'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "643ad59b557a",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "09:45",
-  "persona": "Alícia Romero",
-  "titulo": "La consellera Romero és entrevistada al programa 'El Món a Rac1'."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "da26b2e0e08d",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "10:00",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler presideix la signatura del II Conveni del personal laboral del CIRE."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "9e0e894970ca",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "11:00",
-  "persona": "Núria Montserrat",
-  "titulo": "Les conselleres Montserrat i Pané assisteixen al Consell General i el Consell Executiu del Consorci Porta Diagonal-Campus Clínic."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "0c37d4894b42",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "11:30",
-  "persona": "Ramon Espadaler",
-  "titulo": "El conseller Espadaler manté una trobada de Nadal amb periodistes."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "660e1cc25350",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "12:00",
-  "persona": "Raúl Moreno",
-  "titulo": "El conseller Raúl Moreno explica en una trobada informativa el Pla CURA en dependència."
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T05:55:42+00:00",
-  "id": "23b6e6ed7215",
-  "fuente": "generalitat",
-  "fecha": "2026-12-20",
-  "hora": "12:15",
-  "persona": "Sílvia Paneque Sureda",
-  "titulo": "La consellera Paneque presenta el projecte per construir una segona estació d'FGC a Rubí."
  }
 ]
