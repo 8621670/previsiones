@@ -1,6 +1,36 @@
 [
  {
   "tipo": "alta",
+  "momento": "2027-01-01T21:39:09+00:00",
+  "id": "3ca44c4249e6",
+  "fuente": "acn",
+  "fecha": "2027-01-01",
+  "hora": "14:00",
+  "persona": "",
+  "titulo": "L'ACN visita la ruta dels Pessebres de Sant Feliu Sasserra"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T21:39:09+00:00",
+  "id": "c961308c0576",
+  "fuente": "infobae_efe",
+  "fecha": "2027-01-02",
+  "hora": "11:30",
+  "persona": "",
+  "titulo": "La secretaria adjunta del grupo socialista en el Congreso, Eva Granados, atiende a los medios de comunicación. Plaza de las Cortes. Madrid"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T21:39:09+00:00",
+  "id": "8ef5c957fe9b",
+  "fuente": "infobae_efe",
+  "fecha": "2027-01-02",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Concentración en defensa del Centro del Lobo Ibérico Félix Rodríguez de la Fuente de Robledo y el Centro de Recuperación de Fauna Silvestre de Villaralbo a la que asiste el secretario general del PSOECyL, Carlos Martínez. Aparcamientos del Centro del Lobo"
+ },
+ {
+  "tipo": "alta",
   "momento": "2027-01-01T01:53:46+00:00",
   "id": "5ad42f910b8e",
   "fuente": "generalitat",
@@ -5008,35 +5038,5 @@
   "hora": "11:00",
   "persona": "",
   "titulo": "Inauguració de la plaça del Castell de Cubelles"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "54b54f7ae398",
-  "fuente": "diba",
-  "fecha": "2027-02-02",
-  "hora": "09:00",
-  "persona": "",
-  "titulo": "Espai de la Xarxa de Serveis Locals d'Habitatge 01/27"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "d9cce69f9b0a",
-  "fuente": "diba",
-  "fecha": "2027-01-28",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Ple ordinari de la Diputació de Barcelona de gener de 2027"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "314a8b95b06a",
-  "fuente": "diba",
-  "fecha": "2027-03-25",
-  "hora": null,
-  "persona": "",
-  "titulo": "Persones usuàries, persones savies [Sant Iscle de Vallalta]"
  }
 ]
