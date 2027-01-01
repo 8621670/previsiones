@@ -1,5 +1,85 @@
 [
  {
+  "tipo": "alta",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "5ad42f910b8e",
+  "fuente": "generalitat",
+  "fecha": "2026-12-31",
+  "hora": "17:15",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez assisteix a la 22a edició de la cursa Sant Silvestre de Tarragona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "275adb60a0da",
+  "fuente": "acn",
+  "fecha": "2027-01-01",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN analitza amb diferents agents l'evolució del cens demogràfic de la Cerdanya en els darrers anys"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "d3b1b3def102",
+  "fuente": "acn",
+  "fecha": "2027-01-01",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN visita la cereria tarragonina Casa Corderet, que l'Ajuntament i la Generalitat volen reconèixer patrimonialment"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "7fb178c29a8d",
+  "fuente": "acn",
+  "fecha": "2027-01-01",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Seguiment de la vaga de vigilants dels filtres de seguretat a l'aeroport del Prat"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "c0fc1db92444",
+  "fuente": "acn",
+  "fecha": "2027-01-01",
+  "hora": "12:00",
+  "persona": "",
+  "titulo": "Primer bany de l'any a Mataró"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "897be68452a7",
+  "fuente": "acn",
+  "fecha": "2027-01-01",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "Primer bany de l'any"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "8d1ace2d4878",
+  "fuente": "ajbcn",
+  "fecha": "2027-01-04",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Presentació de la Cavalcada de Reis 2027"
+ },
+ {
+  "tipo": "baja",
+  "momento": "2027-01-01T01:53:46+00:00",
+  "id": "927a0371b1a9",
+  "fuente": "ajbcn",
+  "fecha": "2027-01-04",
+  "hora": "10:30",
+  "persona": "",
+  "titulo": "Cavalcada de Reis 2027"
+ },
+ {
   "tipo": "baja",
   "momento": "2026-12-31T20:27:56+00:00",
   "id": "f6bfe9204a6f",
@@ -4958,85 +5038,5 @@
   "hora": null,
   "persona": "",
   "titulo": "Persones usuàries, persones savies [Sant Iscle de Vallalta]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "798c7f592626",
-  "fuente": "diba",
-  "fecha": "2027-03-17",
-  "hora": null,
-  "persona": "",
-  "titulo": "Al teu costat, fem un entorn més segur, prevenció de robatoris i estafes [El Masnou]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "1df6f6bc8d16",
-  "fuente": "diba",
-  "fecha": "2027-02-25",
-  "hora": null,
-  "persona": "",
-  "titulo": "Mantenir una ment activa [Sant Iscle de Vallalta]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "e89de7a0b1d4",
-  "fuente": "diba",
-  "fecha": "2027-01-28",
-  "hora": null,
-  "persona": "",
-  "titulo": "Gestió de les emocions i aprèn a relaxar-te [Sant Iscle de Vallalta]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "c051cbd080fd",
-  "fuente": "diba",
-  "fecha": "2027-01-21",
-  "hora": null,
-  "persona": "",
-  "titulo": "Coneix el Servei Local de Teleassistència [Moià]"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T13:57:40+00:00",
-  "id": "537c5108d407",
-  "fuente": "parlament",
-  "fecha": "2026-12-22",
-  "hora": "11:40",
-  "persona": "",
-  "titulo": "Conferència de premsa de la diputada del grup de la CUP-DT Laure Fernández Vega per valorar l'actualitat política"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T13:57:40+00:00",
-  "id": "beb1d4cf5c10",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-22",
-  "hora": "18:00",
-  "persona": "",
-  "titulo": "Jordi Valls participa en la presentació del calendari interreligiós 2027"
- },
- {
-  "tipo": "baja",
-  "momento": "2026-12-21T13:57:40+00:00",
-  "id": "1ed39a6073cf",
-  "fuente": "ajbcn",
-  "fecha": "2026-12-21",
-  "hora": "12:30",
-  "persona": "",
-  "titulo": "L’alcalde participa en l’acte de presentació del concurs internacional de projectes i del pla funcional i d’espais del futur Campus de Salut Clínic – Universitat de Barcelona"
- },
- {
-  "tipo": "recuperacion",
-  "momento": "2026-12-21T09:52:04+00:00",
-  "id": "b95b08882c2d",
-  "fuente": "moncloa",
-  "fecha": "2026-12-21",
-  "hora": "08:45",
-  "persona": "Pedro Sánchez",
-  "titulo": "Preside la reunión del Consejo de Seguridad Nacional, que se celebra en el Complejo de la Moncloa."
  }
 ]
