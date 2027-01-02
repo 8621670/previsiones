@@ -1,6 +1,86 @@
 [
  {
   "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "f3ea06b98259",
+  "fuente": "generalitat",
+  "fecha": "2027-01-02",
+  "hora": "21:00",
+  "persona": "Salvador Illa",
+  "titulo": "Partit de futbol entre el RCD Espanyol i el FC Barcelona."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "91689dcb112b",
+  "fuente": "generalitat",
+  "fecha": "2027-01-02",
+  "hora": "16:00",
+  "persona": "Berni Álvarez",
+  "titulo": "El conseller Álvarez presideix la inauguració de l'espai lúdic esportiu Totesport 360."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "d73926e76637",
+  "fuente": "generalitat",
+  "fecha": "2027-01-02",
+  "hora": "19:00",
+  "persona": "Sònia Hernández Almodóvar",
+  "titulo": "La consellera Hernández assisteix a la representació dels Pastorets del Casal Catòlic de Sant Andreu."
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "1cc6308e7129",
+  "fuente": "acn",
+  "fecha": "2027-01-02",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb el Gremi de Pastisseria de Barcelona sobre les previsions de vendes de tortells de Reis"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "2ac9ebde1e51",
+  "fuente": "acn",
+  "fecha": "2027-01-02",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L'ACN parla amb els impulsors de la llamborda Stolpersteine al primer català assassinat als camps de concentració nazi, Miquel Maydeu Pallarola"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "53f7f74ec9d4",
+  "fuente": "acn",
+  "fecha": "2027-01-02",
+  "hora": "04:00",
+  "persona": "",
+  "titulo": "L’ACN parla amb els impulsors del projecte Sèpia"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "ee85edbb85ff",
+  "fuente": "acn",
+  "fecha": "2027-01-02",
+  "hora": "08:00",
+  "persona": "",
+  "titulo": "Primer vol comercial entre Andorra - La Seu d'Urgell i París"
+ },
+ {
+  "tipo": "alta",
+  "momento": "2027-01-02T11:58:54+00:00",
+  "id": "456bea171402",
+  "fuente": "acn",
+  "fecha": "2027-01-02",
+  "hora": "13:00",
+  "persona": "",
+  "titulo": "L'ACN visita el centre de Barcelona per copsar l'ambient comercial el cap de setmana previ a Reis"
+ },
+ {
+  "tipo": "alta",
   "momento": "2027-01-01T21:39:09+00:00",
   "id": "3ca44c4249e6",
   "fuente": "acn",
@@ -4958,85 +5038,5 @@
   "hora": null,
   "persona": "",
   "titulo": "Visita al Mercat de Nadal de les Masies de Voltregà - agenda coordinador Josep Pena Sant"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "b2040d2bee47",
-  "fuente": "diba",
-  "fecha": "2027-02-25",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "VI Fòrum d'Acció Climàtica i Món Local - Municipis resilients, societats més justes"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "3fd322eaf76e",
-  "fuente": "diba",
-  "fecha": "2027-02-10",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Jornada 'L'Esport que suma. Reptes i futur de l'esport local'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "56e8706bf6fb",
-  "fuente": "diba",
-  "fecha": "2027-03-01",
-  "hora": null,
-  "persona": "",
-  "titulo": "Activitat 20270301"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "1c9a207c5250",
-  "fuente": "diba",
-  "fecha": "2026-12-18",
-  "hora": "12:00",
-  "persona": "",
-  "titulo": "Reunió amb LARSA-Montserrat i Vivential Value - Agenda Soledad Bravo"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "a6befb43ef51",
-  "fuente": "diba",
-  "fecha": "2026-12-18",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Reunió amb la consultora Noema Consulting - Agenda Soledad Bravo- reunió"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "13be593c3749",
-  "fuente": "diba",
-  "fecha": "2027-02-15",
-  "hora": "09:30",
-  "persona": "",
-  "titulo": "Jornada d'habitatge"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "d0948fd9d778",
-  "fuente": "diba",
-  "fecha": "2027-01-14",
-  "hora": "10:00",
-  "persona": "",
-  "titulo": "Presentació de la 'Guia per a la gestió participativa d'equipaments i espais públics'"
- },
- {
-  "tipo": "alta",
-  "momento": "2026-12-21T15:43:00+00:00",
-  "id": "5fc334c2762c",
-  "fuente": "diba",
-  "fecha": "2026-12-18",
-  "hora": "11:00",
-  "persona": "",
-  "titulo": "Inauguració de la plaça del Castell de Cubelles"
  }
 ]

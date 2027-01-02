@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T21:39:09+00:00",
- "total": 3207,
+ "generado": "2027-01-02T11:58:54+00:00",
+ "total": 3215,
  "actos": [
   {
    "fuente": "diba",
@@ -65367,6 +65367,82 @@
    "visto_ultima_vez": "2027-01-01T21:39:09+00:00"
   },
   {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-02",
+   "titulo": "L'ACN parla amb els impulsors de la llamborda Stolpersteine al primer català assassinat als camps de concentració nazi, Miquel Maydeu Pallarola",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "L'Albiol",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "2ac9ebde1e51",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-02",
+   "titulo": "L’ACN parla amb els impulsors del projecte Sèpia",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "L’Estartit",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "53f7f74ec9d4",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-02",
+   "titulo": "L'ACN parla amb el Gremi de Pastisseria de Barcelona sobre les previsions de vendes de tortells de Reis",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "04:00",
+   "lugar": "Terrassa",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "1cc6308e7129",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-02",
+   "titulo": "Primer vol comercial entre Andorra - La Seu d'Urgell i París",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "08:00",
+   "lugar": "Montferrer i Castellbó",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "ee85edbb85ff",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
    "fuente": "infobae_efe",
    "organismo": "Agencia EFE",
    "persona": "",
@@ -65383,9 +65459,9 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "c961308c0576",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2027-01-01T21:39:09+00:00",
-   "visto_ultima_vez": "2027-01-01T21:39:09+00:00"
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
   },
   {
    "fuente": "infobae_efe",
@@ -65404,9 +65480,93 @@
    "personas_vigiladas": [],
    "relevante": false,
    "id": "8ef5c957fe9b",
-   "estado": "nuevo",
+   "estado": "vigente",
    "visto_primera_vez": "2027-01-01T21:39:09+00:00",
-   "visto_ultima_vez": "2027-01-01T21:39:09+00:00"
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
+   "fuente": "acn",
+   "organismo": "Agència Catalana de Notícies",
+   "persona": "",
+   "cargo": "",
+   "fecha": "2027-01-02",
+   "titulo": "L'ACN visita el centre de Barcelona per copsar l'ambient comercial el cap de setmana previ a Reis",
+   "url": "https://www.acn.cat/previsions",
+   "hora": "13:00",
+   "lugar": "Barcelona",
+   "notas": [],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "456bea171402",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Berni Álvarez",
+   "cargo": "El conseller d'Esports",
+   "fecha": "2027-01-02",
+   "titulo": "El conseller Álvarez presideix la inauguració de l'espai lúdic esportiu Totesport 360.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "16:00",
+   "lugar": "INEFC Barcelona (av. de l'Estadi, 12)., Barcelona",
+   "notas": [
+    "El conseller d'Esports, Berni Álvarez, acompanyat del secretari general del Departament d'Esports, Abel García, presidirà la inauguració de la cinquena edició de l'espai lúdic esportiu per a infants i joves Totesport 360."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "91689dcb112b",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Sònia Hernández Almodóvar",
+   "cargo": "La consellera de Cultura",
+   "fecha": "2027-01-02",
+   "titulo": "La consellera Hernández assisteix a la representació dels Pastorets del Casal Catòlic de Sant Andreu.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "19:00",
+   "lugar": "Casal Catòlic de Sant Andreu., Barcelona",
+   "notas": [
+    "La consellera de Cultura, Sònia Hernández Almodóvar, assistirà a la representació dels Pastorets del Casal Catòlic de Sant Andreu."
+   ],
+   "temas": [],
+   "personas_vigiladas": [],
+   "relevante": false,
+   "id": "d73926e76637",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
+  },
+  {
+   "fuente": "generalitat",
+   "organismo": "Generalitat de Catalunya",
+   "persona": "Salvador Illa",
+   "cargo": "El president de la Generalitat",
+   "fecha": "2027-01-02",
+   "titulo": "Partit de futbol entre el RCD Espanyol i el FC Barcelona.",
+   "url": "https://govern.cat/gov/agenda",
+   "hora": "21:00",
+   "lugar": "RCDE Stadium ( Av. del Baix Llobregat, 100)., Cornellà de Llobregat",
+   "notas": [
+    "El president de la Generalitat, Salvador Illa, assistirà al partit de lliga que enfrontarà el RCD Espanyol i el FC Barcelona. També hi assistiran el conseller d'Esports, Berni Álvarez; el secretari general del Departament d'Esports, Abel García, i la delegada territorial del Govern a Barcelona, Pila"
+   ],
+   "temas": [],
+   "personas_vigiladas": [
+    "Salvador Illa"
+   ],
+   "relevante": true,
+   "id": "f3ea06b98259",
+   "estado": "nuevo",
+   "visto_primera_vez": "2027-01-02T11:58:54+00:00",
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -65448,7 +65608,7 @@
    "id": "8d1ace2d4878",
    "estado": "vigente",
    "visto_primera_vez": "2027-01-01T01:53:46+00:00",
-   "visto_ultima_vez": "2027-01-01T21:39:09+00:00"
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
   },
   {
    "fuente": "ajbcn",
@@ -65469,7 +65629,7 @@
    "id": "d3b511ac0873",
    "estado": "vigente",
    "visto_primera_vez": "2026-12-31T12:56:45+00:00",
-   "visto_ultima_vez": "2027-01-01T21:39:09+00:00"
+   "visto_ultima_vez": "2027-01-02T11:58:54+00:00"
   },
   {
    "fuente": "diba",
